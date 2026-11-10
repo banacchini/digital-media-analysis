@@ -48,6 +48,6 @@
   #chart("F6_s3", w: 75%)
   #block(width: 100%, fill: track, radius: 6pt, inset: (x: 11pt, y: 7pt), stroke: (left: 4pt + muted))[
     #label("Czego to nie znaczy") \
-    Cztery nierozróżnione wyjaśnienia: wspólny gust, feed (G1), błędna kalibracja p̂, selekcja par. Kalibracji nie sprawdzono.
+    Nierozróżnione wyjaśnienia: wspólny gust, feed (G1), selekcja par.
   ]
 ]

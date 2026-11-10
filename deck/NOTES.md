@@ -103,8 +103,8 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 - Uniwersum: wszystkie pary z obustronną decyzją (`d-pairs`), nie tylko matche, żeby nie selekcjonować po wyniku.
 - Oczekiwane matche z M1 w cross-fittingu po parach; przedział z node bootstrapu.
 - Wynik: obserwowane do oczekiwanych `g-ratio` (`g-obs-matches`, `g-exp-matches`).
-- Eksploracyjny; cztery nierozróżnione wyjaśnienia: gust, feed, kalibracja p̂, selekcja par.
-- Kalibracja p̂ niesprawdzona; nadwyżka znikłaby przy zaniżeniu o `g-calib-threshold`.
+- Eksploracyjny; nierozróżnione wyjaśnienia na slajdzie: gust, feed, selekcja par.
+- Kalibracja p̂ celowo poza slajdem; w preprincie jest czwartym wyjaśnieniem, niesprawdzona (nadwyżka znikłaby przy zaniżeniu o `g-calib-threshold`), więc trzeba umieć o niej odpowiedzieć.
 
 **Dowód „poprawnie":** `reports/graph/numbers.json` (`results_b`), `reports/figures/captions.md` (F6).
 

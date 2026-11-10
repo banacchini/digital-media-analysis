@@ -36,5 +36,5 @@
   #set text(size: fs)
   #text(fill: muted)[Uniwersum: wszystkie pary z obustronną decyzją (#c("d-pairs")), bez selekcji po wyniku. Oczekiwane matche z M1 w cross-fittingu po parach; node bootstrap.]
   #chart("F6_s3", w: 74%)
-  #card("Czego to nie znaczy", [Cztery nierozróżnione wyjaśnienia: gust, feed (G1), błędna kalibracja p̂, selekcja par. Kalibracji nie sprawdzono.], stroke: true)
+  #card("Czego to nie znaczy", [Nierozróżnione wyjaśnienia: gust, feed (G1), selekcja par.], stroke: true)
 ]
