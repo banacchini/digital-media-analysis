@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Figure numbers equal the cache and the control values (rounded). Skipped without local caches."""
 
 from __future__ import annotations
@@ -46,8 +47,47 @@ def test_captions_and_data_have_no_forbidden_wording():
     texts = {"captions": (style.FIG_DIR / "captions.md").read_text()}
     for p in (style.FIG_DIR / "data").glob("F*.json"):
         texts[p.name] = p.read_text()
-    for p in (style.REPO / "src" / "rentfriends" / "viz").glob("f[0-9]*.py"):
+    for p in [
+        *(style.REPO / "src" / "rentfriends" / "viz").glob("f[0-9]*.py"),
+        style.REPO / "src" / "rentfriends" / "viz" / "slides.py",
+    ]:
         texts[p.name] = p.read_text()
     for name, t in texts.items():
         for pat in FORBIDDEN:
             assert not re.search(pat, t, flags=re.IGNORECASE), (name, pat)
+
+
+def test_slide_svgs_geometry_and_text_size():
+    """Slide SVGs: viewBox 1600x900, text >= 30 px, no forbidden elements, forbidden wording absent."""
+    import re
+
+    svgs = sorted((style.FIG_DIR / "typst").glob("F*.svg"))
+    if not svgs:
+        pytest.skip("slide SVGs not built")
+    for p in svgs:
+        t = p.read_text()
+        assert 'viewBox="0 0 1600 900"' in t, p
+        sizes = [float(x) for x in re.findall(r'font-size="([\d.]+)"', t)]
+        assert sizes and min(sizes) >= 30, (p, min(sizes))
+        for bad in ("<filter", "<foreignObject", "<style", "gradient", "<animate"):
+            assert bad not in t, (p, bad)
+        visible = " ".join(re.findall(r">([^<>]+)</text>", t))
+        for pat in FORBIDDEN:
+            assert not re.search(pat, visible, flags=re.IGNORECASE), (p.name, pat)
+
+
+def test_slide_steps_share_geometry():
+    """Cumulative steps keep the same canvas and order (k+1 contains everything of k except footer reflow)."""
+    import re
+
+    for fig in ("F1", "F2", "F3", "F5", "F6", "F7"):
+        steps = sorted((style.FIG_DIR / "typst").glob(f"{fig}_s*.svg"))
+        if len(steps) < 2:
+            pytest.skip("slide SVGs not built")
+        for a, b in zip(steps, steps[1:], strict=False):
+            ta, tb = a.read_text(), b.read_text()
+            ea = re.findall(r"<(?:rect|circle|line|text)[^>]*>", ta)
+            eb = re.findall(r"<(?:rect|circle|line|text)[^>]*>", tb)
+            # every element of the earlier step appears in the later one unchanged
+            missing = [e for e in ea if e not in eb and "opacity" not in e]
+            assert not missing, (a.name, b.name, missing[:3])

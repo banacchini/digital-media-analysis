@@ -30,6 +30,13 @@ MODULES = {
     "F3": "f3_age",
     "F5": "f5_bio",
     "F6": "f6_reciprocity",
+    # slide figures (derived values too): "<mod>:<loader>", saved as data/F{n}_slides.json
+    "F1S": "slides:load_F1",
+    "F2S": "slides:load_F2",
+    "F3S": "slides:load_F3",
+    "F5S": "slides:load_F5",
+    "F6S": "slides:load_F6",
+    "F7S": "slides:load_F7",
 }
 
 CHECKS: list[Check] = [
@@ -95,6 +102,45 @@ CHECKS: list[Check] = [
     Check("F6", "stosunek", ("ratio",), 1.410, 3),
     Check("F6", "stosunek lo", ("ratio_lo",), 1.268, 3),
     Check("F6", "stosunek hi", ("ratio_hi",), 1.544, 3),
+    # --- slide figures: derived values and values shown on slides
+    Check("F1S", "spadek M0", ("drops", "M0"), 0.011, 3),
+    Check("F1S", "spadek M1", ("drops", "M1"), 0.194, 3),
+    Check("F1S", "spadek M2", ("drops", "M2"), 0.230, 3),
+    Check("F1S", "spadek M3", ("drops", "M3"), 0.234, 3),
+    Check("F1S", "naiwny", ("naive",), 0.510, 3),
+    Check("F1S", "iloraz M1/M0 (obliczony)", ("ratio_m1_vs_m0",), 17, 0),
+    Check("F2S", "kropki F->F", ("dots", "F->F"), 20, 0),
+    Check("F2S", "kropki F->M", ("dots", "F->M"), 9, 0),
+    Check("F2S", "kropki M->F", ("dots", "M->F"), 30, 0),
+    Check("F2S", "kropki M->M", ("dots", "M->M"), 20, 0),
+    Check("F2S", "luka F (p.p.)", ("gaps_pp", "F"), 11.5, 1),
+    Check("F2S", "luka M (p.p.)", ("gaps_pp", "M"), 9.7, 1),
+    Check("F3S", "18–20→18–20 (%)", ("panel_a_row", 0, "rate_pct"), 20.5, 1),
+    Check("F3S", "18–20→27+ (%)", ("panel_a_row", 3, "rate_pct"), 6.6, 1),
+    Check("F3S", "OR starszy o 1", ("or_controls", 0, "or"), 0.67, 2),
+    Check("F3S", "OR starszy o 2+", ("or_controls", 1, "or"), 0.41, 2),
+    Check("F3S", "OR młodszy o 1", ("or_controls", 2, "or"), 0.92, 2),
+    # spec: "65% profili"; cache has the swipe share (65,6%), no profile share
+    Check("F3S", "udział swipe'ów do 18–20 (%)", ("share_swipes_to_1820_pct",), 65, 0, tol=1.0),
+    Check("F5S", "AME (p.p.)", ("ame_pp", "est"), 1.9, 1),
+    Check("F5S", "AME lo", ("ame_pp", "lo"), 0.7, 1),
+    Check("F5S", "AME hi", ("ame_pp", "hi"), 3.1, 1),
+    Check("F5S", "margines (p.p.; ze specyfikacji, nie z cache)", ("margin_pp",), 1.5, 1),
+    Check("F6S", "kropki oczekiwane /1000", ("dots", "expected"), 44, 0),
+    Check("F6S", "kropki obserwowane /1000", ("dots", "observed"), 62, 0),
+    Check("F6S", "udział oczekiwany (%)", ("expected_share_pct",), 4.4, 1),
+    Check("F6S", "udział obserwowany (%)", ("observed_share_pct",), 6.2, 1),
+    Check("F6S", "oczekiwane", ("expected",), 341.8, 1),
+    Check("F6S", "obserwowane", ("observed",), 482, 0),
+    Check("F6S", "stosunek", ("ratio",), 1.41, 2),
+    Check("F6S", "stosunek lo", ("ratio_lo",), 1.27, 2),
+    Check("F6S", "stosunek hi", ("ratio_hi",), 1.54, 2),
+    Check("F7S", "udział: wiek (%)", ("share_pct", "age"), 90.6, 1),
+    Check("F7S", "udział: styl życia (%)", ("share_pct", "lifestyle"), 5.5, 1),
+    Check("F7S", "udział: zainteresowania (%)", ("share_pct", "interests"), 3.9, 1),
+    Check("F7S", "różnica ΔLL", ("diff", "est"), -524.1, 1),
+    Check("F7S", "różnica ΔLL lo", ("diff", "lo"), -905.6, 1),
+    Check("F7S", "różnica ΔLL hi", ("diff", "hi"), -323.4, 1),
 ]
 
 
@@ -112,13 +158,15 @@ def run(figs: list[str] | None = None) -> list[dict]:
         if figs and c.fig not in figs:
             continue
         if c.fig not in loaded:
-            mod = importlib.import_module(f"rentfriends.viz.{MODULES[c.fig]}")
-            loaded[c.fig] = mod.load()
+            modname, _, func = MODULES[c.fig].partition(":")
+            mod = importlib.import_module(f"rentfriends.viz.{modname}")
+            loaded[c.fig] = getattr(mod, func or "load")()
         data = loaded[c.fig]
         v = _get(data, c.path) * c.scale
         tol = c.tol if c.tol is not None else 0.5 * 10**-c.decimals + 1e-9
         ok = abs(v - c.control) <= tol
-        saved = st.FIG_DIR / "data" / f"{c.fig}.json"
+        stem = f"{c.fig[:-1]}_slides" if c.fig.endswith("S") else c.fig
+        saved = st.FIG_DIR / "data" / f"{stem}.json"
         in_json = None
         if saved.exists():
             sd = json.loads(saved.read_text())
