@@ -21,9 +21,10 @@ class Check:
     control: float
     decimals: int  # control value precision (rounding of the cache value to this many digits)
     scale: float = 1.0  # multiply cache value before rounding (e.g. 100 for percent)
+    tol: float | None = None  # absolute tolerance; default = half unit of the last control digit
 
 
-MODULES = {"F1": "f1_ladder"}
+MODULES = {"F1": "f1_ladder", "F3": "f3_age"}
 
 CHECKS: list[Check] = [
     Check("F1", "naiwny", ("values", "naive"), 0.5101, 4),
@@ -34,6 +35,22 @@ CHECKS: list[Check] = [
     Check("F1", "krok M0->M1", ("steps", "M0->M1"), -0.1827, 4),
     Check("F1", "krok M1->M2", ("steps", "M1->M2"), -0.0359, 4),
     Check("F1", "krok M2->M3", ("steps", "M2->M3"), -0.0036, 4),
+    Check("F3", "a: to samo pasmo (%)", ("panel_a", "rows", 0, "rate_pct"), 20.5, 1),
+    Check("F3", "a: starszy o 1 (%)", ("panel_a", "rows", 1, "rate_pct"), 13.7, 1),
+    Check("F3", "a: starszy o 2 (%)", ("panel_a", "rows", 2, "rate_pct"), 9.5, 1),
+    Check("F3", "a: starszy o 3 (%)", ("panel_a", "rows", 3, "rate_pct"), 6.6, 1),
+    Check(
+        "F3", "a: różnica vs age_res (p.p.)", ("panel_a", "max_diff_vs_age_res_pp"), 0.0, 1, tol=0.1
+    ),
+    Check("F3", "b: starszy o 1 OR", ("panel_b", "rows", 0, "or"), 0.67, 2),
+    Check("F3", "b: starszy o 1 lo", ("panel_b", "rows", 0, "lo"), 0.59, 2),
+    Check("F3", "b: starszy o 1 hi", ("panel_b", "rows", 0, "hi"), 0.74, 2),
+    Check("F3", "b: starszy o 2+ OR", ("panel_b", "rows", 1, "or"), 0.41, 2),
+    Check("F3", "b: starszy o 2+ lo", ("panel_b", "rows", 1, "lo"), 0.33, 2),
+    Check("F3", "b: starszy o 2+ hi", ("panel_b", "rows", 1, "hi"), 0.50, 2),
+    Check("F3", "b: młodszy o 1 OR", ("panel_b", "rows", 2, "or"), 0.92, 2),
+    Check("F3", "b: młodszy o 1 lo", ("panel_b", "rows", 2, "lo"), 0.82, 2),
+    Check("F3", "b: młodszy o 1 hi", ("panel_b", "rows", 2, "hi"), 1.04, 2),
 ]
 
 
@@ -55,7 +72,8 @@ def run(figs: list[str] | None = None) -> list[dict]:
             loaded[c.fig] = mod.load()
         data = loaded[c.fig]
         v = _get(data, c.path) * c.scale
-        ok = round(v, c.decimals) == round(c.control, c.decimals)
+        tol = c.tol if c.tol is not None else 0.5 * 10**-c.decimals + 1e-9
+        ok = abs(v - c.control) <= tol
         saved = st.FIG_DIR / "data" / f"{c.fig}.json"
         in_json = None
         if saved.exists():

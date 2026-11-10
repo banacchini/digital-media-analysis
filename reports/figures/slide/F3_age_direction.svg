@@ -1,0 +1,3129 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="959.976pt" height="540pt" viewBox="0 0 959.976 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-10T04:47:50.399563</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540
+L 959.976 540
+L 959.976 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 67.19832 405
+L 441.58896 405
+L 441.58896 108
+L 67.19832 108
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m8f88f2f6c5" d="M 0 0
+L 0 3.5
+" style="stroke: #595959; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="151.738142" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- to samo -->
+      <g style="fill: #595959" transform="translate(124.878923 426.532) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-2b0" d="M 1805 -38
+Q 1344 -38 1094 230
+Q 845 499 845 998
+L 845 2950
+L 211 2950
+L 211 3430
+L 371 3430
+Q 589 3430 717 3574
+Q 845 3718 845 3936
+L 845 4224
+L 1325 4224
+L 1325 3430
+L 2080 3430
+L 2080 2950
+L 1325 2950
+L 1325 998
+Q 1325 742 1446 576
+Q 1568 410 1888 410
+Q 1939 410 2009 416
+Q 2080 422 2131 429
+L 2131 0
+Q 2054 -19 1958 -28
+Q 1862 -38 1805 -38
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-264" d="M 2099 -77
+Q 1613 -77 1216 156
+Q 819 390 585 796
+Q 352 1203 352 1722
+Q 352 2234 582 2637
+Q 813 3040 1206 3273
+Q 1600 3507 2099 3507
+Q 2598 3507 2992 3276
+Q 3386 3046 3613 2643
+Q 3840 2240 3840 1722
+Q 3840 1197 3603 790
+Q 3366 384 2972 153
+Q 2579 -77 2099 -77
+z
+M 2099 403
+Q 2445 403 2723 576
+Q 3002 749 3165 1049
+Q 3328 1350 3328 1722
+Q 3328 2093 3165 2387
+Q 3002 2682 2723 2854
+Q 2445 3027 2099 3027
+Q 1754 3027 1475 2854
+Q 1197 2682 1030 2387
+Q 864 2093 864 1722
+Q 864 1350 1030 1049
+Q 1197 749 1475 576
+Q 1754 403 2099 403
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-389" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-2a4" d="M 1683 -77
+Q 1190 -77 819 172
+Q 448 422 282 851
+L 685 1043
+Q 832 730 1097 544
+Q 1363 358 1683 358
+Q 1990 358 2201 508
+Q 2413 659 2413 902
+Q 2413 1082 2310 1187
+Q 2208 1293 2073 1350
+Q 1939 1408 1837 1434
+L 1344 1574
+Q 870 1709 659 1952
+Q 448 2195 448 2515
+Q 448 2816 601 3040
+Q 755 3264 1017 3385
+Q 1280 3507 1600 3507
+Q 2035 3507 2390 3280
+Q 2746 3053 2893 2650
+L 2483 2458
+Q 2355 2746 2115 2909
+Q 1875 3072 1581 3072
+Q 1293 3072 1120 2925
+Q 947 2778 947 2554
+Q 947 2381 1036 2278
+Q 1126 2176 1244 2125
+Q 1363 2074 1453 2048
+L 2022 1882
+Q 2438 1760 2672 1504
+Q 2906 1248 2906 902
+Q 2906 621 2749 397
+Q 2592 173 2317 48
+Q 2042 -77 1683 -77
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-12d" d="M 1485 -77
+Q 1158 -77 902 48
+Q 646 173 499 390
+Q 352 608 352 890
+Q 352 1286 614 1580
+Q 877 1875 1446 1971
+L 2688 2176
+L 2688 2355
+Q 2688 2662 2464 2854
+Q 2240 3046 1882 3046
+Q 1568 3046 1331 2889
+Q 1094 2733 979 2483
+L 544 2720
+Q 640 2938 848 3117
+Q 1056 3296 1325 3401
+Q 1594 3507 1882 3507
+Q 2259 3507 2550 3360
+Q 2842 3213 3005 2953
+Q 3168 2694 3168 2355
+L 3168 0
+L 2688 0
+L 2688 493
+Q 2522 243 2202 83
+Q 1882 -77 1485 -77
+z
+M 864 909
+Q 864 678 1046 518
+Q 1229 358 1517 358
+Q 1869 358 2131 508
+Q 2394 659 2541 915
+Q 2688 1171 2688 1485
+L 2688 1741
+L 1562 1555
+Q 1190 1491 1027 1318
+Q 864 1146 864 909
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-240" d="M 493 0
+L 493 3430
+L 973 3430
+L 973 3008
+Q 1126 3245 1379 3376
+Q 1632 3507 1926 3507
+Q 2278 3507 2572 3328
+Q 2867 3149 3027 2854
+Q 3181 3174 3472 3340
+Q 3763 3507 4109 3507
+Q 4454 3507 4745 3340
+Q 5037 3174 5213 2883
+Q 5389 2592 5389 2227
+L 5389 0
+L 4909 0
+L 4909 2042
+Q 4909 2509 4665 2768
+Q 4422 3027 4051 3027
+Q 3680 3027 3430 2764
+Q 3181 2502 3181 2042
+L 3181 0
+L 2701 0
+L 2701 2042
+Q 2701 2509 2457 2768
+Q 2214 3027 1843 3027
+Q 1472 3027 1222 2764
+Q 973 2502 973 2042
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(36.796875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(102.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(119.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(170.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(227.40625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(318.203125 0)"/>
+      </g>
+      <!-- pasmo -->
+      <g style="fill: #595959" transform="translate(128.560486 444.172) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-287" d="M 493 -1280
+L 493 3430
+L 973 3430
+L 973 2912
+Q 1184 3187 1504 3347
+Q 1824 3507 2227 3507
+Q 2714 3507 3094 3273
+Q 3475 3040 3696 2637
+Q 3917 2234 3917 1715
+Q 3917 1203 3696 796
+Q 3475 390 3094 156
+Q 2714 -77 2227 -77
+Q 1830 -77 1497 89
+Q 1165 256 973 557
+L 973 -1280
+L 493 -1280
+z
+M 2202 403
+Q 2547 403 2819 576
+Q 3091 749 3248 1046
+Q 3405 1344 3405 1715
+Q 3405 2093 3248 2387
+Q 3091 2682 2819 2854
+Q 2547 3027 2202 3027
+Q 1856 3027 1577 2854
+Q 1299 2682 1136 2384
+Q 973 2086 973 1715
+Q 973 1344 1136 1046
+Q 1299 749 1577 576
+Q 1856 403 2202 403
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-287"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(66.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(123.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(174.8125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(265.609375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="232.252258" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- starszy -->
+      <g style="fill: #595959" transform="translate(209.214602 426.532) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-28c" d="M 493 0
+L 493 3430
+L 973 3430
+L 973 3059
+Q 1107 3258 1334 3366
+Q 1562 3475 1875 3475
+L 2093 3475
+L 2093 2995
+L 1792 2995
+Q 1421 2995 1197 2764
+Q 973 2534 973 2112
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-334" d="M 141 0
+L 141 416
+L 2067 2950
+L 250 2950
+L 250 3430
+L 2720 3430
+L 2720 3014
+L 800 480
+L 2733 480
+L 2733 0
+L 141 0
+z
+" transform="scale(0.015625)"/>
+        <path id="PlusJakartaSans-Regular-30c" d="M 563 -1408
+Q 461 -1408 355 -1392
+Q 250 -1376 147 -1338
+L 147 -890
+Q 211 -896 310 -912
+Q 410 -928 512 -928
+Q 826 -928 992 -797
+Q 1158 -666 1318 -294
+L 1440 0
+L 70 3430
+L 589 3430
+L 1709 602
+L 2829 3430
+L 3360 3430
+L 1792 -435
+Q 1690 -685 1533 -909
+Q 1376 -1133 1139 -1270
+Q 902 -1408 563 -1408
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(50.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(88.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(145.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(179.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(230.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(275.515625 0)"/>
+      </g>
+      <!-- o 1 -->
+      <g style="fill: #595959" transform="translate(223.880696 444.172) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-344" d="M 1158 0
+L 1158 4320
+L 262 4320
+L 262 4768
+L 1670 4768
+L 1670 0
+L 1158 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-264"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(65.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(82.5 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="312.766374" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- starszy -->
+      <g style="fill: #595959" transform="translate(289.728718 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-2a4"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(50.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(88.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(145.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(179.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(230.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(275.515625 0)"/>
+      </g>
+      <!-- o 2 -->
+      <g style="fill: #595959" transform="translate(302.791374 444.172) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-345" d="M 371 0
+L 371 320
+L 1702 1786
+Q 2093 2214 2339 2496
+Q 2586 2778 2707 3008
+Q 2829 3238 2829 3507
+Q 2829 3936 2579 4166
+Q 2330 4397 1914 4397
+Q 1485 4397 1193 4153
+Q 902 3910 800 3475
+L 333 3578
+Q 461 4160 883 4502
+Q 1306 4845 1907 4845
+Q 2336 4845 2656 4672
+Q 2976 4499 3158 4198
+Q 3341 3898 3341 3507
+Q 3341 3238 3229 2988
+Q 3117 2739 2893 2451
+Q 2669 2163 2317 1779
+L 1107 448
+L 3469 448
+L 3469 0
+L 371 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-264"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(65.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(82.5 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="393.28049" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- starszy -->
+      <g style="fill: #595959" transform="translate(370.242834 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-2a4"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(50.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(88.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(145.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(179.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(230.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(275.515625 0)"/>
+      </g>
+      <!-- o 3 -->
+      <g style="fill: #595959" transform="translate(383.242053 444.172) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-346" d="M 1882 -77
+Q 1325 -77 902 204
+Q 480 486 294 979
+L 704 1171
+Q 851 800 1164 585
+Q 1478 371 1882 371
+Q 2362 371 2672 649
+Q 2982 928 2982 1434
+Q 2982 1946 2665 2218
+Q 2349 2490 1875 2490
+Q 1792 2490 1693 2483
+Q 1594 2477 1530 2464
+L 1427 2688
+L 2714 4320
+L 518 4320
+L 518 4768
+L 3290 4768
+L 3290 4320
+L 2144 2880
+Q 2541 2835 2845 2646
+Q 3149 2458 3321 2147
+Q 3494 1837 3494 1434
+Q 3494 1011 3289 668
+Q 3085 326 2720 124
+Q 2355 -77 1882 -77
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-264"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(65.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(82.5 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_5">
+     <!-- Różnica pasm: odbiorca − nadawca -->
+     <g style="fill: #1a1a1a" transform="translate(129.794031 466.85) scale(0.15 -0.15)">
+      <defs>
+       <path id="PlusJakartaSans-Regular-c6" d="M 563 0
+L 563 4768
+L 2202 4768
+Q 2669 4768 3021 4585
+Q 3373 4403 3568 4073
+Q 3763 3744 3763 3309
+Q 3763 2803 3497 2444
+Q 3232 2086 2778 1939
+L 3891 0
+L 3290 0
+L 2240 1856
+L 1075 1856
+L 1075 0
+L 563 0
+z
+M 1075 2336
+L 2227 2336
+Q 2688 2336 2969 2598
+Q 3251 2861 3251 3315
+Q 3251 3770 2969 4029
+Q 2688 4288 2227 4288
+L 1075 4288
+L 1075 2336
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-265" d="M 2099 -77
+Q 1613 -77 1216 156
+Q 819 390 585 796
+Q 352 1203 352 1722
+Q 352 2234 582 2637
+Q 813 3040 1206 3273
+Q 1600 3507 2099 3507
+Q 2598 3507 2992 3276
+Q 3386 3046 3613 2643
+Q 3840 2240 3840 1722
+Q 3840 1197 3603 790
+Q 3366 384 2972 153
+Q 2579 -77 2099 -77
+z
+M 2099 403
+Q 2445 403 2723 576
+Q 3002 749 3165 1049
+Q 3328 1350 3328 1722
+Q 3328 2093 3165 2387
+Q 3002 2682 2723 2854
+Q 2445 3027 2099 3027
+Q 1754 3027 1475 2854
+Q 1197 2682 1030 2387
+Q 864 2093 864 1722
+Q 864 1350 1030 1049
+Q 1197 749 1475 576
+Q 1754 403 2099 403
+z
+M 1856 4096
+L 2413 5056
+L 3072 5056
+L 2343 4096
+L 1856 4096
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-337" d="M 141 0
+L 141 416
+L 2067 2950
+L 250 2950
+L 250 3430
+L 2720 3430
+L 2720 3014
+L 800 480
+L 2733 480
+L 2733 0
+L 141 0
+z
+M 1081 4096
+L 1081 4736
+L 1721 4736
+L 1721 4096
+L 1081 4096
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-246" d="M 493 0
+L 493 3430
+L 973 3430
+L 973 3008
+Q 1126 3238 1382 3372
+Q 1638 3507 1958 3507
+Q 2323 3507 2614 3340
+Q 2906 3174 3075 2883
+Q 3245 2592 3245 2227
+L 3245 0
+L 2765 0
+L 2765 2042
+Q 2765 2509 2518 2768
+Q 2272 3027 1875 3027
+Q 1485 3027 1229 2764
+Q 973 2502 973 2042
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-1f7" d="M 493 4064
+L 493 4768
+L 973 4768
+L 973 4064
+L 493 4064
+z
+M 493 0
+L 493 3430
+L 973 3430
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-194" d="M 2061 -77
+Q 1555 -77 1171 160
+Q 787 397 569 803
+Q 352 1210 352 1722
+Q 352 2234 569 2637
+Q 787 3040 1171 3273
+Q 1555 3507 2061 3507
+Q 2381 3507 2662 3392
+Q 2944 3277 3161 3081
+Q 3379 2886 3488 2630
+L 3053 2406
+Q 2925 2682 2662 2854
+Q 2400 3027 2061 3027
+Q 1722 3027 1450 2857
+Q 1178 2688 1021 2390
+Q 864 2093 864 1715
+Q 864 1344 1021 1046
+Q 1178 749 1450 576
+Q 1722 403 2061 403
+Q 2400 403 2659 576
+Q 2918 749 3053 1037
+L 3488 800
+Q 3379 550 3161 352
+Q 2944 154 2662 38
+Q 2381 -77 2061 -77
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-395" d="M 659 2726
+L 659 3430
+L 1171 3430
+L 1171 2726
+L 659 2726
+z
+M 659 0
+L 659 704
+L 1171 704
+L 1171 0
+L 659 0
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-19b" d="M 2042 -77
+Q 1562 -77 1178 156
+Q 794 390 573 796
+Q 352 1203 352 1715
+Q 352 2234 573 2637
+Q 794 3040 1174 3273
+Q 1555 3507 2042 3507
+Q 2445 3507 2765 3347
+Q 3085 3187 3296 2912
+L 3296 4845
+L 3776 4845
+L 3776 0
+L 3296 0
+L 3296 557
+Q 3104 256 2771 89
+Q 2438 -77 2042 -77
+z
+M 2067 403
+Q 2413 403 2691 576
+Q 2970 749 3133 1046
+Q 3296 1344 3296 1715
+Q 3296 2086 3133 2384
+Q 2970 2682 2691 2854
+Q 2413 3027 2067 3027
+Q 1728 3027 1453 2854
+Q 1178 2682 1021 2387
+Q 864 2093 864 1715
+Q 864 1344 1021 1046
+Q 1178 749 1450 576
+Q 1722 403 2067 403
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-193" d="M 2227 -77
+Q 1830 -77 1497 89
+Q 1165 256 973 557
+L 973 0
+L 493 0
+L 493 4845
+L 973 4845
+L 973 2912
+Q 1184 3187 1504 3347
+Q 1824 3507 2227 3507
+Q 2714 3507 3094 3273
+Q 3475 3040 3696 2637
+Q 3917 2234 3917 1715
+Q 3917 1203 3696 796
+Q 3475 390 3094 156
+Q 2714 -77 2227 -77
+z
+M 2202 403
+Q 2547 403 2819 576
+Q 3091 749 3248 1046
+Q 3405 1344 3405 1715
+Q 3405 2093 3248 2387
+Q 3091 2682 2819 2854
+Q 2547 3027 2202 3027
+Q 1856 3027 1577 2854
+Q 1299 2682 1136 2384
+Q 973 2086 973 1715
+Q 973 1344 1136 1046
+Q 1299 749 1577 576
+Q 1856 403 2202 403
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-419" d="M 499 1363
+L 499 1843
+L 3379 1843
+L 3379 1363
+L 499 1363
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-306" d="M 1248 0
+L 70 3430
+L 614 3430
+L 1491 736
+L 2310 3430
+L 2790 3430
+L 3616 736
+L 4493 3430
+L 5030 3430
+L 3853 0
+L 3373 0
+L 2554 2714
+L 1728 0
+L 1248 0
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#PlusJakartaSans-Regular-c6"/>
+      <use xlink:href="#PlusJakartaSans-Regular-265" transform="translate(61.09375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-337" transform="translate(126.59375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(171.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(228.796875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(251.703125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(310.703125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(367.90625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(384.90625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(451.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(508.8125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(559.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-395" transform="translate(650.515625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(679.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(696.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(761.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(828.3125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(895.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(917.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(983.421875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(1017.21875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1076.21875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1133.421875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-419" transform="translate(1150.421875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1211.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1228.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1285.3125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(1342.515625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1409.21875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(1466.421875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(1545.125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1604.125 0)"/>
+     </g>
+     <!-- (nadawcy z pasma 18–20) -->
+     <g style="fill: #1a1a1a" transform="translate(164.520203 485.75) scale(0.15 -0.15)">
+      <defs>
+       <path id="PlusJakartaSans-Regular-3b5" d="M 1344 -896
+Q 838 -320 572 403
+Q 307 1126 307 1939
+Q 307 2758 572 3478
+Q 838 4198 1344 4768
+L 1760 4768
+Q 1299 4128 1059 3405
+Q 819 2682 819 1939
+Q 819 1197 1059 473
+Q 1299 -250 1760 -896
+L 1344 -896
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-34b" d="M 2010 -77
+Q 1549 -77 1187 112
+Q 826 301 618 630
+Q 410 960 410 1376
+Q 410 1786 627 2125
+Q 845 2464 1222 2630
+Q 947 2797 803 3059
+Q 659 3322 659 3616
+Q 659 3968 838 4243
+Q 1018 4518 1322 4681
+Q 1626 4845 2010 4845
+Q 2400 4845 2701 4688
+Q 3002 4531 3178 4252
+Q 3354 3974 3354 3616
+Q 3354 3296 3203 3043
+Q 3053 2790 2797 2630
+Q 3174 2464 3392 2125
+Q 3610 1786 3610 1376
+Q 3610 960 3402 630
+Q 3194 301 2832 112
+Q 2470 -77 2010 -77
+z
+M 2010 2829
+Q 2362 2829 2602 3046
+Q 2842 3264 2842 3616
+Q 2842 3968 2602 4182
+Q 2362 4397 2010 4397
+Q 1658 4397 1414 4182
+Q 1171 3968 1171 3616
+Q 1171 3264 1414 3046
+Q 1658 2829 2010 2829
+z
+M 2010 371
+Q 2502 371 2800 649
+Q 3098 928 3098 1376
+Q 3098 1830 2800 2105
+Q 2502 2381 2010 2381
+Q 1523 2381 1222 2105
+Q 922 1830 922 1376
+Q 922 928 1222 649
+Q 1523 371 2010 371
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-3ab" d="M 474 1491
+L 474 1939
+L 3162 1939
+L 3162 1491
+L 474 1491
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-343" d="M 2349 -77
+Q 1786 -77 1360 233
+Q 934 544 697 1097
+Q 461 1651 461 2387
+Q 461 3123 697 3676
+Q 934 4230 1356 4537
+Q 1779 4845 2342 4845
+Q 2906 4845 3328 4537
+Q 3750 4230 3987 3676
+Q 4224 3123 4224 2387
+Q 4224 1651 3990 1094
+Q 3757 538 3334 230
+Q 2912 -77 2349 -77
+z
+M 2349 403
+Q 2758 403 3065 652
+Q 3373 902 3545 1347
+Q 3718 1792 3718 2387
+Q 3718 2982 3545 3427
+Q 3373 3872 3065 4118
+Q 2758 4365 2342 4365
+Q 1933 4365 1625 4118
+Q 1318 3872 1145 3427
+Q 973 2982 973 2387
+Q 973 1798 1145 1350
+Q 1318 902 1628 652
+Q 1939 403 2349 403
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-3b7" d="M 128 -896
+Q 589 -250 829 473
+Q 1069 1197 1069 1939
+Q 1069 2682 829 3405
+Q 589 4128 128 4768
+L 544 4768
+Q 1056 4198 1318 3478
+Q 1581 2758 1581 1939
+Q 1581 1126 1318 403
+Q 1056 -320 544 -896
+L 128 -896
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#PlusJakartaSans-Regular-3b5"/>
+      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(29.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(86.796875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(144 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(210.703125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(267.90625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(346.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(406.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(460.203125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(477.203125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(522.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(539.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(605.8125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(663.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(713.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(804.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(861.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(878.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(916.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3ab" transform="translate(978.8125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(1035.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(1095.609375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(1168.8125 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 67.19832 405
+L 441.58896 405
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <defs>
+       <path id="m6eee98ee15" d="M 0 0
+L -3.5 0
+" style="stroke: #595959; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 0% -->
+      <g style="fill: #595959" transform="translate(36.313008 412.266) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-43a" d="M 1581 2349
+Q 1235 2349 953 2518
+Q 672 2688 502 2969
+Q 333 3251 333 3597
+Q 333 3942 502 4227
+Q 672 4512 953 4678
+Q 1235 4845 1581 4845
+Q 1926 4845 2208 4678
+Q 2490 4512 2656 4227
+Q 2822 3942 2822 3597
+Q 2822 3251 2656 2969
+Q 2490 2688 2208 2518
+Q 1926 2349 1581 2349
+z
+M 883 0
+L 4787 4768
+L 5408 4768
+L 1504 0
+L 883 0
+z
+M 1581 2810
+Q 1805 2810 1974 2922
+Q 2144 3034 2243 3216
+Q 2342 3398 2342 3597
+Q 2342 3802 2243 3981
+Q 2144 4160 1974 4272
+Q 1805 4384 1581 4384
+Q 1363 4384 1187 4272
+Q 1011 4160 912 3981
+Q 813 3802 813 3597
+Q 813 3398 912 3216
+Q 1011 3034 1187 2922
+Q 1363 2810 1581 2810
+z
+M 4653 -77
+Q 4307 -77 4025 92
+Q 3744 262 3574 544
+Q 3405 826 3405 1171
+Q 3405 1517 3574 1801
+Q 3744 2086 4025 2252
+Q 4307 2419 4653 2419
+Q 4998 2419 5280 2252
+Q 5562 2086 5728 1801
+Q 5894 1517 5894 1171
+Q 5894 826 5728 544
+Q 5562 262 5280 92
+Q 4998 -77 4653 -77
+z
+M 4653 384
+Q 4877 384 5046 496
+Q 5216 608 5315 790
+Q 5414 973 5414 1171
+Q 5414 1376 5315 1555
+Q 5216 1734 5046 1846
+Q 4877 1958 4653 1958
+Q 4435 1958 4259 1846
+Q 4083 1734 3984 1555
+Q 3885 1376 3885 1171
+Q 3885 973 3984 790
+Q 4083 608 4259 496
+Q 4435 384 4653 384
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-343"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(73.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 67.19832 355.5
+L 441.58896 355.5
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="355.5" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 5% -->
+      <g style="fill: #595959" transform="translate(37.93832 362.766) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-348" d="M 1933 -77
+Q 1376 -77 947 208
+Q 518 493 333 979
+L 723 1171
+Q 870 800 1206 585
+Q 1542 371 1933 371
+Q 2246 371 2492 518
+Q 2739 666 2880 918
+Q 3021 1171 3021 1485
+Q 3021 1811 2877 2060
+Q 2733 2310 2489 2454
+Q 2246 2598 1939 2598
+Q 1626 2598 1360 2454
+Q 1094 2310 973 2106
+L 570 2182
+L 928 4768
+L 3341 4768
+L 3341 4320
+L 1286 4320
+L 1069 2784
+Q 1267 2925 1497 2992
+Q 1728 3059 1965 3059
+Q 2426 3059 2778 2844
+Q 3130 2630 3331 2275
+Q 3533 1920 3533 1485
+Q 3533 1043 3325 688
+Q 3117 333 2755 128
+Q 2394 -77 1933 -77
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-348"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(61.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 67.19832 306
+L 441.58896 306
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="306" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 10% -->
+      <g style="fill: #595959" transform="translate(31.119883 313.266) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(110.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 67.19832 256.5
+L 441.58896 256.5
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="256.5" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 15% -->
+      <g style="fill: #595959" transform="translate(32.745195 263.766) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(98.6875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <path d="M 67.19832 207
+L 441.58896 207
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="207" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 20% -->
+      <g style="fill: #595959" transform="translate(27.913008 214.266) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-345"/>
+       <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(60 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(133.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15">
+      <path d="M 67.19832 157.5
+L 441.58896 157.5
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="157.5" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 25% -->
+      <g style="fill: #595959" transform="translate(29.53832 164.766) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-345"/>
+       <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(60 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(121.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <path d="M 67.19832 108
+L 441.58896 108
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m6eee98ee15" x="67.19832" y="108" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 30% -->
+      <g style="fill: #595959" transform="translate(27.786133 115.266) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-346"/>
+       <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(60.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(134.109375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_13">
+     <!-- Prawe swipe'y (%) -->
+     <g style="fill: #1a1a1a" transform="translate(20.456133 319.853906) rotate(-90) scale(0.15 -0.15)">
+      <defs>
+       <path id="PlusJakartaSans-Regular-c2" d="M 563 0
+L 563 4768
+L 2202 4768
+Q 2669 4768 3021 4585
+Q 3373 4403 3568 4073
+Q 3763 3744 3763 3309
+Q 3763 2874 3568 2547
+Q 3373 2221 3024 2038
+Q 2675 1856 2202 1856
+L 1075 1856
+L 1075 0
+L 563 0
+z
+M 1075 2336
+L 2227 2336
+Q 2688 2336 2969 2598
+Q 3251 2861 3251 3315
+Q 3251 3770 2969 4029
+Q 2688 4288 2227 4288
+L 1075 4288
+L 1075 2336
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-1a2" d="M 2054 -77
+Q 1574 -77 1187 156
+Q 800 390 576 800
+Q 352 1210 352 1728
+Q 352 2246 569 2646
+Q 787 3046 1161 3276
+Q 1536 3507 2003 3507
+Q 2374 3507 2665 3369
+Q 2957 3232 3161 2998
+Q 3366 2765 3475 2473
+Q 3584 2182 3584 1875
+Q 3584 1811 3577 1731
+Q 3571 1651 3558 1568
+L 858 1568
+Q 870 1197 1040 931
+Q 1210 666 1478 518
+Q 1747 371 2054 371
+Q 2432 371 2688 550
+Q 2944 730 3104 998
+L 3514 781
+Q 3411 550 3200 355
+Q 2989 160 2697 41
+Q 2406 -77 2054 -77
+z
+M 2003 3059
+Q 1722 3059 1478 2931
+Q 1235 2803 1072 2569
+Q 909 2336 870 2016
+L 3066 2016
+Q 3059 2323 2915 2556
+Q 2771 2790 2531 2924
+Q 2291 3059 2003 3059
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-3d2" d="M 608 3373
+L 525 4768
+L 1037 4768
+L 960 3373
+L 608 3373
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#PlusJakartaSans-Regular-c2"/>
+      <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(64.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(98.09375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(155.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(234 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(295.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(312.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(362.40625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(442.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(465.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(531.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3d2" transform="translate(593.21875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(617.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(671.3125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(688.3125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(717.8125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(815.21875 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 67.19832 200.856141
+L 441.58896 200.856141
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke-dasharray: 6.734,2.912; stroke-dashoffset: 0; stroke: #595959; stroke-width: 1.82"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 67.19832 405
+L 115.50679 405
+L 115.50679 108
+L 67.19832 108
+z
+" clip-path="url(#pd7005054f1)" style="fill: url(#h0897e0ab2a)"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 67.19832 405
+L 67.19832 108
+" style="fill: none; stroke: #595959; stroke-width: 1.4; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 67.19832 405
+L 441.58896 405
+" style="fill: none; stroke: #595959; stroke-width: 1.4; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <!-- cała próba: 20,6% -->
+    <g style="fill: #595959" transform="translate(306.74278 192.798141) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-23d" d="M 838 0
+L 838 2099
+L 243 1728
+L 243 2253
+L 838 2624
+L 838 4845
+L 1318 4845
+L 1318 2918
+L 1907 3283
+L 1907 2758
+L 1318 2394
+L 1318 0
+L 838 0
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-394" d="M 512 -832
+L 512 -608
+Q 883 -506 883 0
+L 640 0
+L 640 704
+L 1152 704
+L 1152 166
+Q 1152 -678 512 -832
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-349" d="M 1920 -77
+Q 1472 -77 1126 124
+Q 781 326 582 681
+Q 384 1037 384 1498
+Q 384 2246 934 2982
+L 2278 4768
+L 2893 4768
+L 1395 2810
+Q 1517 2886 1664 2918
+Q 1811 2950 1984 2950
+Q 2400 2950 2733 2755
+Q 3066 2560 3261 2221
+Q 3456 1882 3456 1434
+Q 3456 1005 3254 662
+Q 3053 320 2707 121
+Q 2362 -77 1920 -77
+z
+M 1920 371
+Q 2214 371 2444 508
+Q 2675 646 2809 889
+Q 2944 1133 2944 1434
+Q 2944 1741 2813 1977
+Q 2682 2214 2451 2352
+Q 2221 2490 1920 2490
+Q 1626 2490 1392 2352
+Q 1158 2214 1027 1977
+Q 896 1741 896 1434
+Q 896 1133 1030 889
+Q 1165 646 1395 508
+Q 1626 371 1920 371
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-194"/>
+     <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(59 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-23d" transform="translate(116.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(149.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(207.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(224.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(290.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-265" transform="translate(324.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(390.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(456.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-395" transform="translate(514.015625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(542.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(559.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(619.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(692.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-349" transform="translate(719.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-43a" transform="translate(779.515625 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 151.738142 228.225293
+L 151.738142 173.311989
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+    <path d="M 232.252258 294.322865
+L 232.252258 242.793177
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+    <path d="M 312.766374 332.598657
+L 312.766374 289.678001
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+    <path d="M 393.28049 363.679179
+L 393.28049 309.260445
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_20">
+    <defs>
+     <path id="m32bb47dd03" d="M 4 0
+L -4 -0
+" style="stroke: #8b34c4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pd7005054f1)">
+     <use xlink:href="#m32bb47dd03" x="151.738142" y="228.225293" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="232.252258" y="294.322865" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="312.766374" y="332.598657" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="393.28049" y="363.679179" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#pd7005054f1)">
+     <use xlink:href="#m32bb47dd03" x="151.738142" y="173.311989" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="232.252258" y="242.793177" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="312.766374" y="289.678001" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+     <use xlink:href="#m32bb47dd03" x="393.28049" y="309.260445" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_15">
+    <!-- 20,5 -->
+    <g style="fill: #1a1a1a" transform="translate(162.204977 177.069038) scale(0.14 -0.14)">
+     <use xlink:href="#PlusJakartaSans-Regular-345"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(60 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(133.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(160.203125 0)"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 13,7 -->
+    <g style="fill: #1a1a1a" transform="translate(242.719093 244.08761) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-34a" d="M 506 0
+L 2656 4320
+L 275 4320
+L 275 4768
+L 3187 4768
+L 3187 4320
+L 1043 0
+L 506 0
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-344"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(37.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(98 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(125 0)"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 9,5 -->
+    <g style="fill: #1a1a1a" transform="translate(323.233209 286.243749) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-34c" d="M 928 0
+L 2426 1958
+Q 2304 1882 2157 1850
+Q 2010 1818 1837 1818
+Q 1421 1818 1088 2013
+Q 755 2208 560 2550
+Q 365 2893 365 3334
+Q 365 3770 566 4109
+Q 768 4448 1117 4646
+Q 1466 4845 1901 4845
+Q 2349 4845 2694 4643
+Q 3040 4442 3238 4086
+Q 3437 3731 3437 3270
+Q 3437 2522 2886 1786
+L 1542 0
+L 928 0
+z
+M 1901 2278
+Q 2202 2278 2432 2416
+Q 2662 2554 2793 2794
+Q 2925 3034 2925 3334
+Q 2925 3642 2790 3882
+Q 2656 4122 2425 4259
+Q 2195 4397 1901 4397
+Q 1606 4397 1376 4259
+Q 1146 4122 1011 3882
+Q 877 3642 877 3334
+Q 877 3034 1008 2794
+Q 1139 2554 1372 2416
+Q 1606 2278 1901 2278
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-34c"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(57.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(84.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- 6,6 -->
+    <g style="fill: #1a1a1a" transform="translate(403.747325 315.100843) scale(0.14 -0.14)">
+     <use xlink:href="#PlusJakartaSans-Regular-349"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(59.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-349" transform="translate(86.703125 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <g id="patch_6">
+     <path d="M 119.352555 310.673438
+L 119.352555 202.326563
+L 63.352555 202.326563
+L 63.352555 310.673438
+z
+" style="fill: #ffffff"/>
+    </g>
+    <!-- brak młodszych -->
+    <g style="fill: #595959" transform="translate(79.424555 309.133438) rotate(-90) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-222" d="M 493 0
+L 493 4845
+L 973 4845
+L 973 1690
+L 2694 3430
+L 3315 3430
+L 1971 2054
+L 3437 0
+L 2861 0
+L 1626 1702
+L 973 1030
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-1e8" d="M 493 0
+L 493 4845
+L 973 4845
+L 973 3008
+Q 1126 3238 1382 3372
+Q 1638 3507 1958 3507
+Q 2323 3507 2614 3340
+Q 2906 3174 3075 2883
+Q 3245 2592 3245 2227
+L 3245 0
+L 2765 0
+L 2765 2042
+Q 2765 2509 2512 2768
+Q 2259 3027 1875 3027
+Q 1491 3027 1232 2764
+Q 973 2502 973 2042
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-193"/>
+     <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(66.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(100.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(157.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(212.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(229.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-23d" transform="translate(320.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(354 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(419.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(486.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(537.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(582.015625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(634.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-1e8" transform="translate(694.609375 0)"/>
+    </g>
+    <!-- odbiorców -->
+    <g style="fill: #595959" transform="translate(97.064555 293.271875) rotate(-90) scale(0.14 -0.14)">
+     <use xlink:href="#PlusJakartaSans-Regular-264"/>
+     <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(65.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(132.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(198.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(221.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(287.3125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(321.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-265" transform="translate(381.109375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(445.609375 0)"/>
+    </g>
+    <!-- (sufit 18–20) -->
+    <g style="fill: #595959" transform="translate(114.704555 296.476562) rotate(-90) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-2c0" d="M 1709 -77
+Q 1350 -77 1056 92
+Q 762 262 592 566
+Q 422 870 422 1267
+L 422 3430
+L 902 3430
+L 902 1325
+Q 902 909 1152 656
+Q 1402 403 1792 403
+Q 2189 403 2441 665
+Q 2694 928 2694 1389
+L 2694 3430
+L 3174 3430
+L 3174 0
+L 2694 0
+L 2694 422
+Q 2541 192 2285 57
+Q 2029 -77 1709 -77
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-33c" d="M 845 0
+L 845 2950
+L 160 2950
+L 160 3430
+L 845 3430
+L 845 3738
+Q 845 4096 1005 4342
+Q 1165 4589 1427 4717
+Q 1690 4845 1990 4845
+Q 2054 4845 2137 4835
+Q 2221 4826 2272 4813
+L 2272 4378
+Q 2227 4390 2150 4393
+Q 2074 4397 2042 4397
+Q 1734 4397 1529 4249
+Q 1325 4102 1325 3738
+L 1325 3430
+L 3328 3430
+L 3328 0
+L 2848 0
+L 2848 2950
+L 1325 2950
+L 1325 0
+L 845 0
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-3b5"/>
+     <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(29.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(80.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-33c" transform="translate(137.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(195.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(234.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(251.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(288.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3ab" transform="translate(351.59375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(408.390625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(468.390625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(541.59375 0)"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 151.738142 201.957038
+L 232.252258 268.97561
+L 312.766374 311.131749
+L 393.28049 339.988843
+" clip-path="url(#pd7005054f1)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6; stroke-linecap: square"/>
+    <defs>
+     <path id="m4959dfeaf5" d="M 0 6.5
+C 1.72382 6.5 3.377269 5.815119 4.596194 4.596194
+C 5.815119 3.377269 6.5 1.72382 6.5 0
+C 6.5 -1.72382 5.815119 -3.377269 4.596194 -4.596194
+C 3.377269 -5.815119 1.72382 -6.5 0 -6.5
+C -1.72382 -6.5 -3.377269 -5.815119 -4.596194 -4.596194
+C -5.815119 -3.377269 -6.5 -1.72382 -6.5 0
+C -6.5 1.72382 -5.815119 3.377269 -4.596194 4.596194
+C -3.377269 5.815119 -1.72382 6.5 0 6.5
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pd7005054f1)">
+     <use xlink:href="#m4959dfeaf5" x="151.738142" y="201.957038" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m4959dfeaf5" x="232.252258" y="268.97561" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m4959dfeaf5" x="312.766374" y="311.131749" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+     <use xlink:href="#m4959dfeaf5" x="393.28049" y="339.988843" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 561.58596 405
+L 772.78068 405
+L 772.78068 108
+L 561.58596 108
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_23">
+      <path d="M 561.58596 405
+L 561.58596 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="561.58596" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <!-- 0,25 -->
+      <g style="fill: #595959" transform="translate(546.060179 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-343"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(100.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(160.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_25">
+      <path d="M 643.28723 405
+L 643.28723 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="643.28723" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- 0,5 -->
+      <g style="fill: #595959" transform="translate(631.961449 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-343"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(100.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_27">
+      <path d="M 682.947219 405
+L 682.947219 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="682.947219" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <!-- 0,7 -->
+      <g style="fill: #595959" transform="translate(672.132219 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-343"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(100.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_29">
+      <path d="M 724.988501 405
+L 724.988501 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="724.988501" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- 1 -->
+      <g style="fill: #595959" transform="translate(722.391938 426.532) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_31">
+      <path d="M 764.648489 405
+L 764.648489 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #d5d2cb; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m8f88f2f6c5" x="764.648489" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <!-- 1,4 -->
+      <g style="fill: #595959" transform="translate(755.751927 426.532) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-347" d="M 2720 0
+L 2720 1126
+L 294 1126
+L 294 1542
+L 2720 4768
+L 3168 4768
+L 3168 1542
+L 3750 1542
+L 3750 1126
+L 3168 1126
+L 3168 0
+L 2720 0
+z
+M 2720 1542
+L 2720 4070
+L 826 1542
+L 2720 1542
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(64.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_33">
+      <defs>
+       <path id="mfd5326d172" d="M 0 0
+L 0 2
+" style="stroke: #595959; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mfd5326d172" x="583.076205" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mfd5326d172" x="616.985296" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#mfd5326d172" x="664.777475" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#mfd5326d172" x="698.686566" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mfd5326d172" x="712.569655" y="405" style="fill: #595959; stroke: #595959; stroke-width: 0.6"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_25">
+     <!-- OR (skala log), -->
+     <g style="fill: #1a1a1a" transform="translate(616.969648 449.21) scale(0.15 -0.15)">
+      <defs>
+       <path id="PlusJakartaSans-Regular-9f" d="M 2810 -77
+Q 2310 -77 1878 105
+Q 1446 288 1120 617
+Q 794 947 608 1398
+Q 422 1850 422 2387
+Q 422 2925 608 3376
+Q 794 3827 1120 4156
+Q 1446 4486 1878 4665
+Q 2310 4845 2810 4845
+Q 3309 4845 3741 4662
+Q 4173 4480 4499 4150
+Q 4826 3821 5011 3373
+Q 5197 2925 5197 2387
+Q 5197 1850 5011 1398
+Q 4826 947 4499 617
+Q 4173 288 3741 105
+Q 3309 -77 2810 -77
+z
+M 2810 403
+Q 3360 403 3782 672
+Q 4205 941 4445 1392
+Q 4685 1843 4685 2387
+Q 4685 2790 4547 3148
+Q 4410 3507 4160 3782
+Q 3910 4058 3568 4211
+Q 3226 4365 2810 4365
+Q 2394 4365 2051 4211
+Q 1709 4058 1459 3782
+Q 1210 3507 1072 3148
+Q 934 2790 934 2387
+Q 934 1843 1174 1392
+Q 1414 941 1836 672
+Q 2259 403 2810 403
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-227" d="M 493 0
+L 493 4845
+L 973 4845
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+       <path id="PlusJakartaSans-Regular-1d3" d="M 2118 -1408
+Q 1587 -1408 1193 -1171
+Q 800 -934 627 -563
+L 1069 -326
+Q 1171 -570 1433 -749
+Q 1696 -928 2106 -928
+Q 2419 -928 2681 -806
+Q 2944 -685 3104 -448
+Q 3264 -211 3264 134
+L 3264 685
+Q 3072 384 2745 217
+Q 2419 51 2042 51
+Q 1562 51 1178 281
+Q 794 512 573 905
+Q 352 1299 352 1779
+Q 352 2266 573 2656
+Q 794 3046 1174 3276
+Q 1555 3507 2042 3507
+Q 2419 3507 2739 3347
+Q 3059 3187 3264 2912
+L 3264 3430
+L 3744 3430
+L 3744 134
+Q 3744 -307 3536 -656
+Q 3328 -1005 2960 -1206
+Q 2592 -1408 2118 -1408
+z
+M 2067 531
+Q 2400 531 2669 700
+Q 2938 870 3101 1155
+Q 3264 1440 3264 1779
+Q 3264 2118 3101 2403
+Q 2938 2688 2669 2857
+Q 2400 3027 2067 3027
+Q 1728 3027 1453 2857
+Q 1178 2688 1021 2406
+Q 864 2125 864 1779
+Q 864 1440 1021 1155
+Q 1178 870 1450 700
+Q 1722 531 2067 531
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#PlusJakartaSans-Regular-9f"/>
+      <use xlink:href="#PlusJakartaSans-Regular-c6" transform="translate(87.796875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(151.890625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(168.890625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(198.390625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(249.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(304.09375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(361.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(384.203125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(441.40625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(458.40625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(481.3125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(546.8125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(613.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(642.515625 0)"/>
+     </g>
+     <!-- z kontrolami -->
+     <g style="fill: #1a1a1a" transform="translate(624.402851 468.11) scale(0.15 -0.15)">
+      <use xlink:href="#PlusJakartaSans-Regular-334"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(44.90625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(61.90625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(115.703125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(181.203125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(238.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(277.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(311.09375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(376.59375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(399.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(456.703125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(547.5 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_38"/>
+     <g id="text_26">
+      <!-- starszy o 1 -->
+      <g style="fill: #1a1a1a" transform="translate(492.887522 170.9535) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-2a4"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(50.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(88.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(145.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(179.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(230.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(275.515625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(329.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(346.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(411.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(428.609375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_39"/>
+     <g id="text_27">
+      <!-- starszy o 2+ -->
+      <g style="fill: #1a1a1a" transform="translate(481.197522 263.766) scale(0.14 -0.14)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-417" d="M 1702 0
+L 1702 1363
+L 339 1363
+L 339 1843
+L 1702 1843
+L 1702 3200
+L 2182 3200
+L 2182 1843
+L 3539 1843
+L 3539 1363
+L 2182 1363
+L 2182 0
+L 1702 0
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(50.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(88.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(145.90625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(179.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(230.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(275.515625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(329.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(346.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(411.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(428.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-417" transform="translate(488.609375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_40"/>
+     <g id="text_28">
+      <!-- młodszy o 1 -->
+      <g style="fill: #1a1a1a" transform="translate(482.107522 356.5785) scale(0.14 -0.14)">
+       <use xlink:href="#PlusJakartaSans-Regular-240"/>
+       <use xlink:href="#PlusJakartaSans-Regular-23d" transform="translate(90.796875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(124.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(190 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(256.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(307.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(352.515625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(406.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(423.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(488.609375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(505.609375 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_41">
+    <path d="M 724.988501 405
+L 724.988501 108
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #595959; stroke-width: 2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 561.58596 405
+L 561.58596 108
+" style="fill: none; stroke: #595959; stroke-width: 1.4; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 561.58596 405
+L 772.78068 405
+" style="fill: none; stroke: #595959; stroke-width: 1.4; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 663.73623 163.6875
+L 690.120584 163.6875
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_42">
+    <defs>
+     <path id="m06962d324d" d="M 0 4
+L 0 -4
+" style="stroke: #8b34c4; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m06962d324d" x="663.73623" y="163.6875" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_43">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m06962d324d" x="690.120584" y="163.6875" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_29">
+    <!-- 0,67 [0,59; 0,74] -->
+    <g style="fill: #1a1a1a" transform="translate(781.228469 169.3995) scale(0.14 -0.14)">
+     <defs>
+      <path id="PlusJakartaSans-Regular-3bd" d="M 563 -896
+L 563 4768
+L 1843 4768
+L 1843 4320
+L 1075 4320
+L 1075 -448
+L 1843 -448
+L 1843 -896
+L 563 -896
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-396" d="M 787 2726
+L 787 3430
+L 1299 3430
+L 1299 2726
+L 787 2726
+z
+M 659 -832
+L 659 -640
+Q 1043 -538 1062 0
+L 787 0
+L 787 704
+L 1299 704
+L 1299 166
+Q 1299 -678 659 -832
+z
+" transform="scale(0.015625)"/>
+      <path id="PlusJakartaSans-Regular-3bf" d="M 173 -896
+L 173 -448
+L 941 -448
+L 941 4320
+L 173 4320
+L 173 4768
+L 1453 4768
+L 1453 -896
+L 173 -896
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#PlusJakartaSans-Regular-343"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-349" transform="translate(100.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(159.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(214.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bd" transform="translate(231.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(262.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(335.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(362.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(424.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(484.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(514.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(531.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(605 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(632 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(677.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bf" transform="translate(740.296875 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 595.125753 256.5
+L 644.143705 256.5
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #8b34c4; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_44">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m06962d324d" x="595.125753" y="256.5" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_45">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m06962d324d" x="644.143705" y="256.5" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <!-- 0,41 [0,33; 0,50] -->
+    <g style="fill: #1a1a1a" transform="translate(781.228469 262.212) scale(0.14 -0.14)">
+     <use xlink:href="#PlusJakartaSans-Regular-343"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(100.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(163.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(200.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bd" transform="translate(217.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(248.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(322 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(349 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(409.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(470.8125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(501.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(518.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(591.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(618.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(680.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bf" transform="translate(753.40625 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 701.309432 349.3125
+L 729.599233 349.3125
+" clip-path="url(#pfcf94800b3)" style="fill: none; stroke: #234ce0; stroke-width: 2.6"/>
+   </g>
+   <g id="line2d_46">
+    <defs>
+     <path id="m3ccd10ae15" d="M 0 4
+L 0 -4
+" style="stroke: #234ce0; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m3ccd10ae15" x="701.309432" y="349.3125" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_47">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m3ccd10ae15" x="729.599233" y="349.3125" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <!-- 0,92 [0,82; 1,04] -->
+    <g style="fill: #1a1a1a" transform="translate(781.228469 355.0245) scale(0.14 -0.14)">
+     <use xlink:href="#PlusJakartaSans-Regular-343"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(100.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(159.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(219.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bd" transform="translate(236.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(268.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(341.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(368.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(431.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(491.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(522 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(539 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(576.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(603.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(676.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3bf" transform="translate(739.296875 0)"/>
+    </g>
+   </g>
+   <g id="line2d_48">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m4959dfeaf5" x="676.928407" y="163.6875" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_49">
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#m4959dfeaf5" x="619.634729" y="256.5" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_50">
+    <defs>
+     <path id="mf602d5a6d9" d="M -6.5 6.5
+L 6.5 6.5
+L 6.5 -6.5
+L -6.5 -6.5
+z
+" style="stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pfcf94800b3)">
+     <use xlink:href="#mf602d5a6d9" x="715.454333" y="349.3125" style="fill: #234ce0; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_32">
+   <!-- a -->
+   <g style="fill: #1a1a1a" transform="translate(4.79988 71.646) scale(0.17 -0.17)">
+    <defs>
+     <path id="PlusJakartaSans-Bold-12d" d="M 1446 -77
+Q 902 -77 576 192
+Q 250 461 250 922
+Q 250 1357 544 1645
+Q 838 1933 1453 2035
+L 2490 2202
+L 2490 2317
+Q 2490 2541 2314 2691
+Q 2138 2842 1850 2842
+Q 1574 2842 1369 2698
+Q 1165 2554 1069 2317
+L 384 2650
+Q 538 3059 947 3308
+Q 1357 3558 1882 3558
+Q 2310 3558 2633 3398
+Q 2957 3238 3142 2960
+Q 3328 2682 3328 2317
+L 3328 0
+L 2534 0
+L 2534 365
+Q 2125 -77 1446 -77
+z
+M 1120 954
+Q 1120 774 1254 668
+Q 1389 563 1600 563
+Q 1997 563 2243 809
+Q 2490 1056 2490 1421
+L 2490 1562
+L 1613 1414
+Q 1120 1325 1120 954
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Bold-12d"/>
+   </g>
+  </g>
+  <g id="text_33">
+   <!-- b -->
+   <g style="fill: #1a1a1a" transform="translate(479.988 71.646) scale(0.17 -0.17)">
+    <defs>
+     <path id="PlusJakartaSans-Bold-193" d="M 2291 -77
+Q 1952 -77 1661 41
+Q 1370 160 1178 390
+L 1178 0
+L 390 0
+L 390 4845
+L 1229 4845
+L 1229 3130
+Q 1414 3334 1686 3446
+Q 1958 3558 2298 3558
+Q 2790 3558 3187 3315
+Q 3584 3072 3817 2662
+Q 4051 2253 4051 1741
+Q 4051 1229 3820 816
+Q 3590 403 3193 163
+Q 2797 -77 2291 -77
+z
+M 2195 691
+Q 2483 691 2704 825
+Q 2925 960 3053 1197
+Q 3181 1434 3181 1741
+Q 3181 2042 3053 2278
+Q 2925 2515 2704 2652
+Q 2483 2790 2195 2790
+Q 1914 2790 1696 2652
+Q 1478 2515 1353 2278
+Q 1229 2042 1229 1741
+Q 1229 1434 1353 1197
+Q 1478 960 1696 825
+Q 1914 691 2195 691
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Bold-193"/>
+   </g>
+  </g>
+  <g id="text_34">
+   <!-- Im starszy odbiorca względem nadawcy, tym niższa stawka prawych swipe'ów -->
+   <g style="fill: #1a1a1a" transform="translate(9.59976 30.936) scale(0.22 -0.22)">
+    <defs>
+     <path id="PlusJakartaSans-Bold-5f" d="M 461 0
+L 461 4768
+L 1331 4768
+L 1331 0
+L 461 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-240" d="M 390 0
+L 390 3482
+L 1178 3482
+L 1178 3046
+Q 1318 3302 1574 3430
+Q 1830 3558 2150 3552
+Q 2502 3558 2787 3404
+Q 3072 3251 3226 2995
+Q 3405 3277 3683 3417
+Q 3962 3558 4307 3558
+Q 4678 3558 4969 3388
+Q 5261 3219 5427 2924
+Q 5594 2630 5594 2240
+L 5594 0
+L 4755 0
+L 4755 2042
+Q 4755 2387 4572 2588
+Q 4390 2790 4083 2790
+Q 3782 2790 3596 2585
+Q 3411 2381 3411 2042
+L 3411 0
+L 2573 0
+L 2573 2042
+Q 2573 2387 2390 2588
+Q 2208 2790 1901 2790
+Q 1594 2790 1411 2585
+Q 1229 2381 1229 2042
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-389" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-2a4" d="M 1715 -77
+Q 1158 -77 745 188
+Q 333 454 179 909
+L 806 1210
+Q 941 915 1181 748
+Q 1421 582 1715 582
+Q 1939 582 2076 681
+Q 2214 781 2214 954
+Q 2214 1107 2096 1190
+Q 1978 1274 1811 1318
+L 1242 1478
+Q 800 1600 573 1865
+Q 346 2131 346 2490
+Q 346 2810 512 3050
+Q 678 3290 966 3424
+Q 1254 3558 1632 3558
+Q 2125 3558 2502 3318
+Q 2880 3078 3040 2656
+L 2400 2355
+Q 2310 2592 2099 2733
+Q 1888 2874 1626 2874
+Q 1414 2874 1292 2778
+Q 1171 2682 1171 2528
+Q 1171 2381 1283 2297
+Q 1395 2214 1581 2163
+L 2138 1997
+Q 2566 1869 2800 1609
+Q 3034 1350 3034 986
+Q 3034 666 2867 429
+Q 2701 192 2403 57
+Q 2106 -77 1715 -77
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-2b0" d="M 1978 -38
+Q 1389 -38 1065 285
+Q 742 608 742 1197
+L 742 2733
+L 141 2733
+L 141 3482
+L 205 3482
+Q 461 3482 601 3616
+Q 742 3750 742 4006
+L 742 4275
+L 1581 4275
+L 1581 3482
+L 2381 3482
+L 2381 2733
+L 1581 2733
+L 1581 1242
+Q 1581 979 1721 838
+Q 1862 698 2170 698
+Q 2266 698 2394 717
+L 2394 0
+Q 2304 -13 2189 -25
+Q 2074 -38 1978 -38
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-28c" d="M 390 0
+L 390 3482
+L 1178 3482
+L 1178 2995
+Q 1312 3283 1555 3401
+Q 1798 3520 2118 3520
+L 2323 3520
+L 2323 2778
+L 2022 2778
+Q 1670 2778 1449 2557
+Q 1229 2336 1229 1939
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-334" d="M 90 0
+L 90 678
+L 1862 2733
+L 179 2733
+L 179 3482
+L 2982 3482
+L 2982 2797
+L 1248 742
+L 2995 742
+L 2995 0
+L 90 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-30c" d="M 813 -1408
+Q 672 -1408 537 -1385
+Q 403 -1363 294 -1306
+L 294 -608
+Q 378 -627 493 -646
+Q 608 -666 717 -666
+Q 1005 -666 1136 -534
+Q 1267 -403 1370 -186
+L 1446 0
+L 70 3482
+L 973 3482
+L 1875 1082
+L 2771 3482
+L 3680 3482
+L 2163 -352
+Q 1958 -858 1628 -1133
+Q 1299 -1408 813 -1408
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-264" d="M 2093 -77
+Q 1581 -77 1161 160
+Q 742 397 496 806
+Q 250 1216 250 1741
+Q 250 2266 496 2675
+Q 742 3085 1158 3321
+Q 1574 3558 2093 3558
+Q 2598 3558 3014 3321
+Q 3430 3085 3680 2675
+Q 3930 2266 3930 1741
+Q 3930 1216 3680 803
+Q 3430 390 3014 156
+Q 2598 -77 2093 -77
+z
+M 2093 691
+Q 2368 691 2585 825
+Q 2803 960 2928 1197
+Q 3053 1434 3053 1741
+Q 3053 2042 2928 2278
+Q 2803 2515 2585 2652
+Q 2368 2790 2093 2790
+Q 1805 2790 1587 2652
+Q 1370 2515 1245 2278
+Q 1120 2042 1120 1741
+Q 1120 1434 1245 1197
+Q 1370 960 1587 825
+Q 1805 691 2093 691
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-19b" d="M 2010 -77
+Q 1504 -77 1104 163
+Q 704 403 477 816
+Q 250 1229 250 1741
+Q 250 2253 480 2662
+Q 710 3072 1107 3315
+Q 1504 3558 2003 3558
+Q 2336 3558 2608 3446
+Q 2880 3334 3072 3130
+L 3072 4845
+L 3910 4845
+L 3910 0
+L 3117 0
+L 3117 390
+Q 2931 160 2640 41
+Q 2349 -77 2010 -77
+z
+M 2099 691
+Q 2381 691 2601 825
+Q 2822 960 2947 1197
+Q 3072 1434 3072 1741
+Q 3072 2042 2947 2278
+Q 2822 2515 2601 2652
+Q 2381 2790 2099 2790
+Q 1818 2790 1594 2652
+Q 1370 2515 1245 2278
+Q 1120 2042 1120 1741
+Q 1120 1434 1245 1197
+Q 1370 960 1594 825
+Q 1818 691 2099 691
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-1f7" d="M 390 3872
+L 390 4768
+L 1229 4768
+L 1229 3872
+L 390 3872
+z
+M 390 0
+L 390 3482
+L 1229 3482
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-194" d="M 2067 -77
+Q 1542 -77 1132 163
+Q 723 403 486 816
+Q 250 1229 250 1747
+Q 250 2266 486 2672
+Q 723 3078 1132 3318
+Q 1542 3558 2067 3558
+Q 2438 3558 2758 3427
+Q 3078 3296 3308 3065
+Q 3539 2835 3648 2528
+L 2912 2208
+Q 2816 2470 2589 2630
+Q 2362 2790 2067 2790
+Q 1792 2790 1577 2652
+Q 1363 2515 1241 2281
+Q 1120 2048 1120 1741
+Q 1120 1434 1241 1197
+Q 1363 960 1577 825
+Q 1792 691 2067 691
+Q 2368 691 2589 848
+Q 2810 1005 2912 1280
+L 3648 947
+Q 3546 646 3315 416
+Q 3085 186 2765 54
+Q 2445 -77 2067 -77
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-306" d="M 1267 0
+L 70 3482
+L 954 3482
+L 1677 1286
+L 2458 3482
+L 3200 3482
+L 3968 1286
+L 4698 3482
+L 5581 3482
+L 4384 0
+L 3635 0
+L 2829 2349
+L 2010 0
+L 1267 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-1d3" d="M 2080 -1408
+Q 1491 -1408 1046 -1129
+Q 602 -851 435 -390
+L 1216 -96
+Q 1293 -339 1520 -489
+Q 1747 -640 2080 -640
+Q 2458 -640 2701 -425
+Q 2944 -211 2944 173
+L 2944 550
+Q 2573 141 1939 141
+Q 1446 141 1065 365
+Q 685 589 467 976
+Q 250 1363 250 1856
+Q 250 2342 464 2726
+Q 678 3110 1059 3334
+Q 1440 3558 1920 3558
+Q 2598 3558 2989 3072
+L 2989 3482
+L 3782 3482
+L 3782 173
+Q 3782 -288 3561 -643
+Q 3341 -998 2957 -1203
+Q 2573 -1408 2080 -1408
+z
+M 2042 915
+Q 2438 915 2691 1177
+Q 2944 1440 2944 1850
+Q 2944 2253 2688 2521
+Q 2432 2790 2042 2790
+Q 1773 2790 1565 2665
+Q 1357 2541 1238 2329
+Q 1120 2118 1120 1850
+Q 1120 1581 1238 1369
+Q 1357 1158 1565 1036
+Q 1773 915 2042 915
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-227" d="M 390 0
+L 390 4845
+L 1229 4845
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-1cc" d="M 2042 -77
+Q 1504 -77 1101 166
+Q 698 410 474 822
+Q 250 1235 250 1747
+Q 250 2266 477 2675
+Q 704 3085 1094 3321
+Q 1485 3558 1978 3558
+Q 2515 3558 2892 3324
+Q 3270 3091 3472 2707
+Q 3674 2323 3674 1856
+Q 3674 1760 3664 1667
+Q 3654 1574 3629 1504
+L 1120 1504
+Q 1158 1114 1414 886
+Q 1670 659 2048 659
+Q 2336 659 2537 780
+Q 2739 902 2854 1107
+L 3533 774
+Q 3373 403 2973 163
+Q 2573 -77 2042 -77
+z
+M 1978 2867
+Q 1664 2867 1437 2678
+Q 1210 2490 1139 2144
+L 2778 2144
+Q 2752 2464 2531 2665
+Q 2310 2867 1978 2867
+z
+M 1869 -1517
+Q 1466 -1517 1222 -1299
+Q 979 -1082 979 -755
+Q 979 -390 1216 -112
+Q 1453 166 1946 250
+L 2131 250
+L 2131 0
+Q 1933 -38 1798 -214
+Q 1664 -390 1664 -634
+Q 1664 -794 1769 -877
+Q 1875 -960 2003 -960
+Q 2112 -960 2195 -928
+Q 2278 -896 2368 -826
+L 2547 -1306
+Q 2413 -1402 2246 -1459
+Q 2080 -1517 1869 -1517
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-1a2" d="M 2042 -77
+Q 1504 -77 1101 166
+Q 698 410 474 822
+Q 250 1235 250 1747
+Q 250 2266 477 2675
+Q 704 3085 1094 3321
+Q 1485 3558 1978 3558
+Q 2515 3558 2892 3324
+Q 3270 3091 3472 2707
+Q 3674 2323 3674 1856
+Q 3674 1760 3664 1667
+Q 3654 1574 3629 1504
+L 1120 1504
+Q 1158 1114 1414 886
+Q 1670 659 2048 659
+Q 2336 659 2537 780
+Q 2739 902 2854 1107
+L 3533 774
+Q 3373 403 2973 163
+Q 2573 -77 2042 -77
+z
+M 1978 2867
+Q 1664 2867 1437 2678
+Q 1210 2490 1139 2144
+L 2778 2144
+Q 2752 2464 2531 2665
+Q 2310 2867 1978 2867
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-246" d="M 390 0
+L 390 3482
+L 1178 3482
+L 1178 3053
+Q 1318 3302 1574 3430
+Q 1830 3558 2163 3558
+Q 2547 3558 2841 3388
+Q 3136 3219 3305 2924
+Q 3475 2630 3475 2240
+L 3475 0
+L 2637 0
+L 2637 2042
+Q 2637 2387 2441 2588
+Q 2246 2790 1933 2790
+Q 1619 2790 1424 2585
+Q 1229 2381 1229 2042
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-394" d="M 659 -998
+L 659 -582
+Q 1101 -474 1165 0
+L 787 0
+L 787 896
+L 1632 896
+L 1632 346
+Q 1632 -794 659 -998
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-337" d="M 90 0
+L 90 678
+L 1862 2733
+L 179 2733
+L 179 3482
+L 2982 3482
+L 2982 2797
+L 1248 742
+L 2995 742
+L 2995 0
+L 90 0
+z
+M 1126 4096
+L 1126 4979
+L 2003 4979
+L 2003 4096
+L 1126 4096
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-222" d="M 390 0
+L 390 4845
+L 1229 4845
+L 1229 2099
+L 2547 3482
+L 3590 3482
+L 2304 2080
+L 3616 0
+L 2656 0
+L 1683 1549
+L 1229 1056
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-287" d="M 390 -1280
+L 390 3482
+L 1178 3482
+L 1178 3078
+Q 1363 3302 1651 3430
+Q 1939 3558 2298 3558
+Q 2790 3558 3187 3315
+Q 3584 3072 3817 2662
+Q 4051 2253 4051 1741
+Q 4051 1229 3820 816
+Q 3590 403 3193 163
+Q 2797 -77 2291 -77
+Q 1971 -77 1696 28
+Q 1421 134 1229 333
+L 1229 -1280
+L 390 -1280
+z
+M 2195 691
+Q 2483 691 2704 825
+Q 2925 960 3053 1197
+Q 3181 1434 3181 1741
+Q 3181 2042 3053 2278
+Q 2925 2515 2704 2652
+Q 2483 2790 2195 2790
+Q 1914 2790 1696 2652
+Q 1478 2515 1353 2278
+Q 1229 2042 1229 1741
+Q 1229 1434 1353 1197
+Q 1478 960 1696 825
+Q 1914 691 2195 691
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-1e8" d="M 390 0
+L 390 4845
+L 1229 4845
+L 1229 3130
+Q 1376 3341 1619 3449
+Q 1862 3558 2163 3558
+Q 2547 3558 2841 3388
+Q 3136 3219 3305 2924
+Q 3475 2630 3475 2240
+L 3475 0
+L 2637 0
+L 2637 2042
+Q 2637 2387 2438 2588
+Q 2240 2790 1933 2790
+Q 1626 2790 1427 2585
+Q 1229 2381 1229 2042
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-3d2" d="M 723 2957
+L 614 4768
+L 1370 4768
+L 1267 2957
+L 723 2957
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-265" d="M 2093 -77
+Q 1581 -77 1161 160
+Q 742 397 496 806
+Q 250 1216 250 1741
+Q 250 2266 496 2675
+Q 742 3085 1158 3321
+Q 1574 3558 2093 3558
+Q 2598 3558 3014 3321
+Q 3430 3085 3680 2675
+Q 3930 2266 3930 1741
+Q 3930 1216 3680 803
+Q 3430 390 3014 156
+Q 2598 -77 2093 -77
+z
+M 2093 691
+Q 2368 691 2585 825
+Q 2803 960 2928 1197
+Q 3053 1434 3053 1741
+Q 3053 2042 2928 2278
+Q 2803 2515 2585 2652
+Q 2368 2790 2093 2790
+Q 1805 2790 1587 2652
+Q 1370 2515 1245 2278
+Q 1120 2042 1120 1741
+Q 1120 1434 1245 1197
+Q 1370 960 1587 825
+Q 1805 691 2093 691
+z
+M 1677 4096
+L 2093 5203
+L 3181 5203
+L 2503 4096
+L 1677 4096
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Bold-5f"/>
+    <use xlink:href="#PlusJakartaSans-Bold-240" transform="translate(27.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(120.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(138.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2b0" transform="translate(189.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(230.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-28c" transform="translate(288.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(326.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-334" transform="translate(377.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(425.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(484.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-264" transform="translate(501.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-19b" transform="translate(567.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-193" transform="translate(634.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1f7" transform="translate(701.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-264" transform="translate(726.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-28c" transform="translate(791.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-194" transform="translate(829.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(889.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(947.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(965.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-334" transform="translate(1054.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1d3" transform="translate(1102.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-227" transform="translate(1167.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1cc" transform="translate(1192.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-19b" transform="translate(1253.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1a2" transform="translate(1320.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-240" transform="translate(1382.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(1474.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-246" transform="translate(1492.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(1551.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-19b" transform="translate(1609.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(1676.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(1734.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-194" transform="translate(1822.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(1882.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-394" transform="translate(1937.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(1973.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2b0" transform="translate(1991.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(2032.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-240" transform="translate(2090.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(2183.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-246" transform="translate(2201.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1f7" transform="translate(2260.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-337" transform="translate(2285.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(2333.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-334" transform="translate(2385.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(2433.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(2491.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(2509 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2b0" transform="translate(2560.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(2601.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(2659.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-222" transform="translate(2747.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(2805.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(2863.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-287" transform="translate(2881.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-28c" transform="translate(2948.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(2985.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(3043.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(3132.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-194" transform="translate(3189.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1e8" transform="translate(3250.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(3309.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(3327.6875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(3378.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1f7" transform="translate(3466.390625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-287" transform="translate(3491.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1a2" transform="translate(3558.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-3d2" transform="translate(3620 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-265" transform="translate(3651.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(3715.296875 0)"/>
+   </g>
+  </g>
+  <g id="text_35">
+   <!-- N = 93 717 swipe'y; (b) pooled logit, SE klastrowane dwustronnie; status: post hoc (audyt). Dane: v1. -->
+   <g style="fill: #595959" transform="translate(9.59976 530.412) scale(0.14 -0.14)">
+    <defs>
+     <path id="PlusJakartaSans-Regular-94" d="M 563 0
+L 563 4768
+L 1011 4768
+L 3635 1005
+L 3635 4768
+L 4147 4768
+L 4147 0
+L 3699 0
+L 1075 3789
+L 1075 0
+L 563 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-41f" d="M 499 2118
+L 499 2598
+L 3379 2598
+L 3379 2118
+L 499 2118
+z
+M 499 614
+L 499 1094
+L 3379 1094
+L 3379 614
+L 499 614
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-38a" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-d6" d="M 2170 -77
+Q 1715 -77 1344 96
+Q 973 269 717 560
+Q 461 851 352 1203
+L 813 1376
+Q 979 890 1331 637
+Q 1683 384 2170 384
+Q 2630 384 2915 601
+Q 3200 819 3200 1178
+Q 3200 1530 3008 1722
+Q 2816 1914 2458 2016
+L 1600 2272
+Q 1094 2419 822 2764
+Q 550 3110 550 3552
+Q 550 3930 736 4221
+Q 922 4512 1245 4678
+Q 1568 4845 1978 4845
+Q 2406 4845 2748 4688
+Q 3091 4531 3328 4275
+Q 3565 4019 3667 3706
+L 3219 3526
+Q 3066 3949 2742 4166
+Q 2419 4384 1984 4384
+Q 1574 4384 1318 4169
+Q 1062 3955 1062 3590
+Q 1062 3296 1248 3062
+Q 1434 2829 1818 2714
+L 2573 2490
+Q 3136 2323 3424 2009
+Q 3712 1696 3712 1222
+Q 3712 838 3517 547
+Q 3322 256 2973 89
+Q 2624 -77 2170 -77
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-2c" d="M 563 0
+L 563 4768
+L 3635 4768
+L 3635 4288
+L 1075 4288
+L 1075 2630
+L 3507 2630
+L 3507 2150
+L 1075 2150
+L 1075 480
+L 3635 480
+L 3635 0
+L 563 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-393" d="M 659 0
+L 659 704
+L 1171 704
+L 1171 0
+L 659 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-24" d="M 563 0
+L 563 4768
+L 2131 4768
+Q 2842 4768 3366 4477
+Q 3891 4186 4179 3651
+Q 4467 3117 4467 2387
+Q 4467 1664 4179 1126
+Q 3891 589 3366 294
+Q 2842 0 2131 0
+L 563 0
+z
+M 1075 480
+L 2131 480
+Q 2682 480 3085 713
+Q 3488 947 3709 1376
+Q 3930 1805 3930 2387
+Q 3930 2970 3706 3395
+Q 3482 3821 3078 4054
+Q 2675 4288 2131 4288
+L 1075 4288
+L 1075 480
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-305" d="M 1408 0
+L 70 3430
+L 608 3430
+L 1651 653
+L 2694 3430
+L 3238 3430
+L 1888 0
+L 1408 0
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Regular-94"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(73.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(90.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(151.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(168.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(227.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-38a" transform="translate(288.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(305.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(360.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(397.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(451.484375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(468.484375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(518.390625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(598.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(621 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(687.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3d2" transform="translate(749.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(773.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(827.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(857.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(874.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(904.390625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(971.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1000.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(1017.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1084.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1149.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1215.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(1238.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(1299.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1366.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1383.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1406.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(1471.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1538.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(1560.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(1599.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1626.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-d6" transform="translate(1643.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c" transform="translate(1708.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1769.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(1786.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1841.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1864.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(1921.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(1972.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(2011.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(2044.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(2109.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2187.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(2244.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(2301.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2363.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(2380.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(2446.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(2526.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(2583.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(2634.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(2673.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(2707.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(2772.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(2830.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(2887.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(2910.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(2971.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3002.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(3019.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3070.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3108.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3164.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(3203.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(3260.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-395" transform="translate(3311.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3339.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(3356.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(3423.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(3489.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3540.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3578.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1e8" transform="translate(3595.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(3653.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(3718.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3778.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(3795.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3825.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(3882.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(3939.625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(4006.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(4059.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(4098.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-393" transform="translate(4128.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4156.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-24" transform="translate(4173.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(4247.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(4304.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(4361.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-395" transform="translate(4423.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4451.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-305" transform="translate(4468.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(4520.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-393" transform="translate(4557.40625 0)"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd7005054f1">
+   <rect x="67.19832" y="108" width="374.39064" height="297"/>
+  </clipPath>
+  <clipPath id="pfcf94800b3">
+   <rect x="561.58596" y="108" width="211.19472" height="297"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h0897e0ab2a" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="none"/>
+   <path d="M -36 36
+L 36 -36
+M -32 40
+L 40 -32
+M -28 44
+L 44 -28
+M -24 48
+L 48 -24
+M -20 52
+L 52 -20
+M -16 56
+L 56 -16
+M -12 60
+L 60 -12
+M -8 64
+L 64 -8
+M -4 68
+L 68 -4
+M 0 72
+L 72 0
+M 4 76
+L 76 4
+M 8 80
+L 80 8
+M 12 84
+L 84 12
+M 16 88
+L 88 16
+M 20 92
+L 92 20
+M 24 96
+L 96 24
+M 28 100
+L 100 28
+M 32 104
+L 104 32
+M 36 108
+L 108 36
+" style="fill: #d5d2cb; stroke: #d5d2cb; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>
