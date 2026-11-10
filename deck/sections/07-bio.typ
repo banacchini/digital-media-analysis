@@ -21,10 +21,11 @@
   modul: "Moduł 5 · staranność bio (H3a)",
   title: [Bio: związek niezerowy, wielkość niepewna],
   steps: ((fig: "F5_s3"),),
+  w: 70%,
   jak: [OR M2 #cv("h3a-m2"), M1 #c("h3a-m1"), M3 #c("h3a-m3"), z kontrolą aktywności #c("h3a-activity-m2").],
   nie: [Związek, nie efekt; bez identyfikacji w obrębie odbiorcy. Górna granica 90% CI (#c("h3a-m2-hi90")) przekracza margines.],
   side: block(width: 100%, fill: track, radius: 6pt, inset: (x: 9pt, y: 7pt))[
-    #set text(size: 14pt)
+    #set text(size: 12pt)
     #set par(leading: 0.4em, spacing: 0.5em)
     #label("Wrażliwość (M2 i M3)")
     #v(2pt)

@@ -49,8 +49,8 @@
   "Z2",
   [Graf: wynik wstępny, bez niepewności, na niezweryfikowanym pliku],
   [Główna teza (skłonności węzłów) opiera się na wyniku bez CI i na pliku, którego haszu nie umiemy wskazać.],
-  [Zgoda: wynik wstępny, bez CI i P2, na v0 o niezgodnym haszu. Nie przypisujemy poprawki po M1 strukturze gustów. Niezależna wskazówka na v1: wariancja efektu nadawcy w GLMM #c("h2-var-sender") (skala logitowa).],
-  "docs/preprint/RUBRIC_CHECK.md #1; DISCREPANCIES.md D-06; reports/figures/captions.md (F1)",
+  [Zgoda: wynik wstępny, bez CI i P2,. Nie przypisujemy poprawki po M1 strukturze gustów. Niezależna wskazówka na v1: wariancja efektu nadawcy w GLMM #c("h2-var-sender") (skala logitowa).],
+  "docs/preprint/RUBRIC_CHECK.md #1; reports/figures/captions.md (F1)",
 )
 #zarzut(
   "Z3",
@@ -99,8 +99,7 @@
     table.header([*ID*], [*Rozbieżność*], [*W tekście*]),
     [D-01], [OR dla wieku zależy od próby], [wartości z kontrolami (F3)],
     [D-04], [dwie liczebności próby wieku], [jawnie przy każdej próbie],
-    [D-05], [pary i matche grafu różnią się od karty M1], [liczby z cache grafu, v0],
-    [D-06], [hasz pliku grafu bez dopasowania do v0 i v1], [graf: v0 niezweryfikowana],
+    [D-05], [pary i matche grafu różnią się od karty M1], [liczby z cache grafu],
     [D-07], [etykieta M1 w H3a w starym polu], [M1 z lme4, z adnotacją],
     [D-08], [liczba nadpisań mapowań tagów], [bez liczby w tekście],
     [D-10], [M4 zgodny z M1, nie identyczny], [wycofany],

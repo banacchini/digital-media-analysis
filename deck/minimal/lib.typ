@@ -35,11 +35,11 @@
 )
 #let _chip-data(v) = box(stroke: 1pt + ink, radius: 3pt, inset: (x: 6pt, y: 2.5pt), text(size: fsm)[dane #v])
 
-#let chip-row(ids, status: none, show-status: true) = {
+#let chip-row(ids, status: none, show-status: true, data: true) = {
   let labs = if status != none { (status,) } else { ids.map(i => _get(i, "chip").split("/")).flatten().dedup() }
   let vers = ids.map(i => ver(i)).dedup().join(" / ")
   let items = if show-status { labs.map(status-chip) } else { () }
-  items.push(_chip-data(vers))
+  if data { items.push(_chip-data(vers)) }
   items.join(h(5pt))
 }
 #let chips-of(ids) = ids.map(i => _get(i, "chip").split("/")).flatten().dedup().map(l => status-chip(l, words: false)).join(h(4pt))

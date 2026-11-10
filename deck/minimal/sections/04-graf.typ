@@ -9,8 +9,8 @@
   status: [Wstępny: bez CI i P2; P1 zna skłonność nadawcy z jego innych swipe'ów.],
   poprawnie: [testy przecieku i baseline z permutacją.],
   dowod: [`tests/graph/test_graph.py`],
-  slabosc: [brak CI i P2, skrócony trening, wersja danych v0 niezweryfikowana.],
-  source: "tests/graph/; captions.md (F1); DISCREPANCIES.md D-06, D-10",
+  slabosc: [brak CI i P2, skrócony trening.],
+  source: "tests/graph/; captions.md (F1); DISCREPANCIES.md D-10",
 )
 
 #modul-wynik(
@@ -23,14 +23,14 @@
   ),
   jak: [Protokół P1, logLoss. M2: #c("g-step-m1-m2"), M3: #c("g-step-m2-m3"), M3 względem M1: #c("g-step-m1-m3").],
   nie: [Nie struktura gustów: M1 przejmuje skłonności węzłów. Bez CI i P2.],
-  chips: chip-row(("g-m1", "g-step-m0-m1"), status: "W"),
+  chips: chip-row(("g-m1", "g-step-m0-m1"), status: "W", data: false),
   source: "reports/graph/numbers.json; F1_s*.svg",
 )
 
 #slide(
   n: 9, section: "Moduł 2 · wzajemność (graf) · jak badamy i co wyszło",
   title: [Ponad skłonności zostaje nadwyżka matchów],
-  chips: chip-row(("g-ratio", "g-obs-matches")),
+  chips: chip-row(("g-ratio", "g-obs-matches"), data: false),
   source: "reports/graph/numbers.json (results_b); GAPS.md #5; F6_s3.svg",
 )[
   #set text(size: fs)

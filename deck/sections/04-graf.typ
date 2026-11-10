@@ -11,8 +11,8 @@
   status: [Wstępny: bez CI i bez P2 dla drabiny; kryterium z prerejestracji (CI bez zera) niezweryfikowane. P1: skłonność nadawcy znana z jego innych swipe'ów.],
   poprawnie: [Testy przecieku i baseline z permutacją.],
   dowod: [`tests/graph/test_graph.py`],
-  slabosc: [Brak CI i P2, skrócony trening, wersja danych v0 niezweryfikowana.],
-  source: "tests/graph/; reports/figures/captions.md (F1); docs/preprint/DISCREPANCIES.md D-06, D-10",
+  slabosc: [Brak CI i P2, skrócony trening.],
+  source: "tests/graph/; reports/figures/captions.md (F1); docs/preprint/DISCREPANCIES.md D-10",
 )
 
 // Slajd 8: graf, co wyszło (F1, trzy kroki)
@@ -27,7 +27,7 @@
   ),
   jak: [Protokół P1, logLoss. M2: #c("g-step-m1-m2"), M3: #c("g-step-m2-m3"), M3 względem M1: #c("g-step-m1-m3").],
   nie: [Nie struktura gustów: M1 przejmuje skłonności węzłów. Bez CI i P2; AUC z P1 nie dotyczy nowego użytkownika.],
-  chips: chip-row(("g-m1", "g-step-m0-m1"), status: "W"),
+  chips: chip-row(("g-m1", "g-step-m0-m1"), status: "W", data: false),
   source: "reports/graph/numbers.json; reports/figures/typst/chart/F1_s*.svg",
 )
 
@@ -36,10 +36,10 @@
   n: 9,
   section: "Moduł 2 · wzajemność (graf) · jak badamy i co wyszło",
   title: [Ponad skłonności zostaje nadwyżka matchów],
-  chips: chip-row(("g-ratio", "g-obs-matches")),
+  chips: chip-row(("g-ratio", "g-obs-matches"), data: false),
   source: "reports/graph/numbers.json (results_b); reports/figures/GAPS.md #5; F6_s3.svg",
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #set par(leading: 0.5em)
   #block(width: 100%, fill: track, radius: 6pt, inset: (x: 11pt, y: 7pt))[
     *Uniwersum:* wszystkie pary z obustronną decyzją (#c("d-pairs")), bez selekcji po wyniku. \

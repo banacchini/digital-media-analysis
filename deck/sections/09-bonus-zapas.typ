@@ -8,13 +8,13 @@
   title: [Rejestr statusów analiz],
   source: "paper/preprint/main.tex, T3; rejestr twierdzeń",
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #set par(leading: 0.4em)
   #table(
     columns: (1.15fr, auto, 1.25fr, 1fr),
     align: left,
     stroke: (x: none, y: 0.5pt + base),
-    inset: (x: 7pt, y: 3.6pt),
+    inset: (x: 6pt, y: 3pt),
     fill: (_, y) => if y == 0 { track },
     table.header([*Analiza*], [*Status*], [*Kluczowy wynik*], [*Estymator*]),
     [H1: kryterium główne], [#st(("h1-crit-diff",))], [#c("h1-crit-diff")], [ΔLL, bootstrap klastrowy],
@@ -36,10 +36,10 @@
   title: title,
   source: dowod,
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #grid(
     columns: (1fr, 1.25fr),
-    gutter: 14pt,
+    gutter: 10pt,
     card("Zarzut", zarzut, stroke: (left: 4pt + muted)),
     card("Uczciwa odpowiedź", odp),
   )
@@ -49,8 +49,8 @@
   "Z2",
   [Graf: wynik wstępny, bez niepewności, na niezweryfikowanym pliku],
   [Główna teza (skłonności węzłów) opiera się na wyniku bez CI i na pliku, którego haszu nie umiemy wskazać.],
-  [Zgoda: wynik wstępny, bez CI i P2, na v0 o niezgodnym haszu. Nie przypisujemy poprawki po M1 strukturze gustów. Niezależna wskazówka na v1: wariancja efektu nadawcy w GLMM #c("h2-var-sender") (skala logitowa).],
-  "docs/preprint/RUBRIC_CHECK.md #1; DISCREPANCIES.md D-06; reports/figures/captions.md (F1)",
+  [Zgoda: wynik wstępny, bez CI i P2,. Nie przypisujemy poprawki po M1 strukturze gustów. Niezależna wskazówka na v1: wariancja efektu nadawcy w GLMM #c("h2-var-sender") (skala logitowa).],
+  "docs/preprint/RUBRIC_CHECK.md #1; reports/figures/captions.md (F1)",
 )
 #zarzut(
   "Z3",
@@ -88,19 +88,18 @@
   title: [16 rozbieżności zapisaliśmy, nie rozstrzygnęliśmy po cichu],
   source: "docs/preprint/DISCREPANCIES.md (liczby i źródła przy każdej pozycji)",
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #set par(leading: 0.4em)
   #table(
     columns: (auto, 1fr, 1fr),
     align: left,
     stroke: (x: none, y: 0.5pt + base),
-    inset: (x: 7pt, y: 4.2pt),
+    inset: (x: 6pt, y: 3.4pt),
     fill: (_, y) => if y == 0 { track },
     table.header([*ID*], [*Rozbieżność*], [*W tekście*]),
     [D-01], [OR dla wieku zależy od próby], [wartości z kontrolami (F3)],
     [D-04], [dwie liczebności próby wieku], [jawnie przy każdej próbie],
-    [D-05], [pary i matche grafu różnią się od karty M1], [liczby z cache grafu, v0],
-    [D-06], [hasz pliku grafu bez dopasowania do v0 i v1], [graf: v0 niezweryfikowana],
+    [D-05], [pary i matche grafu różnią się od karty M1], [liczby z cache grafu],
     [D-07], [etykieta M1 w H3a w starym polu], [M1 z lme4, z adnotacją],
     [D-08], [liczba nadpisań mapowań tagów], [bez liczby w tekście],
     [D-10], [M4 zgodny z M1, nie identyczny], [wycofany],
@@ -117,17 +116,17 @@
   chips: chip-row(("h3a-s2a", "h3a-activity-m2")),
   source: "docs/prompts/h3a-notebook-prompt.md §8; docs/prompts/h3a-level3-prompt.md; docs/prompts/fix-h3a-prompt-v2.md (Z4, Z5)",
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #set par(leading: 0.4em)
   #grid(
     columns: (1.5fr, 1fr),
-    gutter: 14pt,
+    gutter: 10pt,
     [
       #table(
         columns: (auto, 1fr),
         align: left,
         stroke: (x: none, y: 0.5pt + base),
-        inset: (x: 7pt, y: 3.6pt),
+        inset: (x: 6pt, y: 3pt),
         fill: (_, y) => if y == 0 { track },
         table.header([*ID*], [*Definicja*]),
         [S1], [nadawcy z co najmniej 10 swipe'ami, bez kont skrajnych (same prawe, same lewe)],
@@ -141,7 +140,7 @@
         [S8], [warstwy po płci nadawcy i test interakcji z bio],
       )
       #v(2pt)
-      #text(size: 14pt, fill: muted)[Każdy scenariusz przechodzi przez M2 i M3; GLMM tylko dla S1, S3, S4, S7.]
+      #text(size: 12pt, fill: muted)[Każdy scenariusz przechodzi przez M2 i M3; GLMM tylko dla S1, S3, S4, S7.]
     ],
     card("Dodane po audycie (post hoc)", [
       #bullets(

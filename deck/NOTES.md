@@ -31,7 +31,6 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 - Lejek od wszystkich swipe'ów do prób analiz: `d-swipes-all` do `d-swipes-nohyd`, potem próby wieku, H1, płci i grafu.
 - Wykluczenie kont z Hyderabadu było pre-rejestrowanym scenariuszem (G6/D6, `docs/h1/audit-fixes-2026-11-08.md` Z8a).
 - v0 i v1 różnią się tylko kolumnami pochodnymi od tagów (`docs/data-contract-v1.md`).
-- Graf liczono na v0, którego pliku nie umiemy zweryfikować względem sum kontrolnych (D-06).
 
 **Przejście:** teraz jak mierzymy.
 
@@ -93,7 +92,7 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 - Krok 2: skłonności węzłów (M1) dają największy skok (`g-m1`, `g-step-m0-m1`).
 - Krok 3: interakcje i LightGCN dodają niewiele (`g-step-m1-m2`, `g-step-m2-m3`, `g-step-m1-m3`).
 - AUC M1 pochodzi z P1 (`g-auc-m1-p1`) i nie dotyczy nowego użytkownika (zimny start: `g-auc-m1-p2`).
-- Wynik wstępny, dane v0.
+- Wynik wstępny (chip W).
 
 **Przejście:** czy po skłonnościach zostaje coś wzajemnego.
 

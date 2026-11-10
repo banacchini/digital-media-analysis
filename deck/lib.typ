@@ -37,47 +37,47 @@
 #let status-chip(label, words: true) = box(
   fill: ink,
   radius: 4pt,
-  inset: (x: 8pt, y: 4pt),
-  text(size: 14pt, fill: bg, weight: "bold")[#label]
-    + if words { text(size: 14pt, fill: bg)[ #status-words.at(label, default: "")] },
+  inset: (x: 6pt, y: 3pt),
+  text(size: 12pt, fill: bg, weight: "bold")[#label]
+    + if words { text(size: 12pt, fill: bg)[ #status-words.at(label, default: "")] },
 )
 #let _chip-data(v) = box(
   stroke: 1.2pt + ink,
   radius: 4pt,
   inset: (x: 8pt, y: 3pt),
-  text(size: 14pt, fill: ink)[dane #v],
+  text(size: 12pt, fill: ink)[dane #v],
 )
 
 // ids: id twierdzeń z rejestru; status/wersja pochodzą z claims.json.
 // status: wymuszenie etykiety (np. "W" dla wyniku wstępnego); show-status: false dla slajdów bez wyniku.
-#let chip-row(ids, status: none, show-status: true) = {
+#let chip-row(ids, status: none, show-status: true, data: true) = {
   let labs = if status != none { (status,) } else {
     ids.map(i => _get(i, "chip").split("/")).flatten().dedup()
   }
   let vers = ids.map(i => ver(i)).dedup().join(" / ")
   let items = if show-status { labs.map(status-chip) } else { () }
-  items.push(_chip-data(vers))
+  if data { items.push(_chip-data(vers)) }
   items.join(h(6pt))
 }
 
 // --- elementy ---
-#let label(t) = text(size: 14pt, fill: accent, weight: "bold", tracking: 0.6pt)[#upper(t)]
+#let label(t) = text(size: 12pt, fill: accent, weight: "bold", tracking: 0.6pt)[#upper(t)]
 
-#let src(t) = text(size: 14pt, fill: muted)[#t]
+#let src(t) = text(size: 12pt, fill: muted)[#t]
 
 #let card(lbl, body, fill: track, stroke: none) = block(
   width: 100%,
   fill: fill,
   stroke: stroke,
   radius: 6pt,
-  inset: (x: 11pt, y: 8pt),
+  inset: (x: 9pt, y: 5pt),
 )[
   #label(lbl)
   #v(2pt)
   #body
 ]
 
-#let pill(t, fill: base, color: ink, size: 14pt) = box(
+#let pill(t, fill: base, color: ink, size: 12pt) = box(
   fill: fill,
   radius: 4pt,
   inset: (x: 7pt, y: 4pt),
@@ -92,7 +92,7 @@
     #grid(
       columns: (1fr, auto),
       align: (left + horizon, right + horizon),
-      text(size: 14pt, fill: muted, tracking: 0.5pt)[#upper(section)],
+      text(size: 12pt, fill: muted, tracking: 0.5pt)[#upper(section)],
       if chips != none { chips },
     )
   ],
@@ -101,17 +101,17 @@
       columns: (1fr, auto),
       align: (left + bottom, right + bottom),
       if source != none { src[Źródło: #source] },
-      text(size: 14pt, fill: muted)[#n],
+      text(size: 12pt, fill: muted)[#n],
     )
   ],
 )[
-  #block(text(font: head-font, size: 34pt, weight: "bold", fill: ink)[#par(leading: 0.38em, title)])
+  #block(text(font: head-font, size: 30pt, weight: "bold", fill: ink)[#par(leading: 0.38em, title)])
   #v(2pt)
   #body
 ]
 
 // --- wykres ---
-#let chart(name, w: 76%) = align(center, image("/reports/figures/typst/chart/" + name + ".svg", width: w))
+#let chart(name, w: 82%) = align(center, image("/reports/figures/typst/chart/" + name + ".svg", width: w))
 
 // --- wzorzec modułu: jak badamy ---
 #let modul-metoda(
@@ -134,7 +134,7 @@
   chips: chips,
   source: source,
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #set par(leading: 0.5em)
   #grid(
     columns: (1fr, 1fr),
@@ -147,13 +147,13 @@
       width: 100%,
       fill: track,
       radius: 6pt,
-      inset: (x: 11pt, y: 8pt),
+      inset: (x: 9pt, y: 5pt),
       stroke: (left: 4pt + accent),
     )[
       #label("Poprawnie")
       #v(2pt)
       #poprawnie
-      #text(size: 14pt, fill: muted)[ Dowód: #dowod]
+      #text(size: 12pt, fill: muted)[ Dowód: #dowod]
       #v(3pt)
       #label("Słabość")
       #v(2pt)
@@ -173,7 +173,7 @@
   nie: [],
   chips: none,
   source: none,
-  w: 76%,
+  w: 82%,
   extra: none,
   side: none,
 ) = {
@@ -186,7 +186,7 @@
       chips: chips,
       source: source,
     )[
-      #set text(size: 20pt)
+      #set text(size: 18pt)
       #set par(leading: 0.5em)
       #if last and side != none {
         grid(columns: (w, 1fr), gutter: 10pt, align: horizon, chart(st.fig, w: 100%), side)
@@ -197,7 +197,7 @@
       #if last {
         grid(
           columns: (1fr, 1fr),
-          gutter: 12pt,
+          gutter: 10pt,
           card("Jak to policzyliśmy", jak),
           card("Czego to nie znaczy", nie, stroke: (left: 4pt + muted)),
         )

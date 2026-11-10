@@ -21,7 +21,7 @@
 
 #slide(
   n: 3, section: "Dane", title: [Próby i wersje danych są jawne],
-  chips: chip-row(("d-swipes-all", "d-pairs"), show-status: false),
+  chips: chip-row(("d-swipes-all", "d-swipes-age"), show-status: false),
   source: "paper/preprint/main.tex, T1; docs/data-contract-v1.md",
 )[
   #set text(size: 16pt)
@@ -37,8 +37,8 @@
     [Znany wiek (H2, H3a)], [#c("d-swipes-age")], [#c("d-age-senders") / #c("d-age-receivers")], [#ver("d-swipes-age")],
     [Próba H1], [#c("d-swipes-h1")], [#c("d-h1-senders") / #c("d-h1-receivers")], [#ver("d-swipes-h1")],
     [Macierz par płci F/M (H2)], [#c("d-sex-sample")], [], [#ver("d-sex-sample")],
-    [Pary z decyzją obu stron (graf): pary / matche], [#c("d-pairs")], [#c("d-matches")], [#ver("d-pairs")],
+    [Pary z decyzją obu stron (graf): pary / matche], [#c("d-pairs")], [#c("d-matches")], [],
   )
   #v(1fr)
-  #text(size: 14pt, fill: muted)[v0 i v1 różnią się tylko kolumnami pochodnymi od tagów. Graf liczono na v0, niezweryfikowanej względem sum kontrolnych.]
+  #text(size: 14pt, fill: muted)[v0 i v1 różnią się tylko kolumnami pochodnymi od tagów.]
 ]

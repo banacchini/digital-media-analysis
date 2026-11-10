@@ -7,10 +7,10 @@
   title: [Prawy swipe wiąże się ze skłonnościami węzłów],
   source: "paper/preprint/main.tex, §1",
 )[
-  #set text(size: 20pt)
+  #set text(size: 18pt)
   #grid(
     columns: (1fr, 1fr),
-    gutter: 14pt,
+    gutter: 10pt,
     card("Pytanie badawcze", [Co wiąże się z prawym swipe'em w aplikacji do szukania współlokatorów: skłonności węzłów, demografia pary, deklarowane dopasowanie, staranność bio?]),
     card("Hipotezy i strumień grafowy", [
       *H1* styl życia vs wiek i zainteresowania \
@@ -20,8 +20,8 @@
     ]),
   )
   #v(6pt)
-  #block(width: 100%, fill: ink, radius: 6pt, inset: 14pt)[
-    #set text(fill: bg, size: 20pt)
+  #block(width: 100%, fill: ink, radius: 6pt, inset: 9pt)[
+    #set text(fill: bg, size: 18pt)
     *Teza.* Prawe swipe'y wiążą się głównie ze skłonnościami węzłów. Z cech pary demografia przewyższa deklarowane dopasowanie, a staranność bio wiąże się z nim słabo. To zachowanie warunkowe na ekspozycji (G1), nie przyczyna i nie decyzja o najmie. Brak związku stylu życia po uwzględnieniu wieku to uzasadniony wynik negatywny.
   ]
   #v(8pt)
@@ -37,8 +37,8 @@
       ("4", "Styl życia", "H1"),
       ("5", "Staranność bio", "H3a"),
     ).map(m => block(width: 100%, fill: track, radius: 6pt, inset: 9pt)[
-      #text(size: 14pt, fill: accent, weight: "bold")[#m.at(0) · #m.at(2)] \
-      #text(size: 20pt)[#m.at(1)]
+      #text(size: 12pt, fill: accent, weight: "bold")[#m.at(0) · #m.at(2)] \
+      #text(size: 18pt)[#m.at(1)]
     ]),
   )
 ]

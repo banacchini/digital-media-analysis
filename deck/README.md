@@ -45,7 +45,9 @@ Pozycje `tylko-notatka` i „[własne]" z rejestru nie trafiają do `claims.json
 
 ## Wariant minimalny (`deck/minimal/`)
 
-Kopia z mniejszą ilością tekstu i bez wypełnionych kart: treść 17 pt, drobny druk 12 pt, tytuły 28 pt (w wersji pełnej: 20 / 14 / 34 pt), więcej wolnej przestrzeni. Ta sama struktura (18 slajdów, 20 stron głównych + 8 zapasu = 28 stron) i te same liczby (`../claims.json`), własny `lib.typ` i `sections/`. Wersja pełna jest bez zmian.
+Wersja pełna: treść 18 pt, drobny druk 12 pt, tytuły 30 pt, wykresy w 82% szerokości obszaru treści (S1–S7 na slajdzie 16 przy wykresie 70%). Informacja o wersji danych grafu (v0) została z obu wariantów usunięta ze slajdów (zostaje w `DISCREPANCIES.md` D-06 i w odpowiedziach „Jeśli zapytają" w `NOTES.md`).
+
+Wariant minimalny: kopia z mniejszą ilością tekstu i bez wypełnionych kart: treść 17 pt, drobny druk 12 pt, tytuły 28 pt (w wersji pełnej: 20 / 14 / 34 pt), więcej wolnej przestrzeni. Ta sama struktura (18 slajdów, 20 stron głównych + 8 zapasu = 28 stron) i te same liczby (`../claims.json`), własny `lib.typ` i `sections/`. Wersja pełna jest bez zmian.
 
 - Budowa: `scripts/refresh_deck.sh` kompiluje oba warianty; ręcznie `typst compile --root . deck/minimal/main.typ deck/minimal/main.pdf`.
 - Trzy kontrole obejmują oba warianty.
