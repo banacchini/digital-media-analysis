@@ -6,7 +6,7 @@
   source: "docs/data-statement.md; rejestr: d-swipes-all, d-swipes-profile, d-share-1820",
 )[
   #set text(size: fs)
-  #v(0.6fr)
+  #v(16pt)
   #grid(
     columns: (1fr, 1fr, 1fr),
     gutter: 28pt,
@@ -14,7 +14,7 @@
     card("Jest", [profile i ich wersje, swipe'y, matche, metadane rozmów]),
     card("Nie ma", [decyzji o najmie, treści wiadomości, zdjęć], stroke: true),
   )
-  #v(1fr)
+  #v(16pt)
   #rule()
   #text(size: 14pt, fill: muted)[Prywatność: tylko wyniki zagregowane, komórki ≥ 5; zero `bio` i identyfikatorów.]
 ]
@@ -39,6 +39,6 @@
     [Macierz par płci F/M (H2)], [#c("d-sex-sample")], [], [#ver("d-sex-sample")],
     [Pary z decyzją obu stron (graf): pary / matche], [#c("d-pairs")], [#c("d-matches")], [],
   )
-  #v(1fr)
+  #v(16pt)
   #text(size: 14pt, fill: muted)[v0 i v1 różnią się tylko kolumnami pochodnymi od tagów.]
 ]

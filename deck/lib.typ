@@ -105,9 +105,13 @@
     )
   ],
 )[
-  #block(text(font: head-font, size: 30pt, weight: "bold", fill: ink)[#par(leading: 0.38em, title)])
-  #v(2pt)
-  #body
+  #block(width: 100%, height: 100%)[#align(horizon)[
+    #block(text(font: head-font, size: 30pt, weight: "bold", fill: ink)[#par(leading: 0.38em, title)])
+    #v(6pt)
+    #block(width: 100%)[#set align(top + left)
+      #body
+    ]
+  ]]
 ]
 
 // --- wykres ---

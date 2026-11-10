@@ -17,7 +17,7 @@
     [4 Styl życia], [niepotwierdzona: różnica przyrostów #c("h1-crit-diff")], [#chips-of(("h1-crit-diff", "h1-share-age"))], [#ver("h1-crit-diff")],
     [5 Staranność bio], [OR #c("h3a-m2"), po kontroli aktywności #c("h3a-activity-m2")], [#chips-of(("h3a-m2", "h3a-activity-m2"))], [#ver("h3a-m2")],
   )
-  #v(1fr)
+  #v(16pt)
   #block(width: 100%, inset: (left: 14pt, y: 3pt), stroke: (left: 3pt + accent))[
     #set text(size: 18pt)
     Wszystko warunkowo na ekspozycji (G1): nie przyczyna i nie decyzja o najmie.

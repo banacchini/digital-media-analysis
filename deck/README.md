@@ -1,6 +1,6 @@
 # Prezentacja M2 (Typst)
 
-Slajdy na turniej red teamingu: 18 slajdów głównych (20 stron PDF, bo F1 ma trzy kroki), potem zapas (Z1 do Z8). Zarys: `OUTLINE.md`, notatki prelegenta: `NOTES.md`.
+Slajdy na turniej red teamingu: 18 slajdów głównych (20 stron PDF, bo F1 ma trzy kroki), bez slajdów zapasowych. Zarys: `OUTLINE.md`, notatki prelegenta: `NOTES.md`.
 
 ## Jak zbudować
 
@@ -47,7 +47,7 @@ Pozycje `tylko-notatka` i „[własne]" z rejestru nie trafiają do `claims.json
 
 Wersja pełna: treść 18 pt, drobny druk 12 pt, tytuły 30 pt, wykresy w 82% szerokości obszaru treści (S1–S7 na slajdzie 16 przy wykresie 70%). Informacja o wersji danych grafu (v0) została z obu wariantów usunięta ze slajdów (zostaje w `DISCREPANCIES.md` D-06 i w odpowiedziach „Jeśli zapytają" w `NOTES.md`).
 
-Wariant minimalny: kopia z mniejszą ilością tekstu i bez wypełnionych kart: treść 17 pt, drobny druk 12 pt, tytuły 28 pt (w wersji pełnej: 20 / 14 / 34 pt), więcej wolnej przestrzeni. Ta sama struktura (18 slajdów, 20 stron głównych + 8 zapasu = 28 stron) i te same liczby (`../claims.json`), własny `lib.typ` i `sections/`. Wersja pełna jest bez zmian.
+Wariant minimalny: kopia z mniejszą ilością tekstu i bez wypełnionych kart: treść 17 pt, drobny druk 12 pt, tytuły 28 pt (w wersji pełnej: 20 / 14 / 34 pt), więcej wolnej przestrzeni. Ta sama struktura (18 slajdów, 20 stron) i te same liczby (`../claims.json`), własny `lib.typ` i `sections/`. Wersja pełna jest bez zmian.
 
 - Budowa: `scripts/refresh_deck.sh` kompiluje oba warianty; ręcznie `typst compile --root . deck/minimal/main.typ deck/minimal/main.pdf`.
 - Trzy kontrole obejmują oba warianty.

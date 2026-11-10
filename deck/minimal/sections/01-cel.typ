@@ -5,14 +5,14 @@
   #text(fill: muted)[Pytanie: co wiąże się z prawym swipe'em w aplikacji do szukania współlokatorów?]
   #v(6pt)
   #text(size: 15pt, fill: muted)[H1 styl życia vs wiek i zainteresowania  ·  H2 płeć i wiek  ·  H3a staranność bio  ·  graf: skłonności węzłów, wzajemność]
-  #v(1fr)
+  #v(16pt)
   #block(width: 100%, inset: (left: 14pt, y: 4pt), stroke: (left: 3pt + accent))[
     #set text(size: 22pt)
     *Teza.* Skłonności węzłów, potem demografia pary, słabiej deklarowane dopasowanie.
     #v(4pt)
     #text(size: fs, fill: muted)[Warunkowo na ekspozycji (G1): to nie przyczyna i nie decyzja o najmie.]
   ]
-  #v(1.4fr)
+  #v(16pt)
   #rule()
   #v(4pt)
   #label("Mapa badań")

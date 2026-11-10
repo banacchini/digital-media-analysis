@@ -40,13 +40,9 @@ Skróty statusu: K konfirmacyjne, PR pre-rejestrowane, PH post hoc, E eksploracy
 
 Każdy moduł wyników ma przed sobą własny slajd metodologii, z wyjątkiem wzajemności (slajd 9, zgodnie z promptem).
 
-## Zapas (poza czasem)
+## Zapas
 
-| Slajd | Zawartość | Źródła |
-|---|---|---|
-| Zapas 1 | T3, rejestr statusów analiz (natywna tabela z `claims.json`). | `main.tex` T3; `claims.json` |
-| Zapas 2–6 | Po jednym slajdzie na każde z pięciu miejsc z `RUBRIC_CHECK.md` (zarzut, uczciwa odpowiedź, odsyłacz): (1) graf bez CI/P2 i wersja danych, (2) H3a wielkość i aktywność, (3) estymator po wyniku i wiele specyfikacji, (4) instrument AI i słownik tagów, (5) wiek: sufit i brak replikacji. | `RUBRIC_CHECK.md`; `HUMAN_REVIEW.md` |
-| Zapas 7 | Rozbieżności danych (tabela D-01..D-16). | `DISCREPANCIES.md` |
+Usunięty na życzenie zespołu (wcześniej: T3, zarzuty z `RUBRIC_CHECK.md`, rozbieżności, definicje wrażliwości H3a). Treść pozostaje w historii git i w dokumentach źródłowych.
 
 ## Do decyzji (proszę o rozstrzygnięcie razem z akceptacją)
 
@@ -65,6 +61,6 @@ Decyzje zespołu: (1) F1 w trzech krokach, F2 tylko ostatni krok: **20 stron gł
 
 | Element | Stan |
 |---|---|
-| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) + 8 zapasu (Z1 T3, Z2 do Z6 zarzuty, Z7 rozbieżności, Z8 definicje wrażliwości H3a) = 28 |
+| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) (bez slajdów zapasowych, usuniętych na życzenie) |
 | Suma czasu | 820 s (13 min 40 s), bez zmian względem zarysu |
 | Odstępstwa | (a) chip „wstępne" (W) dla grafu wpisany ręcznie (rejestr ma „eksploracyjne", „wstępne" pochodzi z T3 w `main.tex`); (b) „statystyki liczone w foldzie" pominięte (brak testu); (c) zdanie o brakach 74 do 81% pominięte (brak wpisu w rejestrze, `d-lifestyle-missing` nie ma wartości); (d) bonus z F4 (ligi pożądania) usunięty na życzenie zespołu; (e) tabela rozbieżności (Z7) bez liczb, bo liczby spoza rejestru nie wchodzą na slajdy |

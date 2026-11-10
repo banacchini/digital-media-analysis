@@ -16,7 +16,7 @@
     step("Próby", [wiek, H1, płeć, graf]), step("Modele", [pooled, GLMM, graf]), step("Odporność", [klastry, foldy]),
     step("Rejestr", [każda liczba ma id]),
   )
-  #v(1fr)
+  #v(16pt)
   #rule()
   #v(14pt)
   #grid(
@@ -26,7 +26,7 @@
     card("As-of i jego granica", [Cechy z wersji profilu z dnia swipe'a. Czas znamy do dnia; dla #c("d-asof-first-sender") swipe'ów to pierwsza wersja profilu nadawcy.]),
     card("Granice interpretacji", [Ekspozycję wyznacza feed (G1). Prawy swipe nie jest decyzją o najmie.], stroke: true),
   )
-  #v(2fr)
+  #v(16pt)
 ]
 
 #let legend(l, t) = (status-chip(l, words: false), text(size: 15pt)[#t])
@@ -35,7 +35,7 @@
   source: "paper/preprint/main.tex, §3; HUMAN_REVIEW.md #1, #8; rejestr: h2-var-sender",
 )[
   #set text(size: fs)
-  #v(0.5fr)
+  #v(16pt)
   #grid(
     columns: (1fr, 1fr, 1fr),
     gutter: 28pt,
@@ -47,7 +47,7 @@
       ..legend("PH", [po obejrzeniu wyników]), ..legend("E", [wyniki przed hipotezą]),
     )),
   )
-  #v(1.5fr)
+  #v(16pt)
   #text(size: 14pt, fill: muted)[Wnioski warunkowe na ekspozycji; status dotyczy specyfikacji, nie danych. Bez korekty wielokrotności.]
 ]
 
@@ -56,7 +56,7 @@
   source: "paper/preprint/main.tex, T2; docs/tag-validation/decisions.md; docs/ai-disclosure.md",
 )[
   #set text(size: 16pt)
-  #v(0.4fr)
+  #v(16pt)
   #table(
     columns: (1fr, auto, auto, auto, auto, auto),
     align: (left, right, right, right, right, left),

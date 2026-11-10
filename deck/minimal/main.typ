@@ -13,4 +13,3 @@
 #include "sections/06-styl-zycia.typ"
 #include "sections/07-bio.typ"
 #include "sections/08-zamkniecie.typ"
-#include "sections/09-bonus-zapas.typ"

@@ -71,9 +71,13 @@
     text(size: fsm, fill: muted)[#n],
   ),
 )[
-  #block(text(font: head-font, size: 28pt, weight: "bold")[#par(leading: 0.38em, title)])
-  #v(8pt)
-  #body
+  #block(width: 100%, height: 100%)[#align(horizon)[
+    #block(text(font: head-font, size: 28pt, weight: "bold")[#par(leading: 0.38em, title)])
+    #v(10pt)
+    #block(width: 100%)[#set align(top + left)
+      #body
+    ]
+  ]]
 ]
 
 #let chart(name, w: 74%) = align(center, image("/reports/figures/typst/chart/" + name + ".svg", width: w))
