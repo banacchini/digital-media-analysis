@@ -27,6 +27,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("figs", nargs="*", help="figure ids, e.g. F1 F3")
     ap.add_argument("--check", action="store_true", help="only write style_check.png")
     ap.add_argument("--slides", action="store_true", help="build Typst slide SVGs + preview PNGs")
+    ap.add_argument("--charts", action="store_true", help="with --slides: also chart-only SVGs")
     ap.add_argument(
         "--paper", action="store_true", help="with --slides: also rebuild paper variant"
     )
@@ -39,6 +40,16 @@ def main(argv: list[str] | None = None) -> int:
             print(f"slides: {p.relative_to(st.REPO)}")
         for p in slides.typst_preview():
             print(f"preview: {p.relative_to(st.REPO)}")
+        if args.charts:
+            for p in slides.build(sorted(wanted) or None, mode="chart"):
+                print(f"chart: {p.relative_to(st.REPO)}")
+            for p in slides.chart_preview():
+                print(f"chart preview: {p.relative_to(st.REPO)}")
+        if args.charts:
+            for p in slides.build(sorted(wanted) or None, mode="chart"):
+                print(f"chart: {p.relative_to(st.REPO)}")
+            for p in slides.chart_preview():
+                print(f"chart preview: {p.relative_to(st.REPO)}")
         if not args.paper:
             return 0
         args.all = args.all or not wanted

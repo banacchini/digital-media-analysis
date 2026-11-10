@@ -34,6 +34,19 @@ T_TEXT = 32
 T_SMALL = 30
 T_HERO = 170
 
+# output mode: "slide" (headline + footer + background) or "chart" (chart only, transparent, cropped)
+MODE = "slide"
+CROP: dict[str, tuple[int, int, int, int]] = {  # per figure: x, y, w, h of the chart-only viewBox
+    "F1": (60, 190, 1500, 540),
+    "F2": (50, 190, 1520, 550),
+    "F3": (60, 205, 1500, 570),
+    "F5": (60, 195, 1500, 565),
+    "F6": (60, 190, 1500, 540),
+    "F7": (60, 235, 1500, 535),
+    "F4": (60, 236, 800, 530),
+}
+_current_fig = ""
+
 MARGIN_X = 80
 CHAR_W = 0.5  # average glyph width / font size for Lato (estimate used only for wrapping)
 
@@ -113,15 +126,25 @@ class Svg:
         return y + len(lines) * size * lh
 
     def headline(self, s: str) -> None:
+        if MODE == "chart":
+            return
         self.block(MARGIN_X, 112, s, T_HEAD, W - 2 * MARGIN_X, INK, 700, SERIF, lh=1.12, cw=0.56)
 
     def footer(self, s: str) -> None:
+        if MODE == "chart":
+            return
         n = len(wrap(s, T_SMALL, W - 2 * MARGIN_X))
         y0 = H - 28 - (n - 1) * T_SMALL * 1.22
         self.block(MARGIN_X, y0, s, T_SMALL, W - 2 * MARGIN_X, MUTED)
 
     def render(self) -> str:
         body = "\n".join(self.parts)
+        if MODE == "chart":
+            x, y, w, h = CROP[_current_fig]
+            return (
+                f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="{x} {y} {w} {h}">\n'
+                f"{body}\n</svg>\n"
+            )
         return (
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">\n'
             f'<rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>\n{body}\n</svg>\n'
@@ -133,10 +156,11 @@ def new() -> Svg:
 
 
 def write(name: str, steps: list[str]) -> list[Path]:
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out = OUT_DIR / "chart" if MODE == "chart" else OUT_DIR
+    out.mkdir(parents=True, exist_ok=True)
     paths = []
     for k, svg in enumerate(steps, 1):
-        p = OUT_DIR / f"{name}_s{k}.svg"
+        p = out / f"{name}_s{k}.svg"
         p.write_text(svg)
         paths.append(p)
     return paths

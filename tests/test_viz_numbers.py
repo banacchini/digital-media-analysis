@@ -91,3 +91,21 @@ def test_slide_steps_share_geometry():
             # every element of the earlier step appears in the later one unchanged
             missing = [e for e in ea if e not in eb and "opacity" not in e]
             assert not missing, (a.name, b.name, missing[:3])
+
+
+def test_chart_only_svgs():
+    """Chart-only SVGs: cropped, transparent, text >= 30 px, no headline/footer background."""
+    import re
+
+    svgs = sorted((style.FIG_DIR / "typst" / "chart").glob("F*.svg"))
+    if not svgs:
+        pytest.skip("chart SVGs not built")
+    for p in svgs:
+        t = p.read_text()
+        assert 'viewBox="0 0 1600 900"' not in t, p
+        assert 'fill="#FBF7F2"/>\n<' not in t.split("\n", 2)[1], p  # no full-canvas background
+        sizes = [float(x) for x in re.findall(r'font-size="([\d.]+)"', t)]
+        assert not sizes or min(sizes) >= 30, p
+        visible = " ".join(re.findall(r">([^<>]+)</text>", t))
+        for pat in FORBIDDEN:
+            assert not re.search(pat, visible, flags=re.IGNORECASE), (p.name, pat)

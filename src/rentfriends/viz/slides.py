@@ -613,22 +613,23 @@ def draw_F4() -> str:
         "#FFFFFF",
         700,
     )
-    s.block(
-        1000,
-        300,
-        "Pomysł: czy szansa, że B odwzajemni prawy swipe A, maleje wraz z różnicą pożądania obu osób (motyw z pracy Brucha i Newmana)?",
-        ss.T_TEXT + 2,
-        520,
-        ss.INK,
-    )
-    s.block(
-        1000,
-        570,
-        "Bez wniosków i bez liczb z krzywej; wykres pokazany w postaci z notebooka.",
-        ss.T_TEXT,
-        520,
-        ss.MUTED,
-    )
+    if ss.MODE != "chart":
+        s.block(
+            1000,
+            300,
+            "Pomysł: czy szansa, że B odwzajemni prawy swipe A, maleje wraz z różnicą pożądania obu osób (motyw z pracy Brucha i Newmana)?",
+            ss.T_TEXT + 2,
+            520,
+            ss.INK,
+        )
+        s.block(
+            1000,
+            570,
+            "Bez wniosków i bez liczb z krzywej; wykres pokazany w postaci z notebooka.",
+            ss.T_TEXT,
+            520,
+            ss.MUTED,
+        )
     s.footer(
         "Tylko slajd „ciekawostka z toru badań”, nigdy w preprincie. Status: eksploracyjne, robocze. Dane v0 (wersja niezweryfikowana)."
     )
@@ -636,20 +637,29 @@ def draw_F4() -> str:
 
 
 # ----------------------------------------------------------------------------- build
-def build(figs: list[str] | None = None) -> list:
+def build(figs: list[str] | None = None, mode: str = "slide") -> list:
+    """Write full slides (``mode="slide"``) or chart-only SVGs (``mode="chart"``, under ``typst/chart/``)."""
+    ss.MODE = mode
     out = []
-    for fid, (fn, nsteps) in DRAW.items():
-        if figs and fid not in figs:
-            continue
-        data = LOADERS[fid]()
-        steps = [fn(data, k) for k in range(1, nsteps + 1)]
-        out += ss.write(fid, steps)
-        st.write_data(f"{fid}_slides", {"figure": fid, **data})
-    if not figs or "F4" in figs:
-        ss.OUT_DIR.mkdir(parents=True, exist_ok=True)
-        p = ss.OUT_DIR / "F4_poc.svg"
-        p.write_text(draw_F4())
-        out.append(p)
+    try:
+        for fid, (fn, nsteps) in DRAW.items():
+            if figs and fid not in figs:
+                continue
+            ss._current_fig = fid
+            data = LOADERS[fid]()
+            steps = [fn(data, k) for k in range(1, nsteps + 1)]
+            out += ss.write(fid, steps)
+            if mode == "slide":
+                st.write_data(f"{fid}_slides", {"figure": fid, **data})
+        if not figs or "F4" in figs:
+            ss._current_fig = "F4"
+            d = ss.OUT_DIR / "chart" if mode == "chart" else ss.OUT_DIR
+            d.mkdir(parents=True, exist_ok=True)
+            p = d / "F4_poc.svg"
+            p.write_text(draw_F4())
+            out.append(p)
+    finally:
+        ss.MODE = "slide"
     return out
 
 
@@ -684,6 +694,48 @@ def typst_preview() -> list:
                 src = ss.PREVIEW_DIR / cand
                 break
         dst = ss.PREVIEW_DIR / (p.stem + ".png")
+        src.rename(dst)
+        res.append(dst)
+    return res
+
+
+def chart_preview() -> list:
+    """Chart-only SVGs on a slide-sized page (title/notes areas left empty) -> `_test_chart.typ`, PNG previews."""
+    import subprocess
+
+    d = ss.OUT_DIR / "chart"
+    svgs = sorted(d.glob("F*_s*.svg")) + sorted(d.glob("F4_poc.svg"))
+    pages = "\n".join(
+        f'#image("chart/{p.name}", width: 100%, height: 100%, fit: "contain")'
+        + ("\n#pagebreak()" if i < len(svgs) - 1 else "")
+        for i, p in enumerate(svgs)
+    )
+    (ss.OUT_DIR / "_test_chart.typ").write_text(
+        '#set page(width: 33.867cm, height: 19.05cm, margin: (x: 1.5cm, top: 4cm, bottom: 1cm), fill: rgb("#FBF7F2"))\n'
+        '#set text(font: "Lato")\n' + pages + "\n"
+    )
+    pv = ss.PREVIEW_DIR / "chart"
+    pv.mkdir(parents=True, exist_ok=True)
+    for old in pv.glob("*.png"):
+        old.unlink()
+    subprocess.run(
+        [
+            "typst",
+            "compile",
+            "--format",
+            "png",
+            "--ppi",
+            "72",
+            "_test_chart.typ",
+            "preview/chart/p{0p}.png",
+        ],
+        cwd=ss.OUT_DIR,
+        check=True,
+    )
+    res = []
+    for i, p in enumerate(svgs, 1):
+        src = next(pv / c for c in (f"p{i:02d}.png", f"p{i}.png") if (pv / c).exists())
+        dst = pv / (p.stem + ".png")
         src.rename(dst)
         res.append(dst)
     return res
