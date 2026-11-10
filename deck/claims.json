@@ -1,0 +1,1172 @@
+{
+ "d-age-receivers": {
+  "chip": "E",
+  "ci": "",
+  "display": "1 359",
+  "status": "eksploracyjne",
+  "value_ci": "1 359",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: flow[2].odbiorcy"
+ },
+ "d-age-senders": {
+  "chip": "E",
+  "ci": "",
+  "display": "1 538",
+  "status": "eksploracyjne",
+  "value_ci": "1 538",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: flow[2].nadawcy"
+ },
+ "d-asof-first-sender": {
+  "chip": "E",
+  "ci": "",
+  "display": "46,3%",
+  "status": "eksploracyjne",
+  "value_ci": "46,3%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: asof_source_counts.s.first_version / suma (arytmetyka na wartościach z pliku)"
+ },
+ "d-bio-empty": {
+  "chip": "E",
+  "ci": "",
+  "display": "45,0%",
+  "status": "eksploracyjne",
+  "value_ci": "45,0%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: desc.share_empty_swipes"
+ },
+ "d-h1-receivers": {
+  "chip": "E",
+  "ci": "",
+  "display": "1 354",
+  "status": "eksploracyjne",
+  "value_ci": "1 354",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/graph/numbers.json :: funnel.n_receivers"
+ },
+ "d-h1-senders": {
+  "chip": "E",
+  "ci": "",
+  "display": "1 525",
+  "status": "eksploracyjne",
+  "value_ci": "1 525",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/graph/numbers.json :: funnel.n_senders"
+ },
+ "d-hyd-accounts": {
+  "chip": "E",
+  "ci": "",
+  "display": "45",
+  "status": "eksploracyjne",
+  "value_ci": "45",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: hyderabad.accounts"
+ },
+ "d-hyd-swipes": {
+  "chip": "E",
+  "ci": "",
+  "display": "849",
+  "status": "eksploracyjne",
+  "value_ci": "849",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: hyderabad.profile_swipes_removed"
+ },
+ "d-lifestyle-missing": {
+  "chip": "E",
+  "ci": "",
+  "display": "",
+  "status": "eksploracyjne",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "notebooks/H3a-rendered.md (tekst: „74-81% w 5 z 7 pól”); docs/rentfriends_hipotezy_karta_eksploracji.md G14"
+ },
+ "d-matches": {
+  "chip": "E",
+  "ci": "",
+  "display": "482",
+  "status": "eksploracyjne",
+  "value_ci": "482",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: funnel.n_matches_reconstructed"
+ },
+ "d-pairs": {
+  "chip": "E",
+  "ci": "",
+  "display": "7 715",
+  "status": "eksploracyjne",
+  "value_ci": "7 715",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: funnel.n_pairs_both"
+ },
+ "d-right-share-age": {
+  "chip": "E",
+  "ci": "",
+  "display": "20,6%",
+  "status": "eksploracyjne",
+  "value_ci": "20,6%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_a.base_rate_pct"
+ },
+ "d-right-share-h1": {
+  "chip": "E",
+  "ci": "",
+  "display": "20,7%",
+  "status": "eksploracyjne",
+  "value_ci": "20,7%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E1 / odsetek prawych"
+ },
+ "d-sex-O": {
+  "chip": "E",
+  "ci": "",
+  "display": "2 697",
+  "status": "eksploracyjne",
+  "value_ci": "2 697",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: n_swipes_O_excluded"
+ },
+ "d-sex-sample": {
+  "chip": "E",
+  "ci": "",
+  "display": "91 598",
+  "status": "eksploracyjne",
+  "value_ci": "91 598",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: n_swipes_FM"
+ },
+ "d-share-1820": {
+  "chip": "E",
+  "ci": "",
+  "display": "65,6%",
+  "status": "eksploracyjne",
+  "value_ci": "65,6%",
+  "wersja_danych": "v1",
+  "zrodlo": "data/interim/h2/z2_matrix-*.pkl :: sum(n | receiver_band=18-20)/sum(n) (arytmetyka na cache)"
+ },
+ "d-swipes-age": {
+  "chip": "E",
+  "ci": "",
+  "display": "93 717",
+  "status": "eksploracyjne",
+  "value_ci": "93 717",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: flow[2].swipes; reports/h3a/audit_results.json :: n_main"
+ },
+ "d-swipes-all": {
+  "chip": "E",
+  "ci": "",
+  "display": "116 414",
+  "status": "eksploracyjne",
+  "value_ci": "116 414",
+  "wersja_danych": "v0=v1",
+  "zrodlo": "notebooks/h1-hypothesis-rendered.md (lejek, §2; wartość 116414); notebooks/h2_demographics.md"
+ },
+ "d-swipes-h1": {
+  "chip": "E",
+  "ci": "",
+  "display": "92 754",
+  "status": "eksploracyjne",
+  "value_ci": "92 754",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/v1_diff_vs_v0.json :: n_rows.h1_sample; reports/graph/numbers.json :: funnel.after_complete_case"
+ },
+ "d-swipes-nohyd": {
+  "chip": "E",
+  "ci": "",
+  "display": "94 295",
+  "status": "eksploracyjne",
+  "value_ci": "94 295",
+  "wersja_danych": "v0=v1",
+  "zrodlo": "reports/h3a/results.json :: flow[1].swipes"
+ },
+ "d-swipes-profile": {
+  "chip": "E",
+  "ci": "",
+  "display": "95 144",
+  "status": "eksploracyjne",
+  "value_ci": "95 144",
+  "wersja_danych": "v0=v1",
+  "zrodlo": "reports/h3a/results.json :: flow[0].swipes"
+ },
+ "d-v1-field-changed": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,0%",
+  "status": "eksploracyjne",
+  "value_ci": "0,0%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/v1_diff_vs_v0.json :: share_changed_h1_sample.lifestyle_field"
+ },
+ "d-v1-interests-changed": {
+  "chip": "E",
+  "ci": "",
+  "display": "56,6%",
+  "status": "eksploracyjne",
+  "value_ci": "56,6%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/v1_diff_vs_v0.json :: share_changed_h1_sample.interests_set"
+ },
+ "d-v1-lifestyle-shared-changed": {
+  "chip": "E",
+  "ci": "",
+  "display": "16,5%",
+  "status": "eksploracyjne",
+  "value_ci": "16,5%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/v1_diff_vs_v0.json :: share_changed_h1_sample.lifestyle_shared_tags_n"
+ },
+ "g-auc-m1-p1": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,903",
+  "status": "eksploracyjne",
+  "value_ci": "0,903",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: M1_P1.auc"
+ },
+ "g-auc-m1-p2": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,624",
+  "status": "eksploracyjne",
+  "value_ci": "0,624",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: M1_P2.auc"
+ },
+ "g-calib-threshold": {
+  "chip": "E",
+  "ci": "",
+  "display": "18,7%",
+  "status": "eksploracyjne",
+  "value_ci": "18,7%",
+  "wersja_danych": "v0",
+  "zrodlo": "√(reports/graph/numbers.json :: results_b.ratio_obs_exp) − 1 (arytmetyka); zob. captions.md F6"
+ },
+ "g-exp-matches": {
+  "chip": "E",
+  "ci": "",
+  "display": "341,8",
+  "status": "eksploracyjne",
+  "value_ci": "341,8",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: results_b.expected_matches"
+ },
+ "g-exp-share": {
+  "chip": "E",
+  "ci": "",
+  "display": "4,4%",
+  "status": "eksploracyjne",
+  "value_ci": "4,4%",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F6.json :: expected_share_pct"
+ },
+ "g-m0": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,4987",
+  "status": "eksploracyjne",
+  "value_ci": "0,4987",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M0"
+ },
+ "g-m1": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,3160",
+  "status": "eksploracyjne",
+  "value_ci": "0,3160",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M1"
+ },
+ "g-m2": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,2801",
+  "status": "eksploracyjne",
+  "value_ci": "0,2801",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M2"
+ },
+ "g-m3": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,2765",
+  "status": "eksploracyjne",
+  "value_ci": "0,2765",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M3"
+ },
+ "g-m4-withdrawn": {
+  "chip": "E",
+  "ci": "",
+  "display": "",
+  "status": "eksploracyjne",
+  "value_ci": "",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: results_a.logloss_p1[M1]=0.31601, [M4]=0.31600; reports/figures/data/F1.json :: excluded"
+ },
+ "g-naive": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,5101",
+  "status": "eksploracyjne",
+  "value_ci": "0,5101",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.naive; reports/graph/numbers.json :: results_a.baseline_logloss"
+ },
+ "g-obs-matches": {
+  "chip": "E",
+  "ci": "",
+  "display": "482",
+  "status": "eksploracyjne",
+  "value_ci": "482",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: results_b.observed_matches; reports/figures/data/F6.json"
+ },
+ "g-obs-share": {
+  "chip": "E",
+  "ci": "",
+  "display": "6,2%",
+  "status": "eksploracyjne",
+  "value_ci": "6,2%",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F6.json :: observed_share_pct"
+ },
+ "g-ratio": {
+  "chip": "E",
+  "ci": "1,27; 1,54",
+  "display": "1,41",
+  "status": "eksploracyjne",
+  "value_ci": "1,41 (95% CI: 1,27; 1,54)",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/graph/numbers.json :: results_b.ratio_obs_exp, bootstrap_ci_lo/hi"
+ },
+ "g-single-swipe": {
+  "chip": "E",
+  "ci": "",
+  "display": "246",
+  "status": "eksploracyjne",
+  "value_ci": "246",
+  "wersja_danych": "v0",
+  "zrodlo": "notebooks/graph_b_reciprocity-rendered.md (tekst: „246 matchy z jednym swipe'em (wykluczone)”)"
+ },
+ "g-step-m0-m1": {
+  "chip": "E",
+  "ci": "",
+  "display": "−0,1827",
+  "status": "eksploracyjne",
+  "value_ci": "−0,1827",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: steps.M0->M1"
+ },
+ "g-step-m1-m2": {
+  "chip": "E",
+  "ci": "",
+  "display": "−0,0359",
+  "status": "eksploracyjne",
+  "value_ci": "−0,0359",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: steps.M1->M2"
+ },
+ "g-step-m1-m3": {
+  "chip": "E",
+  "ci": "",
+  "display": "−0,0395",
+  "status": "eksploracyjne",
+  "value_ci": "−0,0395",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M3 − values.M1 (arytmetyka)"
+ },
+ "g-step-m2-m3": {
+  "chip": "E",
+  "ci": "",
+  "display": "−0,0036",
+  "status": "eksploracyjne",
+  "value_ci": "−0,0036",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: steps.M2->M3"
+ },
+ "g-step-naive-m0": {
+  "chip": "E",
+  "ci": "",
+  "display": "−0,0114",
+  "status": "eksploracyjne",
+  "value_ci": "−0,0114",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/figures/data/F1.json :: values.M0 − values.naive (arytmetyka)"
+ },
+ "h1-auc-controls": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,616",
+  "status": "eksploracyjne",
+  "value_ci": "0,616",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: CV poziomy / AUC (średnia z 5 foldów): controls"
+ },
+ "h1-auc-full": {
+  "chip": "E",
+  "ci": "",
+  "display": "0,643",
+  "status": "eksploracyjne",
+  "value_ci": "0,643",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: CV poziomy / AUC (średnia z 5 foldów): full"
+ },
+ "h1-auc-gain-first": {
+  "chip": "K",
+  "ci": "+0,0036; +0,0164",
+  "display": "+0,0099",
+  "status": "konfirmacyjne",
+  "value_ci": "+0,0099 (95% CI: +0,0036; +0,0164)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E4/E5 / 'CV auc [first]: gain: lifestyle'"
+ },
+ "h1-auc-gain-last": {
+  "chip": "K",
+  "ci": "−0,0015; +0,0030",
+  "display": "+0,0007",
+  "status": "konfirmacyjne",
+  "value_ci": "+0,0007 (95% CI: −0,0015; +0,0030)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E4/E5 / 'CV auc [last]: gain: lifestyle'"
+ },
+ "h1-crit-diff": {
+  "chip": "K",
+  "ci": "−905,62; −323,40",
+  "display": "−524,10",
+  "status": "konfirmacyjne",
+  "value_ci": "−524,10 (95% CI: −905,62; −323,40)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='diff: lifestyle - age+interests', definition='last'"
+ },
+ "h1-dictionary-dependence": {
+  "chip": "PH",
+  "ci": "",
+  "display": "",
+  "status": "post hoc",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv; reports/h1/rebase/dictionary_sensitivity.csv"
+ },
+ "h1-diff-interests": {
+  "chip": "K",
+  "ci": "−81,40; 83,00",
+  "display": "7,34",
+  "status": "konfirmacyjne",
+  "value_ci": "7,34 (95% CI: −81,40; 83,00)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='diff: lifestyle - interests', definition='last'"
+ },
+ "h1-dll-age": {
+  "chip": "PH",
+  "ci": "341,78; 915,39",
+  "display": "533,77",
+  "status": "post hoc",
+  "value_ci": "533,77 (95% CI: 341,78; 915,39)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='dll: age', definition='mean'"
+ },
+ "h1-dll-interests": {
+  "chip": "PH",
+  "ci": "4,09; 116,68",
+  "display": "23,09",
+  "status": "post hoc",
+  "value_ci": "23,09 (95% CI: 4,09; 116,68)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='dll: interests', definition='mean'"
+ },
+ "h1-dll-lifestyle": {
+  "chip": "PH",
+  "ci": "8,87; 118,38",
+  "display": "32,59",
+  "status": "post hoc",
+  "value_ci": "32,59 (95% CI: 8,87; 118,38)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='dll: lifestyle', definition='mean'"
+ },
+ "h1-or-older-by-1": {
+  "chip": "PH",
+  "ci": "0,57; 0,68",
+  "display": "0,62",
+  "status": "post hoc",
+  "value_ci": "0,62 (95% CI: 0,57; 0,68)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E6 / wiek OR: older_by_1"
+ },
+ "h1-or-older-by-2plus": {
+  "chip": "PH",
+  "ci": "0,29; 0,43",
+  "display": "0,35",
+  "status": "post hoc",
+  "value_ci": "0,35 (95% CI: 0,29; 0,43)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E6 / wiek OR: older_by_2plus"
+ },
+ "h1-or-younger-by-1": {
+  "chip": "PH",
+  "ci": "0,87; 1,09",
+  "display": "0,97",
+  "status": "post hoc",
+  "value_ci": "0,97 (95% CI: 0,87; 1,09)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: E6 / wiek OR: younger_by_1"
+ },
+ "h1-ratio-v0": {
+  "chip": "PH",
+  "ci": "0,27; 26,03",
+  "display": "3,05",
+  "status": "post hoc",
+  "value_ci": "3,05 (95% CI: 0,27; 26,03)",
+  "wersja_danych": "v0",
+  "zrodlo": "reports/h1/rebase/dictionary_sensitivity.csv :: scenario=i, ratio: lifestyle / interests [mean]"
+ },
+ "h1-ratio-v1": {
+  "chip": "PH",
+  "ci": "0,18; 13,18",
+  "display": "1,41",
+  "status": "post hoc",
+  "value_ci": "1,41 (95% CI: 0,18; 13,18)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='ratio: lifestyle / interests', definition='mean'"
+ },
+ "h1-sens12": {
+  "chip": "PR/PH",
+  "ci": "",
+  "display": "12",
+  "status": "pre-rejestrowane (8) i post hoc (4)",
+  "value_ci": "12",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/sensitivity12_v1.csv :: kolumny S-WZ, S-WZ_excludes0 (zliczenie)"
+ },
+ "h1-share-age": {
+  "chip": "PH",
+  "ci": "70,8; 96,0",
+  "display": "90,6%",
+  "status": "post hoc",
+  "value_ci": "90,6% (95% CI: 70,8; 96,0)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='share: age', definition='mean'"
+ },
+ "h1-share-int": {
+  "chip": "PH",
+  "ci": "0,6; 19,2",
+  "display": "3,9%",
+  "status": "post hoc",
+  "value_ci": "3,9% (95% CI: 0,6; 19,2)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='share: interests', definition='mean'"
+ },
+ "h1-share-ls": {
+  "chip": "PH",
+  "ci": "1,4; 17,3",
+  "display": "5,5%",
+  "status": "post hoc",
+  "value_ci": "5,5% (95% CI: 1,4; 17,3)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: quantity='share: lifestyle', definition='mean'"
+ },
+ "h1-share-ls-int": {
+  "chip": "PH",
+  "ci": "4,0; 29,2",
+  "display": "9,4%",
+  "status": "post hoc",
+  "value_ci": "9,4% (95% CI: 4,0; 29,2)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/blocks_vi.csv :: 1 − share: age (arytmetyka na wartościach z pliku)"
+ },
+ "h1-shuffle-null": {
+  "chip": "K",
+  "ci": "0,38; 14,73",
+  "display": "5,07",
+  "status": "konfirmacyjne",
+  "value_ci": "5,07 (95% CI: 0,38; 14,73)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: tasowanie / ΔLL stylu życia (tasowanie odbiorców…)"
+ },
+ "h1-shuffle-obs": {
+  "chip": "K",
+  "ci": "",
+  "display": "30,33",
+  "status": "konfirmacyjne",
+  "value_ci": "30,33",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h1/rebase/v0_v1_reported_numbers.csv :: tasowanie / ΔLL stylu życia (obserwowane)"
+ },
+ "h2-age-rate-0": {
+  "chip": "PH",
+  "ci": "17,9; 23,4",
+  "display": "20,5%",
+  "status": "post hoc",
+  "value_ci": "20,5% (95% CI: 17,9; 23,4)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_a.rows[diff_bands=0]"
+ },
+ "h2-age-rate-1": {
+  "chip": "PH",
+  "ci": "11,2; 16,4",
+  "display": "13,7%",
+  "status": "post hoc",
+  "value_ci": "13,7% (95% CI: 11,2; 16,4)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_a.rows[diff_bands=1]"
+ },
+ "h2-age-rate-2": {
+  "chip": "PH",
+  "ci": "7,3; 11,6",
+  "display": "9,5%",
+  "status": "post hoc",
+  "value_ci": "9,5% (95% CI: 7,3; 11,6)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_a.rows[diff_bands=2]"
+ },
+ "h2-age-rate-3": {
+  "chip": "PH",
+  "ci": "4,2; 9,7",
+  "display": "6,6%",
+  "status": "post hoc",
+  "value_ci": "6,6% (95% CI: 4,2; 9,7)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_a.rows[diff_bands=3]"
+ },
+ "h2-gap-F": {
+  "chip": "E",
+  "ci": "",
+  "display": "11,5 p.p.",
+  "status": "eksploracyjne",
+  "value_ci": "11,5 p.p.",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: gaps_pp.F"
+ },
+ "h2-gap-M": {
+  "chip": "E",
+  "ci": "",
+  "display": "9,7 p.p.",
+  "status": "eksploracyjne",
+  "value_ci": "9,7 p.p.",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: gaps_pp.M"
+ },
+ "h2-gap-diff": {
+  "chip": "E",
+  "ci": "",
+  "display": "1,9 p.p.",
+  "status": "eksploracyjne",
+  "value_ci": "1,9 p.p.",
+  "wersja_danych": "v1",
+  "zrodlo": "F2.json :: gaps_pp.F − gaps_pp.M (arytmetyka na wartościach z pliku)"
+ },
+ "h2-glmm-scale": {
+  "chip": "PH",
+  "ci": "",
+  "display": "",
+  "status": "post hoc",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "notebooks/h2_demographics.md (tekst „Warunkowy (GLMM)”, sekcja o estymatorach)"
+ },
+ "h2-or-bridge-older1-h1sample": {
+  "chip": "PH",
+  "ci": "0,56; 0,68",
+  "display": "0,62",
+  "status": "post hoc",
+  "value_ci": "0,62 (95% CI: 0,56; 0,68)",
+  "wersja_danych": "v1",
+  "zrodlo": "data/interim/h2/z2_bridge-*.pkl :: step 1., older_by_1"
+ },
+ "h2-or-bridge-older2-h1sample": {
+  "chip": "PH",
+  "ci": "0,293; 0,431",
+  "display": "0,356",
+  "status": "post hoc",
+  "value_ci": "0,356 (95% CI: 0,293; 0,431)",
+  "wersja_danych": "v1",
+  "zrodlo": "data/interim/h2/z2_bridge-*.pkl :: step 1., older_by_2plus"
+ },
+ "h2-or-bridge-older2-h2sample": {
+  "chip": "PH",
+  "ci": "0,292; 0,430",
+  "display": "0,354",
+  "status": "post hoc",
+  "value_ci": "0,354 (95% CI: 0,292; 0,430)",
+  "wersja_danych": "v1",
+  "zrodlo": "data/interim/h2/z2_bridge-*.pkl :: step 2., older_by_2plus"
+ },
+ "h2-or-older-by-1": {
+  "chip": "PH",
+  "ci": "0,59; 0,74",
+  "display": "0,67",
+  "status": "post hoc",
+  "value_ci": "0,67 (95% CI: 0,59; 0,74)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_b.rows[older_by_1]"
+ },
+ "h2-or-older-by-2plus": {
+  "chip": "PH",
+  "ci": "0,33; 0,50",
+  "display": "0,41",
+  "status": "post hoc",
+  "value_ci": "0,41 (95% CI: 0,33; 0,50)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_b.rows[older_by_2plus]"
+ },
+ "h2-or-younger-by-1": {
+  "chip": "PH",
+  "ci": "0,82; 1,04",
+  "display": "0,92",
+  "status": "post hoc",
+  "value_ci": "0,92 (95% CI: 0,82; 1,04)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F3.json :: panel_b.rows[younger_by_1]"
+ },
+ "h2-rate-FF": {
+  "chip": "E",
+  "ci": "17,4; 23,0",
+  "display": "20,0%",
+  "status": "eksploracyjne",
+  "value_ci": "20,0% (95% CI: 17,4; 23,0)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: cells[F->F]"
+ },
+ "h2-rate-FM": {
+  "chip": "E",
+  "ci": "6,2; 11,1",
+  "display": "8,5%",
+  "status": "eksploracyjne",
+  "value_ci": "8,5% (95% CI: 6,2; 11,1)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: cells[F->M]"
+ },
+ "h2-rate-MF": {
+  "chip": "E",
+  "ci": "24,8; 34,5",
+  "display": "29,6%",
+  "status": "eksploracyjne",
+  "value_ci": "29,6% (95% CI: 24,8; 34,5)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: cells[M->F]"
+ },
+ "h2-rate-MM": {
+  "chip": "E",
+  "ci": "16,2; 24,0",
+  "display": "19,9%",
+  "status": "eksploracyjne",
+  "value_ci": "19,9% (95% CI: 16,2; 24,0)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F2.json :: cells[M->M]"
+ },
+ "h2-var-receiver": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,56",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,56",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z2_lme4_diag.var_receiver"
+ },
+ "h2-var-sender": {
+  "chip": "PR",
+  "ci": "",
+  "display": "7,43",
+  "status": "pre-rejestrowane",
+  "value_ci": "7,43",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z2_lme4_diag.var_sender"
+ },
+ "h3a-activity-lme4": {
+  "chip": "PH",
+  "ci": "0,99; 1,21",
+  "display": "1,09",
+  "status": "post hoc",
+  "value_ci": "1,09 (95% CI: 0,99; 1,21)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z5[Z5_activity, M1_lme4]"
+ },
+ "h3a-activity-m2": {
+  "chip": "PH",
+  "ci": "1,02; 1,18",
+  "display": "1,10",
+  "status": "post hoc",
+  "value_ci": "1,10 (95% CI: 1,02; 1,18)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z5[Z5_activity, M2]"
+ },
+ "h3a-age-activity-lme4": {
+  "chip": "PH",
+  "ci": "1,00; 1,22",
+  "display": "1,11",
+  "status": "post hoc",
+  "value_ci": "1,11 (95% CI: 1,00; 1,22)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z5[Z5_age_h1_activity, M1_lme4]"
+ },
+ "h3a-ame": {
+  "chip": "PR",
+  "ci": "0,7; 3,1",
+  "display": "1,9 p.p.",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,9 p.p. (95% CI: 0,7; 3,1)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: verdict.ame_M2"
+ },
+ "h3a-labels-rule": {
+  "chip": "PR",
+  "ci": "",
+  "display": "",
+  "status": "pre-rejestrowane",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M2.sig_pos_lo95_gt_0, lo95_above_margin=false; reports/figures/data/F5.json :: label_rule"
+ },
+ "h3a-m1": {
+  "chip": "PR",
+  "ci": "1,03; 1,25",
+  "display": "1,13",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,13 (95% CI: 1,03; 1,25)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M1_lme4"
+ },
+ "h3a-m2": {
+  "chip": "PR",
+  "ci": "1,04; 1,22",
+  "display": "1,13",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,13 (95% CI: 1,04; 1,22)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M2"
+ },
+ "h3a-m2-hi90": {
+  "chip": "PR",
+  "ci": "",
+  "display": "1,207",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,207",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M2.or_hi90, equiv=false"
+ },
+ "h3a-m2-p": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,0024",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,0024",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: main_table[M2].p"
+ },
+ "h3a-m3": {
+  "chip": "PR",
+  "ci": "1,07; 1,32",
+  "display": "1,19",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,19 (95% CI: 1,07; 1,32)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M3"
+ },
+ "h3a-m4-eligible": {
+  "chip": "PR",
+  "ci": "",
+  "display": "17",
+  "status": "pre-rejestrowane",
+  "value_ci": "17",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m4.funnel.with_min_swipes_each_side"
+ },
+ "h3a-m4-receivers": {
+  "chip": "PR",
+  "ci": "",
+  "display": "1 359",
+  "status": "pre-rejestrowane",
+  "value_ci": "1 359",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m4.funnel.receivers_in_sample"
+ },
+ "h3a-m4-threshold": {
+  "chip": "PR",
+  "ci": "",
+  "display": "30",
+  "status": "pre-rejestrowane",
+  "value_ci": "30",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m4.funnel.gate_threshold"
+ },
+ "h3a-m5": {
+  "chip": "PR",
+  "ci": "1,00; 1,06",
+  "display": "1,03",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,03 (95% CI: 1,00; 1,06)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m5[M2].or_doubling"
+ },
+ "h3a-m6": {
+  "chip": "PR",
+  "ci": "0,0019; 0,0050",
+  "display": "0,0034",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,0034 (95% CI: 0,0019; 0,0050)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m6.d_auc"
+ },
+ "h3a-m6-base": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,633",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,633",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: m6.auc_base"
+ },
+ "h3a-margin-hi": {
+  "chip": "PR",
+  "ci": "",
+  "display": "1,105",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,105",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M2.margin_or_hi"
+ },
+ "h3a-margin-lo": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,905",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,905",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z1_trace.M2.margin_or_lo"
+ },
+ "h3a-margin-log": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,1",
+  "status": "pre-rejestrowane",
+  "value_ci": "0,1",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: params.margin"
+ },
+ "h3a-mde": {
+  "chip": "PR",
+  "ci": "",
+  "display": "1,12",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,12",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: main_table[M2].mde_or"
+ },
+ "h3a-s2a": {
+  "chip": "PR",
+  "ci": "0,97; 1,16",
+  "display": "1,06",
+  "status": "pre-rejestrowane",
+  "value_ci": "1,06 (95% CI: 0,97; 1,16)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/figures/data/F5.json :: sens[S2a] (z results.json)"
+ },
+ "h3a-s8-O-senders": {
+  "chip": "PH",
+  "ci": "",
+  "display": "28",
+  "status": "nie interpretowana (post hoc audyt Z3)",
+  "value_ci": "28",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_senders; reports/h3a/results.json :: s8.strata.O.skipped"
+ },
+ "h3a-s8-O-swipes": {
+  "chip": "PH",
+  "ci": "",
+  "display": "855",
+  "status": "nie interpretowana (post hoc audyt Z3)",
+  "value_ci": "855",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_obs"
+ },
+ "h3a-s8-interaction-chi2": {
+  "chip": "PR",
+  "ci": "",
+  "display": "7,82",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "7,82",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: s8.interaction.wald_chi2"
+ },
+ "h3a-s8-interaction-coef": {
+  "chip": "PR",
+  "ci": "",
+  "display": "−0,18",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "−0,18",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: s8.interaction.coef[has_bio:sender_sex=M]; se = 0.066"
+ },
+ "h3a-s8-interaction-p": {
+  "chip": "PR",
+  "ci": "",
+  "display": "0,020",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "0,020",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: s8.interaction.p (wald_chi2 = 7.8217, df = 2)"
+ },
+ "h3a-s8-or-F": {
+  "chip": "PR",
+  "ci": "1,13; 1,40",
+  "display": "1,26",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "1,26 (95% CI: 1,13; 1,40)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_F, model=M2] (identyczne z reports/h3a/results.json :: s8.strata.F.M2)"
+ },
+ "h3a-s8-or-M": {
+  "chip": "PR",
+  "ci": "0,94; 1,13",
+  "display": "1,03",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "1,03 (95% CI: 0,94; 1,13)",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_M, model=M2] (identyczne z reports/h3a/results.json :: s8.strata.M.M2)"
+ },
+ "h3a-s8-sentence": {
+  "chip": "PR",
+  "ci": "",
+  "display": "",
+  "status": "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/audit_results.json :: z3_by_sender_sex; reports/h3a/results.json :: s8"
+ },
+ "h3a-sanity-ok": {
+  "chip": "PR",
+  "ci": "",
+  "display": "12",
+  "status": "pre-rejestrowane",
+  "value_ci": "12",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: sanity.n_ok"
+ },
+ "h3a-sanity-reps": {
+  "chip": "PR",
+  "ci": "",
+  "display": "20",
+  "status": "pre-rejestrowane",
+  "value_ci": "20",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: sanity.n_reps"
+ },
+ "h3a-sanity-se-short": {
+  "chip": "PR",
+  "ci": "",
+  "display": "13,8%",
+  "status": "pre-rejestrowane",
+  "value_ci": "13,8%",
+  "wersja_danych": "v1",
+  "zrodlo": "reports/h3a/results.json :: 1 − sanity.mean_se_beta_bio / sanity.emp_sd_beta_bio (arytmetyka)"
+ },
+ "lim-data-version": {
+  "chip": "E",
+  "ci": "",
+  "display": "",
+  "status": "eksploracyjne",
+  "value_ci": "",
+  "wersja_danych": "v0/v1",
+  "zrodlo": "reports/figures/captions.md F1/F4/F6; docs/data-contract-v1.md; reports/h1/v1_diff_vs_v0.json"
+ },
+ "lim-g1": {
+  "chip": "E",
+  "ci": "",
+  "display": "",
+  "status": "eksploracyjne",
+  "value_ci": "",
+  "wersja_danych": "v1",
+  "zrodlo": "notebooks/h2_demographics.md l. 29; docs/aggregation/*; reports/figures/captions.md"
+ },
+ "t2-a-agree": {
+  "chip": "PH",
+  "ci": "",
+  "display": "96,1%",
+  "status": "post hoc",
+  "value_ci": "96,1%",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/A/summary.json :: agents.canonical_tag.agreement"
+ },
+ "t2-a-kappa": {
+  "chip": "PH",
+  "ci": "0,928; 0,984",
+  "display": "0,960",
+  "status": "post hoc",
+  "value_ci": "0,960 (90% CI: 0,928; 0,984)",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/A/summary.json :: agents.canonical_tag.kappa, kappa_ci90"
+ },
+ "t2-a-n": {
+  "chip": "PH",
+  "ci": "",
+  "display": "128",
+  "status": "post hoc",
+  "value_ci": "128",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/A/summary.json :: n_items"
+ },
+ "t2-a-weighted": {
+  "chip": "PH",
+  "ci": "",
+  "display": "99,97%",
+  "status": "post hoc",
+  "value_ci": "99,97%",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/A/summary.json :: agreement_weighted"
+ },
+ "t2-b-agree": {
+  "chip": "PH",
+  "ci": "",
+  "display": "86,8%",
+  "status": "post hoc",
+  "value_ci": "86,8%",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/B/summary.json :: agents.proposed_category_claude.agreement"
+ },
+ "t2-b-kappa": {
+  "chip": "PH",
+  "ci": "0,632; 0,868",
+  "display": "0,756",
+  "status": "post hoc",
+  "value_ci": "0,756 (90% CI: 0,632; 0,868)",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/B/summary.json :: agents.proposed_category_claude.kappa, kappa_ci90"
+ },
+ "t2-b-n": {
+  "chip": "PH",
+  "ci": "",
+  "display": "68",
+  "status": "post hoc",
+  "value_ci": "68",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/B/summary.json :: n_items"
+ },
+ "t2-b-weighted": {
+  "chip": "PH",
+  "ci": "",
+  "display": "92,3%",
+  "status": "post hoc",
+  "value_ci": "92,3%",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/B/summary.json :: agreement_weighted, rule_weighted_agreement_pass=false"
+ },
+ "t2-reviewer": {
+  "chip": "PH",
+  "ci": "",
+  "display": "",
+  "status": "post hoc",
+  "value_ci": "",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "docs/tag-validation/decisions.md (ostatnia sekcja); reports/tag-validation/*/summary.json :: reference='single reviewer, round 1'"
+ },
+ "t2-threshold": {
+  "chip": "PH",
+  "ci": "",
+  "display": "95%",
+  "status": "post hoc",
+  "value_ci": "95%",
+  "wersja_danych": "v0→v1",
+  "zrodlo": "reports/tag-validation/A/summary.json :: thresholds.agree_weighted"
+ }
+}
