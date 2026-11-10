@@ -16,7 +16,15 @@ from lint_preprint_phrases import FORBIDDEN, ROOT  # noqa: E402
 
 def files() -> list[Path]:
     d = ROOT / "deck"
-    return sorted([*d.glob("*.typ"), *d.glob("sections/*.typ"), d / "NOTES.md"])
+    return sorted(
+        [
+            *d.glob("*.typ"),
+            *d.glob("sections/*.typ"),
+            *d.glob("minimal/*.typ"),
+            *d.glob("minimal/sections/*.typ"),
+            d / "NOTES.md",
+        ]
+    )
 
 
 def main() -> int:

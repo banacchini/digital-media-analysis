@@ -33,7 +33,14 @@ BAD = [
 
 def files() -> list[Path]:
     d = ROOT / "deck"
-    return sorted([*d.glob("*.typ"), *d.glob("sections/*.typ")])
+    return sorted(
+        [
+            *d.glob("*.typ"),
+            *d.glob("sections/*.typ"),
+            *d.glob("minimal/*.typ"),
+            *d.glob("minimal/sections/*.typ"),
+        ]
+    )
 
 
 def main() -> int:

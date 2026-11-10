@@ -7,4 +7,5 @@ uv run --frozen python scripts/check_deck_numbers.py
 uv run --frozen python scripts/check_deck_phrases.py
 uv run --frozen python scripts/check_deck_drift.py
 typst compile --root . deck/main.typ deck/main.pdf
+typst compile --root . deck/minimal/main.typ deck/minimal/main.pdf
 echo "OK: deck/main.pdf"

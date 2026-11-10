@@ -29,7 +29,12 @@ def main() -> int:
     )
     used: dict[str, list[str]] = {}
     d = ROOT / "deck"
-    for p in [*d.glob("*.typ"), *d.glob("sections/*.typ")]:
+    for p in [
+        *d.glob("*.typ"),
+        *d.glob("sections/*.typ"),
+        *d.glob("minimal/*.typ"),
+        *d.glob("minimal/sections/*.typ"),
+    ]:
         for m in CALL.finditer(p.read_text()):
             used.setdefault(m.group(1), []).append(p.name)
     err = 0

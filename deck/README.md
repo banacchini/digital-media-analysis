@@ -42,3 +42,12 @@ Helpery liczb: `#c("id")` wartość, `#cci("id")` przedział, `#cv("id")` warto�
 - odesłania do plików i numerów (`HUMAN_REVIEW #…`, `GAPS #…`): ręcznie.
 
 Pozycje `tylko-notatka` i „[własne]" z rejestru nie trafiają do `claims.json`, więc użycie ich id w decku zatrzyma kontrolę driftu.
+
+## Wariant minimalny (`deck/minimal/`)
+
+Kopia z mniejszą ilością tekstu i bez wypełnionych kart: treść 17 pt, drobny druk 12 pt, tytuły 28 pt (w wersji pełnej: 20 / 14 / 34 pt), więcej wolnej przestrzeni. Ta sama struktura (18 slajdów, 20 stron głównych + 8 zapasu = 28 stron) i te same liczby (`../claims.json`), własny `lib.typ` i `sections/`. Wersja pełna jest bez zmian.
+
+- Budowa: `scripts/refresh_deck.sh` kompiluje oba warianty; ręcznie `typst compile --root . deck/minimal/main.typ deck/minimal/main.pdf`.
+- Trzy kontrole obejmują oba warianty.
+- Teksty slajdów są utrzymywane osobno w obu wariantach: zmiana w `deck/sections/` nie przenosi się do `deck/minimal/sections/`. Notatki prelegenta (`NOTES.md`) dotyczą obu.
+- Fonty poniżej 20 pt łamią regułę czytelności z promptu (treść ≥ 20 pt, drobny druk ≥ 14 pt); to świadomy wybór tego wariantu.
