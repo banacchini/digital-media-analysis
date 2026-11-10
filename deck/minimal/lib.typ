@@ -71,9 +71,9 @@
     text(size: fsm, fill: muted)[#n],
   ),
 )[
-  #block(width: 100%, height: 100%)[#align(horizon)[
-    #block(text(font: head-font, size: 28pt, weight: "bold")[#par(leading: 0.38em, title)])
-    #v(10pt)
+  #block(text(font: head-font, size: 28pt, weight: "bold")[#par(leading: 0.38em, title)])
+  #v(10pt)
+  #block(width: 100%, height: 1fr)[#align(horizon)[
     #block(width: 100%)[#set align(top + left)
       #body
     ]
