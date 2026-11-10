@@ -33,3 +33,19 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 **Czego to NIE znaczy.** Nie że ludzie „wolą podobny wiek": nie widać wyższej stawki dla młodszego odbiorcy, próba jest zdominowana przez pasmo 18–20, a pokazany efekt to kierunek różnicy, nie podobieństwo. Wersja bez kontroli (0,62) jest tylko w tekście.
 
 **Źródło.** `data/interim/h2/z2_matrix-*.pkl`, `data/interim/h2/z2_bridge-*.pkl` (krok 4), kontrola `data/interim/h1_notebook/<sha12>/age_res.pkl`; kod `src/rentfriends/viz/f3_age.py`.
+
+## F2: Para płci
+
+**Pokazuje.** Odsetek prawych swipe'ów wg płci nadawcy (oś X) i płci odbiorcy (dwie serie) z przedziałami 95% z bootstrapu po nadawcach: F→F 20,0 [17,4; 23,0], F→M 8,5 [6,2; 11,1], M→F 29,6 [24,8; 34,5], M→M 19,9 [16,2; 24,0]. Luka odbiorca F − odbiorca M: 11,5 p.p. u nadawców F i 9,7 p.p. u nadawców M (różnice punktowe, bez przedziału). Linia kropkowana: średnia F/M (20,4%).
+
+**Estymator i skala.** Stawki surowe, ważone swipe'ami (odsetek = prawe / wszystkie swipe'y w komórce), skala procentowa; bez kontroli.
+
+**Próba.** N = 91 598 swipe'ów z płcią F lub M po obu stronach. Płeć O jest poza wykresem (2 697 swipe'ów z O po którejkolwiek stronie; komórki za małe do wnioskowania, np. O→O n = 21).
+
+**Status.** Eksploracyjne (macierz stawek widziana przed sformułowaniem H2; specyfikacja pre-rejestrowana, dane nie).
+
+**Dane.** v1.
+
+**Czego to NIE znaczy.** Nie że ktoś „woli" kobiety: to zachowanie wśród profili pokazanych przez feed (G1). Luki w p.p. są podobne u obu płci nadawców; wzrost „premii" widać dopiero na skali logitowej, więc nie opisujemy tego jako efektu własnej płci.
+
+**Źródło.** `data/interim/h2/z1_matrix-*.pkl`; kod `src/rentfriends/viz/f2_sex.py`.

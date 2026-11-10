@@ -24,7 +24,7 @@ class Check:
     tol: float | None = None  # absolute tolerance; default = half unit of the last control digit
 
 
-MODULES = {"F1": "f1_ladder", "F3": "f3_age"}
+MODULES = {"F1": "f1_ladder", "F2": "f2_sex", "F3": "f3_age"}
 
 CHECKS: list[Check] = [
     Check("F1", "naiwny", ("values", "naive"), 0.5101, 4),
@@ -51,6 +51,20 @@ CHECKS: list[Check] = [
     Check("F3", "b: młodszy o 1 OR", ("panel_b", "rows", 2, "or"), 0.92, 2),
     Check("F3", "b: młodszy o 1 lo", ("panel_b", "rows", 2, "lo"), 0.82, 2),
     Check("F3", "b: młodszy o 1 hi", ("panel_b", "rows", 2, "hi"), 1.04, 2),
+    Check("F2", "F->F %", ("cells", "F->F", "rate_pct"), 20.0, 1),
+    Check("F2", "F->F lo", ("cells", "F->F", "ci_lo_pct"), 17.4, 1),
+    Check("F2", "F->F hi", ("cells", "F->F", "ci_hi_pct"), 23.0, 1),
+    Check("F2", "F->M %", ("cells", "F->M", "rate_pct"), 8.5, 1),
+    Check("F2", "F->M lo", ("cells", "F->M", "ci_lo_pct"), 6.2, 1),
+    Check("F2", "F->M hi", ("cells", "F->M", "ci_hi_pct"), 11.1, 1),
+    Check("F2", "M->F %", ("cells", "M->F", "rate_pct"), 29.6, 1),
+    Check("F2", "M->F lo", ("cells", "M->F", "ci_lo_pct"), 24.8, 1),
+    Check("F2", "M->F hi", ("cells", "M->F", "ci_hi_pct"), 34.5, 1),
+    Check("F2", "M->M %", ("cells", "M->M", "rate_pct"), 19.9, 1),
+    Check("F2", "M->M lo", ("cells", "M->M", "ci_lo_pct"), 16.2, 1),
+    Check("F2", "M->M hi", ("cells", "M->M", "ci_hi_pct"), 24.0, 1),
+    Check("F2", "luka nadawca F (p.p.)", ("gaps_pp", "F"), 11.5, 1),
+    Check("F2", "luka nadawca M (p.p.)", ("gaps_pp", "M"), 9.7, 1),
 ]
 
 
