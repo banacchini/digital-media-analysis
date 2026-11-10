@@ -11,7 +11,7 @@ Plik generowany przez `scripts/extract_claims.py` z `reports/`, `data/interim/` 
 
 ## Statystyki rejestru
 
-- Liczba wpisów: 126; weryfikacja: notebook: 5, json: 113, cache: 4, tylko-notatka: 4
+- Liczba wpisów: 134; weryfikacja: notebook: 5, json: 121, cache: 4, tylko-notatka: 4
 
 ## Tabela rejestru
 
@@ -139,6 +139,14 @@ Plik generowany przez `scripts/extract_claims.py` z `reports/`, `data/interim/` 
 | `h3a-sanity-se-short` | H3a | 13,8% | v1 | pre-rejestrowane | json | tak |
 | `h3a-sanity-reps` | H3a | 20 | v1 | pre-rejestrowane | json | nie |
 | `h3a-labels-rule` | H3a | (zdanie bez liczby) | v1 | pre-rejestrowane | json | tak: brzmienie etykiety końcowej (D-H3a-33) |
+| `h3a-s8-or-F` | H3a | 1,26 (95% CI: 1,13; 1,40) | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | tak: interpretacja różnicy między płciami jest eksploracyjna |
+| `h3a-s8-or-M` | H3a | 1,03 (95% CI: 0,94; 1,13) | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | tak: interpretacja różnicy między płciami jest eksploracyjna |
+| `h3a-s8-interaction-coef` | H3a | −0,18 | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | tak: interakcja na skali logitowej; nie sprawdzono skali addytywnej |
+| `h3a-s8-interaction-p` | H3a | 0,020 | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | tak |
+| `h3a-s8-interaction-chi2` | H3a | 7,82 | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | nie |
+| `h3a-s8-O-senders` | H3a | 28 | v1 | nie interpretowana (post hoc audyt Z3) | json | nie |
+| `h3a-s8-O-swipes` | H3a | 855 | v1 | nie interpretowana (post hoc audyt Z3) | json | nie |
+| `h3a-s8-sentence` | H3a | (zdanie bez liczby) | v1 | pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03) | json | tak: eksploracyjne |
 | `lim-g1` | dane | (zdanie bez liczby) | v1 | eksploracyjne | notebook | nie |
 | `lim-right-swipe` | dane | (zdanie bez liczby) | v1 | eksploracyjne | tylko-notatka | nie |
 | `lim-one-reviewer` | dane | (zdanie bez liczby) | v1 | eksploracyjne | tylko-notatka | tak |
@@ -264,6 +272,13 @@ W LaTeX: `\claim{id}` (wartość z CI), `\claimv{id}` (sama wartość), `\claimc
 | `\claim{h3a-sanity-ok}` | 12 | 12 |  |
 | `\claim{h3a-sanity-se-short}` | 13,8% | 13,8% |  |
 | `\claim{h3a-sanity-reps}` | 20 | 20 |  |
+| `\claim{h3a-s8-or-F}` | 1,26 | 1,26 (95% CI: 1,13; 1,40) | 1,13; 1,40 |
+| `\claim{h3a-s8-or-M}` | 1,03 | 1,03 (95% CI: 0,94; 1,13) | 0,94; 1,13 |
+| `\claim{h3a-s8-interaction-coef}` | −0,18 | −0,18 |  |
+| `\claim{h3a-s8-interaction-p}` | 0,020 | 0,020 |  |
+| `\claim{h3a-s8-interaction-chi2}` | 7,82 | 7,82 |  |
+| `\claim{h3a-s8-O-senders}` | 28 | 28 |  |
+| `\claim{h3a-s8-O-swipes}` | 855 | 855 |  |
 
 ## Pozycje wykluczone z tekstu (widoczne tylko w notatkach lub `[własne]`)
 
@@ -1869,6 +1884,110 @@ Nie wprowadzam ich do szkicu bez jawnej zgody zespołu.
 - **Zakazane sformułowania:** —
 - **Zastrzeżenie:** —
 - **Do weryfikacji przez człowieka:** tak: brzmienie etykiety końcowej (D-H3a-33)
+
+### `h3a-s8-or-F` (H3a)
+
+- **Treść dozwolona:** Niepuste bio odbiorcy a prawy swipe wśród nadawców-kobiet (M2): OR 1,26 (95% CI 1,13–1,40).
+- **Wartość / CI:** 1.25883180895529 / [1.132551731263889, 1.3991921777111442] (95%)
+- **Estymator, skala:** M2 (pooled logit, SE klastrowane dwustronnie), podpróba wg płci nadawcy; OR
+- **Próba N, dane:** 50241; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_F, model=M2] (identyczne z reports/h3a/results.json :: s8.strata.F.M2)
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19). Nadawców: 871; etykieta wg reguły: potwierdzony.
+- **Do weryfikacji przez człowieka:** tak: interpretacja różnicy między płciami jest eksploracyjna
+
+### `h3a-s8-or-M` (H3a)
+
+- **Treść dozwolona:** Niepuste bio odbiorcy a prawy swipe wśród nadawców-mężczyzn (M2): OR 1,03 (95% CI 0,94–1,13).
+- **Wartość / CI:** 1.030895541930993 / [0.9367820234229859, 1.134464146194801] (95%)
+- **Estymator, skala:** M2 (pooled logit, SE klastrowane dwustronnie), podpróba wg płci nadawcy; OR
+- **Próba N, dane:** 42621; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_M, model=M2] (identyczne z reports/h3a/results.json :: s8.strata.M.M2)
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19). Nadawców: 659; etykieta wg reguły: nierozstrzygający.
+- **Do weryfikacji przez człowieka:** tak: interpretacja różnicy między płciami jest eksploracyjna
+
+### `h3a-s8-interaction-coef` (H3a)
+
+- **Treść dozwolona:** Współczynnik interakcji has_bio × płeć nadawcy (M względem F, skala log OR): −0,18.
+- **Wartość / CI:** -0.18418900355795503
+- **Estymator, skala:** pooled logit z interakcją, SE klastrowane dwustronnie; log OR
+- **Próba N, dane:** 93717; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/results.json :: s8.interaction.coef[has_bio:sender_sex=M]; se = 0.066
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19). Plik z interakcją to results.json (nie audit_results.json).
+- **Do weryfikacji przez człowieka:** tak: interakcja na skali logitowej; nie sprawdzono skali addytywnej
+
+### `h3a-s8-interaction-p` (H3a)
+
+- **Treść dozwolona:** Łączny test Walda interakcji (df = 2): p = 0,020.
+- **Wartość / CI:** 0.02002316950078277
+- **Estymator, skala:** łączny test Walda, pooled logit; p
+- **Próba N, dane:** 93717; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/results.json :: s8.interaction.p (wald_chi2 = 7.8217, df = 2)
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19).
+- **Do weryfikacji przez człowieka:** tak
+
+### `h3a-s8-interaction-chi2` (H3a)
+
+- **Treść dozwolona:** Statystyka χ² testu interakcji.
+- **Wartość / CI:** 7.821730401806833
+- **Estymator, skala:** łączny test Walda; χ²
+- **Próba N, dane:** 93717; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/results.json :: s8.interaction.wald_chi2
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19).
+- **Do weryfikacji przez człowieka:** nie
+
+### `h3a-s8-O-senders` (H3a)
+
+- **Treść dozwolona:** Grupa płci O: 28 nadawców, nie interpretowana (zbyt mało danych).
+- **Wartość / CI:** 28
+- **Estymator, skala:** M2; liczba nadawców
+- **Próba N, dane:** 855; v1
+- **Status:** nie interpretowana (post hoc audyt Z3); **weryfikacja:** json
+- **Źródło:** reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_senders; reports/h3a/results.json :: s8.strata.O.skipped
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Poniżej progu S8 (≥ 30 nadawców i ≥ 100 prawych); S8 pominął warstwę O, wynik pochodzi z audytu Z3 (M2 OR 1,27, CI obejmuje 1; M3 nie zbiega). Nie interpretowana.
+- **Do weryfikacji przez człowieka:** nie
+
+### `h3a-s8-O-swipes` (H3a)
+
+- **Treść dozwolona:** Grupa płci O: 855 swipe'ów, nie interpretowana.
+- **Wartość / CI:** 855
+- **Estymator, skala:** M2; liczba swipe'ów
+- **Próba N, dane:** 855; v1
+- **Status:** nie interpretowana (post hoc audyt Z3); **weryfikacja:** json
+- **Źródło:** reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_obs
+- **Figura/tabela:** Wyniki (H3a), T3
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Nie interpretowana.
+- **Do weryfikacji przez człowieka:** nie
+
+### `h3a-s8-sentence` (H3a)
+
+- **Treść dozwolona:** Związek wydaje się silniejszy wśród nadawców-kobiet; to wynik eksploracyjny, bez korekty wielokrotności.
+- **Wartość / CI:** None
+- **Estymator, skala:** —; —
+- **Próba N, dane:** None; v1
+- **Status:** pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03); **weryfikacja:** json
+- **Źródło:** reports/h3a/audit_results.json :: z3_by_sender_sex; reports/h3a/results.json :: s8
+- **Figura/tabela:** Wyniki (H3a)
+- **Zakazane sformułowania:** wpływ, dotyczy tylko kobiet, dużo większy
+- **Zastrzeżenie:** Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19). CI wśród nadawców-mężczyzn obejmuje 1, ale to nie dowodzi braku związku.
+- **Do weryfikacji przez człowieka:** tak: eksploracyjne
 
 ### `lim-g1` (dane)
 

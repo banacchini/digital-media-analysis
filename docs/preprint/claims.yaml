@@ -2943,6 +2943,212 @@
   makro_plain: ''
   makro_plain_v: ''
   makro_plain_ci: ''
+- id: h3a-s8-or-F
+  strumien: H3a
+  tresc_dozwolona: 'Niepuste bio odbiorcy a prawy swipe wśród nadawców-kobiet (M2): OR 1,26 (95% CI 1,13–1,40).'
+  wartosc: 1.25883180895529
+  ci:
+    poziom: 95
+    lo: 1.132551731263889
+    hi: 1.3991921777111442
+    uwaga: ''
+  estymator: M2 (pooled logit, SE klastrowane dwustronnie), podpróba wg płci nadawcy
+  skala: OR
+  proba_N: 50241
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_F, model=M2] (identyczne z reports/h3a/results.json
+    :: s8.strata.F.M2)'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: &id001
+  - wpływ
+  - dotyczy tylko kobiet
+  - dużo większy
+  zastrzezenie: 'Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald,
+    df = 2) ustalił agent jako [default] (D-H3a-19). Nadawców: 871; etykieta wg reguły: potwierdzony.'
+  do_weryfikacji_przez_czlowieka: 'tak: interpretacja różnicy między płciami jest eksploracyjna'
+  makro_tekst: '1,26 (95\% CI: 1,13; 1,40)'
+  makro_tekst_v: 1,26
+  makro_tekst_ci: 1,13; 1,40
+  makro_plain: '1,26 (95% CI: 1,13; 1,40)'
+  makro_plain_v: 1,26
+  makro_plain_ci: 1,13; 1,40
+- id: h3a-s8-or-M
+  strumien: H3a
+  tresc_dozwolona: 'Niepuste bio odbiorcy a prawy swipe wśród nadawców-mężczyzn (M2): OR 1,03 (95% CI 0,94–1,13).'
+  wartosc: 1.030895541930993
+  ci:
+    poziom: 95
+    lo: 0.9367820234229859
+    hi: 1.134464146194801
+    uwaga: ''
+  estymator: M2 (pooled logit, SE klastrowane dwustronnie), podpróba wg płci nadawcy
+  skala: OR
+  proba_N: 42621
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/audit_results.json :: z3_by_sender_sex[spec=Z3_M, model=M2] (identyczne z reports/h3a/results.json
+    :: s8.strata.M.M2)'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: 'Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald,
+    df = 2) ustalił agent jako [default] (D-H3a-19). Nadawców: 659; etykieta wg reguły: nierozstrzygający.'
+  do_weryfikacji_przez_czlowieka: 'tak: interpretacja różnicy między płciami jest eksploracyjna'
+  makro_tekst: '1,03 (95\% CI: 0,94; 1,13)'
+  makro_tekst_v: 1,03
+  makro_tekst_ci: 0,94; 1,13
+  makro_plain: '1,03 (95% CI: 0,94; 1,13)'
+  makro_plain_v: 1,03
+  makro_plain_ci: 0,94; 1,13
+- id: h3a-s8-interaction-coef
+  strumien: H3a
+  tresc_dozwolona: 'Współczynnik interakcji has_bio × płeć nadawcy (M względem F, skala log OR): −0,18.'
+  wartosc: -0.18418900355795503
+  ci: null
+  estymator: pooled logit z interakcją, SE klastrowane dwustronnie
+  skala: log OR
+  proba_N: 93717
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/results.json :: s8.interaction.coef[has_bio:sender_sex=M]; se = 0.066'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df
+    = 2) ustalił agent jako [default] (D-H3a-19). Plik z interakcją to results.json (nie audit_results.json).
+  do_weryfikacji_przez_czlowieka: 'tak: interakcja na skali logitowej; nie sprawdzono skali addytywnej'
+  makro_tekst: \textminus{}0,18
+  makro_tekst_v: \textminus{}0,18
+  makro_tekst_ci: ''
+  makro_plain: −0,18
+  makro_plain_v: −0,18
+  makro_plain_ci: ''
+- id: h3a-s8-interaction-p
+  strumien: H3a
+  tresc_dozwolona: 'Łączny test Walda interakcji (df = 2): p = 0,020.'
+  wartosc: 0.02002316950078277
+  ci: null
+  estymator: łączny test Walda, pooled logit
+  skala: p
+  proba_N: 93717
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/results.json :: s8.interaction.p (wald_chi2 = 7.8217, df = 2)'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df
+    = 2) ustalił agent jako [default] (D-H3a-19).
+  do_weryfikacji_przez_czlowieka: tak
+  makro_tekst: 0,020
+  makro_tekst_v: 0,020
+  makro_tekst_ci: ''
+  makro_plain: 0,020
+  makro_plain_v: 0,020
+  makro_plain_ci: ''
+- id: h3a-s8-interaction-chi2
+  strumien: H3a
+  tresc_dozwolona: Statystyka χ² testu interakcji.
+  wartosc: 7.821730401806833
+  ci: null
+  estymator: łączny test Walda
+  skala: χ²
+  proba_N: 93717
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/results.json :: s8.interaction.wald_chi2'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df
+    = 2) ustalił agent jako [default] (D-H3a-19).
+  do_weryfikacji_przez_czlowieka: nie
+  makro_tekst: 7,82
+  makro_tekst_v: 7,82
+  makro_tekst_ci: ''
+  makro_plain: 7,82
+  makro_plain_v: 7,82
+  makro_plain_ci: ''
+- id: h3a-s8-O-senders
+  strumien: H3a
+  tresc_dozwolona: 'Grupa płci O: 28 nadawców, nie interpretowana (zbyt mało danych).'
+  wartosc: 28
+  ci: null
+  estymator: M2
+  skala: liczba nadawców
+  proba_N: 855
+  wersja_danych: v1
+  status: nie interpretowana (post hoc audyt Z3)
+  zrodlo: 'reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_senders; reports/h3a/results.json :: s8.strata.O.skipped'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: Poniżej progu S8 (≥ 30 nadawców i ≥ 100 prawych); S8 pominął warstwę O, wynik pochodzi z audytu
+    Z3 (M2 OR 1,27, CI obejmuje 1; M3 nie zbiega). Nie interpretowana.
+  do_weryfikacji_przez_czlowieka: nie
+  makro_tekst: '28'
+  makro_tekst_v: '28'
+  makro_tekst_ci: ''
+  makro_plain: '28'
+  makro_plain_v: '28'
+  makro_plain_ci: ''
+- id: h3a-s8-O-swipes
+  strumien: H3a
+  tresc_dozwolona: 'Grupa płci O: 855 swipe''ów, nie interpretowana.'
+  wartosc: 855
+  ci: null
+  estymator: M2
+  skala: liczba swipe'ów
+  proba_N: 855
+  wersja_danych: v1
+  status: nie interpretowana (post hoc audyt Z3)
+  zrodlo: 'reports/h3a/audit_results.json :: z3_by_sender_sex[Z3_O].n_obs'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a), T3
+  zakazane_sformulowania: *id001
+  zastrzezenie: Nie interpretowana.
+  do_weryfikacji_przez_czlowieka: nie
+  makro_tekst: '855'
+  makro_tekst_v: '855'
+  makro_tekst_ci: ''
+  makro_plain: '855'
+  makro_plain_v: '855'
+  makro_plain_ci: ''
+- id: h3a-s8-sentence
+  strumien: H3a
+  tresc_dozwolona: Związek wydaje się silniejszy wśród nadawców-kobiet; to wynik eksploracyjny, bez korekty wielokrotności.
+  wartosc: null
+  ci: null
+  estymator: ''
+  skala: ''
+  proba_N: null
+  wersja_danych: v1
+  status: 'pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit
+    e72f738, 2026-11-03)'
+  zrodlo: 'reports/h3a/audit_results.json :: z3_by_sender_sex; reports/h3a/results.json :: s8'
+  weryfikacja: json
+  figura_lub_tabela: Wyniki (H3a)
+  zakazane_sformulowania:
+  - wpływ
+  - dotyczy tylko kobiet
+  - dużo większy
+  zastrzezenie: Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df
+    = 2) ustalił agent jako [default] (D-H3a-19). CI wśród nadawców-mężczyzn obejmuje 1, ale to nie dowodzi braku
+    związku.
+  do_weryfikacji_przez_czlowieka: 'tak: eksploracyjne'
+  makro_tekst: ''
+  makro_tekst_v: ''
+  makro_tekst_ci: ''
+  makro_plain: ''
+  makro_plain_v: ''
+  makro_plain_ci: ''
 - id: lim-g1
   strumien: dane
   tresc_dozwolona: 'Ekspozycję wyznacza feed o nieznanym działaniu (G1): wyniki to zachowanie warunkowe na ekspozycji,

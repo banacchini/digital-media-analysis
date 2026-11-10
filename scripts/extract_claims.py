@@ -1801,6 +1801,124 @@ add(
     human="tak: brzmienie etykiety końcowej (D-H3a-33)",
 )
 
+# ============================================================================= H3a: S8 (płeć nadawcy)
+Z3 = {(r["spec"], r["model"]): r for r in A3["z3_by_sender_sex"]}
+S8I = R3["s8"]["interaction"]
+S8_STATUS = "pre-rejestrowane (wrażliwość S8: prompt h3a-notebook-prompt.md, commit 5298c51, 2026-11-02; wyniki: commit e72f738, 2026-11-03)"
+S8_CAVEAT = "Eksploracyjnie, bez korekty wielokrotności (wiele specyfikacji). Szczegóły testu (łączny Wald, df = 2) ustalił agent jako [default] (D-H3a-19)."
+s8_common = dict(
+    estymator="M2 (pooled logit, SE klastrowane dwustronnie), podpróba wg płci nadawcy",
+    skala="OR",
+    ver="v1",
+    status=S8_STATUS,
+    weryf="json",
+    fig="Wyniki (H3a), T3",
+    forb=["wpływ", "dotyczy tylko kobiet", "dużo większy"],
+)
+for sx, lab in [("F", "nadawców-kobiet"), ("M", "nadawców-mężczyzn")]:
+    r = Z3[(f"Z3_{sx}", "M2")]
+    add(
+        f"h3a-s8-or-{sx}",
+        "H3a",
+        f"Niepuste bio odbiorcy a prawy swipe wśród {lab} (M2): OR {rnd(r['or'], 2).replace('.', ',')} (95% CI {rnd(r['or_lo95'], 2).replace('.', ',')}–{rnd(r['or_hi95'], 2).replace('.', ',')}).",
+        value=r["or"],
+        lo=r["or_lo95"],
+        hi=r["or_hi95"],
+        dec=2,
+        N=r["n_obs"],
+        src=f"{H3A} :: z3_by_sender_sex[spec=Z3_{sx}, model=M2] (identyczne z {H3R} :: s8.strata.{sx}.M2)",
+        caveat=S8_CAVEAT + f" Nadawców: {r['n_senders']}; etykieta wg reguły: {r['label']}.",
+        human="tak: interpretacja różnicy między płciami jest eksploracyjna",
+        **s8_common,
+    )
+add(
+    "h3a-s8-interaction-coef",
+    "H3a",
+    "Współczynnik interakcji has_bio × płeć nadawcy (M względem F, skala log OR): −0,18.",
+    value=S8I["coef"][0],
+    dec=2,
+    sign=True,
+    N=93717,
+    src=f"{H3R} :: s8.interaction.coef[has_bio:sender_sex=M]; se = {S8I['se'][0]:.3f}",
+    caveat=S8_CAVEAT + " Plik z interakcją to results.json (nie audit_results.json).",
+    human="tak: interakcja na skali logitowej; nie sprawdzono skali addytywnej",
+    **{
+        **s8_common,
+        "estymator": "pooled logit z interakcją, SE klastrowane dwustronnie",
+        "skala": "log OR",
+    },
+)
+add(
+    "h3a-s8-interaction-p",
+    "H3a",
+    "Łączny test Walda interakcji (df = 2): p = 0,020.",
+    value=S8I["p"],
+    dec=3,
+    N=93717,
+    src=f"{H3R} :: s8.interaction.p (wald_chi2 = {S8I['wald_chi2']:.4f}, df = {S8I['df']})",
+    caveat=S8_CAVEAT,
+    human="tak",
+    **{**s8_common, "estymator": "łączny test Walda, pooled logit", "skala": "p"},
+)
+add(
+    "h3a-s8-interaction-chi2",
+    "H3a",
+    "Statystyka χ² testu interakcji.",
+    value=S8I["wald_chi2"],
+    dec=2,
+    N=93717,
+    src=f"{H3R} :: s8.interaction.wald_chi2",
+    caveat=S8_CAVEAT,
+    **{**s8_common, "estymator": "łączny test Walda", "skala": "χ²"},
+)
+zo = Z3[("Z3_O", "M2")]
+add(
+    "h3a-s8-O-senders",
+    "H3a",
+    "Grupa płci O: 28 nadawców, nie interpretowana (zbyt mało danych).",
+    value=zo["n_senders"],
+    kind="int",
+    N=zo["n_obs"],
+    src=f"{H3A} :: z3_by_sender_sex[Z3_O].n_senders; {H3R} :: s8.strata.O.skipped",
+    caveat="Poniżej progu S8 (≥ 30 nadawców i ≥ 100 prawych); S8 pominął warstwę O, wynik pochodzi z audytu Z3 (M2 OR 1,27, CI obejmuje 1; M3 nie zbiega). Nie interpretowana.",
+    **{
+        **s8_common,
+        "status": "nie interpretowana (post hoc audyt Z3)",
+        "estymator": "M2",
+        "skala": "liczba nadawców",
+    },
+)
+add(
+    "h3a-s8-O-swipes",
+    "H3a",
+    "Grupa płci O: 855 swipe'ów, nie interpretowana.",
+    value=zo["n_obs"],
+    kind="int",
+    N=zo["n_obs"],
+    src=f"{H3A} :: z3_by_sender_sex[Z3_O].n_obs",
+    caveat="Nie interpretowana.",
+    **{
+        **s8_common,
+        "status": "nie interpretowana (post hoc audyt Z3)",
+        "estymator": "M2",
+        "skala": "liczba swipe'ów",
+    },
+)
+add(
+    "h3a-s8-sentence",
+    "H3a",
+    "Związek wydaje się silniejszy wśród nadawców-kobiet; to wynik eksploracyjny, bez korekty wielokrotności.",
+    value=None,
+    ver="v1",
+    status=S8_STATUS,
+    src=f"{H3A} :: z3_by_sender_sex; {H3R} :: s8",
+    weryf="json",
+    fig="Wyniki (H3a)",
+    forb=["wpływ", "dotyczy tylko kobiet", "dużo większy"],
+    caveat=S8_CAVEAT + " CI wśród nadawców-mężczyzn obejmuje 1, ale to nie dowodzi braku związku.",
+    human="tak: eksploracyjne",
+)
+
 # ============================================================================= OGRANICZENIA WSPÓLNE
 add(
     "lim-g1",
