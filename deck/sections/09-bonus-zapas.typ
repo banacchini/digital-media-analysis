@@ -145,3 +145,48 @@
     [D-16], [S8: status pre-rejestracji do potwierdzenia], [pre-rejestrowane z datą commita],
   )
 ]
+
+// Zapas Z8: definicje scenariuszy wrażliwości H3a (S1-S8 i dodane po audycie)
+#slide(
+  n: "Z8",
+  section: "Zapas · wrażliwość H3a",
+  title: [Wrażliwość H3a: S1–S8 z góry, kolejne scenariusze po audycie],
+  chips: chip-row(("h3a-s2a", "h3a-activity-m2")),
+  source: "docs/prompts/h3a-notebook-prompt.md §8; docs/prompts/h3a-level3-prompt.md; docs/prompts/fix-h3a-prompt-v2.md (Z4, Z5)",
+)[
+  #set text(size: 20pt)
+  #set par(leading: 0.4em)
+  #grid(
+    columns: (1.5fr, 1fr),
+    gutter: 14pt,
+    [
+      #table(
+        columns: (auto, 1fr),
+        align: left,
+        stroke: (x: none, y: 0.5pt + base),
+        inset: (x: 7pt, y: 3.6pt),
+        fill: (_, y) => if y == 0 { track },
+        table.header([*ID*], [*Definicja*]),
+        [S1], [nadawcy z co najmniej 10 swipe'ami, bez kont skrajnych (same prawe, same lewe)],
+        [S2a], [tylko swipe'y z wersją profilu sprzed dnia swipe'a],
+        [S2b], [cechy z bieżącego profilu na wszystkich swipe'ach],
+        [S3], [z kontami z Hyderabadu],
+        [S4], [kompletność profilu bez dwóch pól z możliwą wartością domyślną],
+        [S5], [bio puste także poniżej 10 znaków],
+        [S6], [surowa liczba tagów zamiast zmapowanej],
+        [S7], [model rozszerzony o pasmo wieku odbiorcy i siedem pól stylu życia],
+        [S8], [warstwy po płci nadawcy i test interakcji z bio],
+      )
+      #v(2pt)
+      #text(size: 14pt, fill: muted)[Każdy scenariusz przechodzi przez M2 i M3; GLMM tylko dla S1, S3, S4, S7.]
+    ],
+    card("Dodane po audycie (post hoc)", [
+      #bullets(
+        [kontrola aktywności odbiorcy (jego swipe'y jako nadawcy; potencjalnie endogeniczna)],
+        [wiek jak w H1],
+        [słownik tagów v1],
+        [odbiorcy ze stałym bio; bez zmiany statusu pusty–niepusty],
+      )
+    ]),
+  )
+]

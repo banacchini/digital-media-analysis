@@ -66,6 +66,6 @@ Decyzje zespołu: (1) F1 w trzech krokach, F2 tylko ostatni krok: **20 stron gł
 
 | Element | Stan |
 |---|---|
-| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) + 1 bonus + 7 zapasu (Z1 T3, Z2 do Z6 zarzuty, Z7 rozbieżności) = 28 |
+| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) + 1 bonus + 8 zapasu (Z1 T3, Z2 do Z6 zarzuty, Z7 rozbieżności, Z8 definicje wrażliwości H3a) = 29 |
 | Suma czasu | 820 s (13 min 40 s), bez zmian względem zarysu |
 | Odstępstwa | (a) chip „wstępne" (W) dla grafu wpisany ręcznie (rejestr ma „eksploracyjne", „wstępne" pochodzi z T3 w `main.tex`); (b) „statystyki liczone w foldzie" pominięte (brak testu); (c) zdanie o brakach 74 do 81% pominięte (brak wpisu w rejestrze, `d-lifestyle-missing` nie ma wartości); (d) F4 ma dwa czerwone oznaczenia (jedno z SVG, jedno dodane nad wykresem); (e) tabela rozbieżności (Z7) bez liczb, bo liczby spoza rejestru nie wchodzą na slajdy |

@@ -182,6 +182,7 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 - Z góry: reguła etykiet, margines praktycznego zera (`h3a-margin-lo`, `h3a-margin-hi`), minimalny wykrywalny efekt (`h3a-mde`), wrażliwość S1–S8.
 - „Potwierdzony" znaczy tylko: dolna granica 95% CI powyżej 1 (`h3a-labels-rule`).
 - Słabość: M4 niewykonalne (`h3a-m4-eligible` wobec `h3a-m4-threshold`).
+- Definicje S1–S8 i scenariuszy dodanych po audycie: slajd zapasowy Z8.
 
 **Dowód „poprawnie":** `docs/h3a/audit-fixes-2026-11-09.md`, wiersz Z1 (ślad etykiety wobec reguły, flaga marginesu).
 
@@ -220,10 +221,10 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 
 **Jeśli zapytają:** odsyłamy do slajdów zapasowych Z2 do Z6 (po jednym na każde z pięciu miejsc) i Z7 (rozbieżności).
 
-## Bonus B i zapas Z1–Z7 (poza czasem)
+## Bonus B i zapas Z1–Z8 (poza czasem)
 
 - **B (ciekawostka):** F4 z oznaczeniem ROBOCZE: znany błąd mapowania indeksów, nie interpretujemy kształtu krzywej. Pomysł: czy szansa odwzajemnienia maleje z różnicą pożądania. Bez wniosków i bez liczb z krzywej; poza preprintem; źródło: `GAPS.md` #2, #3, `DISCREPANCIES.md` D-13. Błąd jest „prawdopodobny, wymaga decyzji zespołu", nie potwierdzony.
-- **Z1:** T3, rejestr statusów analiz. **Z2 do Z6:** pięć zarzutów z `RUBRIC_CHECK.md` z uczciwą odpowiedzią. **Z7:** rozbieżności danych.
+- **Z1:** T3, rejestr statusów analiz. **Z2 do Z6:** pięć zarzutów z `RUBRIC_CHECK.md` z uczciwą odpowiedzią. **Z7:** rozbieżności danych. **Z8:** definicje scenariuszy wrażliwości H3a (S1–S8 z `docs/prompts/h3a-notebook-prompt.md` §8; dodane po audycie z `docs/prompts/fix-h3a-prompt-v2.md` Z4, Z5; kontrola aktywności i wiek jak w H1 to PH).
 
 ## Tabela czasów
 
