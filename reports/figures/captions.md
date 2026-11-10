@@ -52,13 +52,13 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 ## F5: Staranność bio (H3a)
 
-**Pokazuje.** (a) Iloraz szans (OR, skala log, linia odniesienia na 1) dla niepustego bio odbiorcy w trzech estymatorach: M1 (GLMM, lme4) 1,13 (1,03–1,25), M2 (pooled logit, SE dwustronne) 1,13 (1,04–1,22), M3 (efekty stałe nadawcy, SE po odbiorcy) 1,19 (1,07–1,32); szare pasmo to margines praktycznego zera (OR 0,905–1,105). Średni efekt krańcowy (M2): 1,90 p.p. (0,70–3,11). (b) Wrażliwość M2: S1–S7, kontrola aktywności odbiorcy, wiek + aktywność, słownik tagów v1, z przedziałami 95%; wyróżnione S2a (1,06; 0,97–1,16; przedział obejmuje 1) i kontrola aktywności (1,10). Przerywana niebieska linia: M2 główny. S7 ma tylko M2 (M3 nie zbiega). Definicje S2b, S3, S5, S6 nie są podane w repozytorium, więc oznaczono je identyfikatorami.
+**Pokazuje.** (a) Iloraz szans (OR, skala log, linia odniesienia na 1) dla niepustego bio odbiorcy w trzech estymatorach: M1 (GLMM, lme4) 1,13 (1,03–1,25), M2 (pooled logit, SE dwustronne) 1,13 (1,04–1,22), M3 (efekty stałe nadawcy, SE po odbiorcy) 1,19 (1,07–1,32); szare pasmo to margines praktycznego zera (OR 0,905–1,105). Średni efekt krańcowy (M2): 1,90 p.p. (0,70–3,11). (b) Wrażliwość M2: S1–S7, kontrola aktywności odbiorcy, wiek + aktywność, słownik tagów v1, z przedziałami 95%; wyróżnione S2a (1,06; 0,97–1,16; przedział obejmuje 1) i kontrola aktywności (1,10). Przerywana niebieska linia: M2 główny. S7 ma tylko M2 (M3 nie zbiega). (c) Mały panel pomocniczy: OR dla niepustego bio w M2 osobno dla nadawców F (1,26; 1,13–1,40; 871 nadawców) i M (1,03; 0,94–1,13; 659 nadawców); grupa O pominięta (28 nadawców). Nie zmienia to głównej liczby (AME M2 = 1,90 p.p.). Definicje S2b, S3, S5, S6 nie są podane w repozytorium, więc oznaczono je identyfikatorami.
 
 **Estymator i skala.** OR na skali log; estymator podany przy każdym wierszu w panelu a. AME na skali punktów procentowych.
 
 **Próba.** N = 93 717 swipe'ów (1 538 nadawców, 1 359 odbiorców).
 
-**Status.** Reguła i modele M1–M3 pre-rejestrowane; S1–S7 pre-rejestrowana wrażliwość; kontrola aktywności i słownik tagów to analizy post hoc (audyt). „Potwierdzony" w regule oznacza różny od zera (dolna granica 95% CI > 1), a nie „większy niż pomijalny": dolna granica 95% CI leży wewnątrz marginesu.
+**Status.** Panel c: eksploracyjne, bez korekty wielokrotności; interakcja has_bio × płeć nadawcy była zaplanowana jako S8 (decision-log D-H3a-19 i D-H3a-28, gdzie S8 ma oznaczenie „default agenta”), a estymaty w warstwach pochodzą z audytu Z3 (post hoc); p interakcji = 0,020 (test Walda, df = 2). Panele a i b: reguła i modele M1–M3 pre-rejestrowane; S1–S7 pre-rejestrowana wrażliwość; kontrola aktywności i słownik tagów to analizy post hoc (audyt). „Potwierdzony" w regule oznacza różny od zera (dolna granica 95% CI > 1), a nie „większy niż pomijalny": dolna granica 95% CI leży wewnątrz marginesu.
 
 **Dane.** v1.
 

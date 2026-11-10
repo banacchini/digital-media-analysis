@@ -11,7 +11,7 @@ from . import style as st
 
 FIG_ID = "F5"
 NAME = "F5_bio_carefulness"
-SOURCE = "reports/h3a/audit_results.json (z1_trace, z5), reports/h3a/results.json (sensitivity_table, a5)"
+SOURCE = "reports/h3a/audit_results.json (z1_trace, z3_by_sender_sex, z5), reports/h3a/results.json (sensitivity_table, a5, s8)"
 TITLE = "Bio wiąże się z nieco wyższą stawką prawych swipe'ów, wielkość niepewna"
 
 MAIN = [
@@ -26,6 +26,10 @@ Z5 = [
     ("Z5_tags_v1", "słownik tagów v1"),
 ]
 HIGHLIGHT = {"S2a", "Z5_activity"}
+SEX = [
+    ("Z3_F", "nadawcy F", "o", st.PURPLE_INK),
+    ("Z3_M", "nadawcy M", "v", st.BLUE),
+]
 
 
 def load() -> dict:
@@ -77,9 +81,38 @@ def load() -> dict:
                 "tag": x["label"],
             }
         )
+    z3 = {(x["spec"], x["model"]): x for x in a["z3_by_sender_sex"]}
+    strata = []
+    for spec, label, _mk, _col in SEX:
+        x = z3[(spec, "M2")]
+        strata.append(
+            {
+                "sender_sex": spec[-1],
+                "label": f"{label} (n = {x['n_senders']})",
+                "or": x["or"],
+                "lo": x["or_lo95"],
+                "hi": x["or_hi95"],
+                "n_obs": x["n_obs"],
+                "n_senders": x["n_senders"],
+            }
+        )
+    o = z3[("Z3_O", "M2")]
+    inter = r["s8"]["interaction"]
     return {
         "main": main,
         "margin_or": list(margin),
+        "sex_strata": {
+            "model": "M2 (pooled logit, SE dwustronne)",
+            "rows": strata,
+            "group_O_omitted": {"n_senders": o["n_senders"], "n_obs": o["n_obs"]},
+            "interaction": {
+                "test": "łączny test Walda has_bio × płeć nadawcy (M, O; ref. F)",
+                "wald_chi2": inter["wald_chi2"],
+                "df": inter["df"],
+                "p": inter["p"],
+            },
+            "status": "eksploracyjne; interakcja zaplanowana jako S8 (decision-log D-H3a-19/28), estymaty w warstwach z audytu Z3 (post hoc, D-H3a-38); bez korekty wielokrotności",
+        },
         "ame_pp": {"est": ame["pct"], "lo": ame["lo95"], "hi": ame["hi95"]},
         "sens_baseline_M2": next(m for m in main if m["model"] == "M2"),
         "sens": sens,
@@ -134,19 +167,25 @@ def draw(data: dict, variant: st.Variant):
     st.apply(variant)
     s = st.sizes(variant)
     if variant == "paper":
-        W, H, LM, AW, RP, TM, G, BM = st.PAPER_FULL_W, 4.3, 1.75, 2.55, 0.2, 0.3, 0.5, 0.6
+        W, LM, AW, RP, TM, G, BM = st.PAPER_FULL_W, 1.75, 2.55, 0.2, 0.3, 0.45, 1.0
     else:
-        W, H, LM, AW, RP, TM, G, BM = 13.333, 7.5, 3.6, 5.8, 0.31, 1.05, 0.65, 1.0
-    fig = plt.figure(figsize=(W, H))
+        W, LM, AW, RP, TM, G, BM = 13.333, 3.6, 5.8, 0.25, 0.95, 0.45, 1.35
     na, nb = len(data["main"]), len(data["sens"])
-    ha, hb = na * RP, nb * RP
-    yb = BM
-    ya = BM + hb + G
+    nc = len(data["sex_strata"]["rows"])
+    ha, hb, hc = na * RP, nb * RP, nc * RP
+    H = BM + hc + G + hb + G + ha + TM
+    if variant == "slide":  # keep 16:9: spare height goes to the bottom margin
+        BM += 7.5 - H
+        H = 7.5
+    fig = plt.figure(figsize=(W, H))
+    yc = BM
+    yb = yc + hc + G
+    ya = yb + hb + G
 
     def axes(y0, h):
         return fig.add_axes((LM / W, y0 / H, AW / W, h / H))
 
-    axa, axb = axes(ya, ha), axes(yb, hb)
+    axa, axb, axc = axes(ya, ha), axes(yb, hb), axes(yc, hc)
     lo, hi = 0.85, 1.42
     _forest(axa, data["main"], [(m[2], m[3], 1.3) for m in MAIN], s, data["margin_or"], lo, hi)
     sty_b = []
@@ -159,9 +198,11 @@ def draw(data: dict, variant: st.Variant):
     # baseline of panel b: main M2 estimate
     m2 = data["sens_baseline_M2"]["or"]
     axb.axvline(m2, color=st.BLUE, ls=(0, (4, 2)), lw=s["lw"] * 0.7, zorder=1)
-    axa.set_xlabel("")
-    axa.set_xticklabels([])
-    axb.set_xlabel("OR prawego swipe'a dla niepustego bio (skala log)")
+    sex_rows = data["sex_strata"]["rows"]
+    _forest(axc, sex_rows, [(m[2], m[3], 1.3) for m in SEX], s, data["margin_or"], lo, hi)
+    for ax_ in (axa, axb):
+        ax_.tick_params(labelbottom=False)
+    axc.set_xlabel("OR prawego swipe'a dla niepustego bio (skala log)")
     axa.text(
         data["margin_or"][1] + 0.01,
         na - 0.35,
@@ -186,7 +227,6 @@ def draw(data: dict, variant: st.Variant):
     axb.text(
         m2, nb - 0.35, "M2 główny", color=st.BLUE, fontsize=s["small"], ha="center", va="bottom"
     )
-    top = H - TM
     fig.text(
         0.0,
         (ya + ha + 0.1) / H,
@@ -203,6 +243,31 @@ def draw(data: dict, variant: st.Variant):
         fontsize=s["font"],
         va="bottom",
     )
+    fig.text(
+        0.0,
+        (yc + hc + 0.1) / H,
+        "c  Płeć nadawcy, M2 (eksploracyjnie)",
+        fontweight="bold",
+        fontsize=s["font"],
+        va="bottom",
+    )
+    sx = data["sex_strata"]
+    note1 = "Eksploracyjne; interakcja zaplanowana jako S8, estymaty w warstwach z audytu (post hoc); bez korekty wielokrotności."
+    note2 = (
+        f"Grupa O pominięta (n nadawców = {sx['group_O_omitted']['n_senders']}). "
+        f"p interakcji has_bio × płeć nadawcy (test Walda, df = {sx['interaction']['df']}) = {st.pl(sx['interaction']['p'], 3)}."
+    )
+    y2, y1 = (0.33, 0.57) if variant == "slide" else (0.08, 0.26)
+    for txt, yy in ((note1, y1), (note2, y2)):
+        fig.text(
+            0.01 if variant == "slide" else 0.0,
+            yy / H,
+            txt,
+            fontsize=s["small"],
+            color=st.GRAY,
+            va="bottom",
+            ha="left",
+        )
     if variant == "slide":
         st.add_title(fig, variant, TITLE)
         st.footnote(
@@ -210,7 +275,6 @@ def draw(data: dict, variant: st.Variant):
             variant,
             f"N = {st.pl_int(data['n'])}; przedziały 95%; reguła pre-rejestrowana, kontrola aktywności i słownik tagów post hoc; związek, nie efekt. Dane: v1.",
         )
-    del top
     return fig
 
 

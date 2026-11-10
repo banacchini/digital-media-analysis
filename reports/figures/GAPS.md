@@ -21,9 +21,10 @@ Stan: Faza 1. Wpisy z kosztem obliczenia (szacunek, nie pomiar).
 | 15 | F5 (slajd) | pasmo pomijalności ±1,5 p.p. | w cache jest tylko margines w skali OR (0,905–1,105); wersja w p.p. jest wartością ze specyfikacji | niskie (przeliczenie wymaga stawki bazowej próby M2) | slajd oznacza to w stopce „wg specyfikacji, nie z cache” |
 | 16 | F7 | definicje bloków ΔLL | udziały (90,6 / 5,5 / 3,9%) zgadzają się z definicją `mean`, różnica −524,1 z definicją `first` w `blocks_vi.csv`; sens definicji nie jest opisany obok plików; wersja danych (v0/v1) niezweryfikowana | – | stopka wymienia obie definicje; wariant `paper` pominięty na prośbę |
 | 17 | F1–F7 (slajdy) | wariant `paper` F7 i lifting `paper` | pominięte na prośbę użytkownika w tej sesji | – | `paper/` bez zmian |
+| 18 | F5c | korekta wielokrotności i CI interakcji w p.p. dla warstw płci | nie policzone w H3a (Z3 eksploracyjne) | – | panel c bez korekty; p interakcji (0,020) pochodzi z S8; status S8 w rejestrze to „default agenta” |
 
 ## Rozbieżności cache vs wartości kontrolne
-Kontrola liczb (`scripts/check_figure_numbers.py`, 60 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
+Kontrola liczb (`scripts/check_figure_numbers.py`, 70 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
 
 0. Slajdy Typst (F1S–F7S, 37 sprawdzeń): wszystkie zgodne; jedyna rozbieżność semantyczna to udział 65,6% swipe'ów zamiast 65% profili (GAPS #14).
 1. F3: `age_res.cells` (cache H1) sumuje się do N = 93 717, a nie do 92 754 jak w opisie próby H1; stawki z H1 i H2 identyczne (0,0 p.p. różnicy).
