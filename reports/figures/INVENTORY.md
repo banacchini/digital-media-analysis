@@ -11,7 +11,7 @@ Stan: Faza 1, przed akceptacją. Tylko agregaty. Nic nie przeliczono; odczyt cac
 
 - `graph/data.py:27` czyta `h1_analysis_dataset.parquet` (ścieżka v0). `graph/data.py:31` weryfikuje `H1_SHA256 = 1f0bb5b1…d3f771`, a `docs/graph/data-contract.md:7` podaje ten sam hasz.
 - Ten hasz nie pasuje ani do v0, ani do v1. `verify_h1_sha256()` rzuciłoby dziś `RuntimeError`. Graf był liczony na wersji pliku, której nie mamy.
-- Deklaracja zespołu (czat): F4 i F6 = v0, F1 = v1, H1–H3a = v1. Kod grafu czyta ścieżkę v0, więc deklaracja „F1 = v1" nie ma pokrycia w kodzie. Do wyjaśnienia (patrz pytania w raporcie).
+- Decyzja zespołu (czat, po raporcie Fazy 1): **cały graf (F1, F4, F6) = v0**, H1–H3a (F2, F3, F5) = v1. Zgodne z kodem grafu. Hasz `1f0bb5b1…` pozostaje niezweryfikowany, więc podpis grafu: „Dane: v0 (hasz zamrożenia grafu nie zgadza się z plikiem v0)".
 - Cache H1 leży w `data/interim/h1_notebook/fdbc9d3ec8b8/` (prefiks = v1).
 
 ## 1. Tabela zbiorcza
@@ -23,7 +23,7 @@ Stan: Faza 1, przed akceptacją. Tylko agregaty. Nic nie przeliczono; odczyt cac
 | F3a | `data/interim/h2/z2_matrix-*.pkl`; `h1_notebook/.../age_res.pkl` | wystarcza | CI po nadawcach są w cache H2 (`ci_low`, `ci_high`) |
 | F3b | `data/interim/h2/z2_bridge-*.pkl` (krok 4) | wystarcza | wartości kontrolne zgodne |
 | F5a | `reports/h3a/results.json` (`main_table`, `lme4`, `a5`) | wystarcza | M1 lme4 w `lme4`, nie w `main_table` (tam „brak oszacowania") |
-| F5b | `reports/h3a/results.json` (`sensitivity_table`), `data/interim/h3a/cache/Z5_*.json`, `lme4__*.json` | częściowo | brak `audit_results.json` i `h3a.audit_plots`; S2b–S6 bez definicji w repo |
+| F5b | `reports/h3a/results.json` (`sensitivity_table`), `reports/h3a/audit_results.json` (`z5`) | częściowo | S2b–S6 bez definicji w repo; S7 tylko M2 |
 | F4 | brak wejść na dysku | **brak** | fallback na PNG, plus problem z indeksami (sekcja F4) |
 | F6 | `reports/graph/numbers.json` (`results_b`) | częściowo | dwa słupki i CI; 5 koszyków nie leży na dysku |
 
@@ -53,14 +53,15 @@ Stan: Faza 1, przed akceptacją. Tylko agregaty. Nic nie przeliczono; odczyt cac
 - M2 1,130 (1,044–1,222), M3 1,189 (1,070–1,320), AME 1,90 (0,70–3,11): zgodne. M1 lme4 1,132 (1,028–1,247) z bloku `lme4`/`h3a_numbers.json`.
 - Panel b, M2: S1 1,138; S2a 1,064 (0,972–1,165); S2b 1,127; S3 1,128; S4 1,130; S5 1,135; S6 1,130; S7 1,123. Kontrola aktywności, wiek+aktywność, słownik tagów v1: `data/interim/h3a/cache/Z5_*__M2.json` i `lme4__Z5_*.json`.
 - **Rozbieżność:** `reports/h3a/export/h3a_numbers.json` ma `verdict.lme4 = "nie uruchomiony"` i `label_M1 = "brak oszacowania"`, a ten sam plik zawiera blok `M1_lme4`. `results.json` ma to samo w `verdict`. Wartości lme4 biorę z bloku `lme4`.
-- Brak: `reports/h3a/audit_results.json` (nie istnieje; odpowiednik to `data/interim/h3a/results.json` i cache JSON) oraz modułu `h3a.audit_plots` (nie ma go w `src/rentfriends/h3a/`).
+- Po merge `main` (#12, `efc7d5f`) w repo są `reports/h3a/audit_results.json` (`z1_trace` z M1 lme4, M2, M3 i etykietami; `z2_table`, `z3_by_sender_sex`, `z4`, `z5` z 12 wierszami) oraz `h3a/audit_plots.py` (`scenario_table`, `plot_scenarios`) i `reports/h3a/audit/*.csv|png`. Panel a: `z1_trace`; panel b: `sensitivity_table` (S1–S7) + `z5`.
+- `audit_results.json` → `z1_trace.M1_lme4` ma etykietę „potwierdzony", więc przestarzałe `verdict.lme4` w `results.json` i `h3a_numbers.json` ignoruję.
 - N = 93 717; 1 538 nadawców, 1 359 odbiorców.
 
 ### F4: krzywa wzajemności (c)
 - (a) Efekty odbiorców z M1 w cross-fittingu: **nie leżą na dysku** (nie ma żadnych `.npy/.npz/.pt` ani pickli grafu; w `run_all.py` `receiver_biases` są liczone w pamięci w `z8_results_c`).
 - (b) Wyniki obu swipe'ów dla par: nie są zapisane jako artefakt; odtworzenie wymaga `data/processed/h1_analysis_dataset.parquet` (v0, o niezgodnym haszu).
 - `numbers.json.results_c` ma tylko liczby (1 354 odbiorców, średni percentyl 50,04, liczby wierszy krzywych 10 i 10). Brak wartości krzywej.
-- Wniosek: wyjątek na przeliczenie koszyków nie ma zastosowania, bo bez (a) nie da się policzyć D(u). Fallback: `fig_league_reciprocate.png` → `paper/F4_league_FALLBACK.png`.
+- Wniosek: wyjątek na przeliczenie koszyków nie ma zastosowania, bo bez (a) nie da się policzyć D(u). Decyzja zespołu: **fallback** `fig_league_reciprocate.png` → `paper/F4_league_FALLBACK.png`, z ostrzeżeniem o błędzie mapowania w podpisie.
 - **Błąd w kodzie analizy (c), potwierdzony w kodzie i na danych:**
   - `graph/data.py:156-160`: `sender_idx` i `receiver_idx` to osobne `pd.Categorical`, więc ten sam użytkownik ma różne kody w obu rolach (sprawdzone: 8 z 1 144 użytkowników w obu rolach ma ten sam kod, 0,7%).
   - `reciprocity.build_pair_universe` ustawia `_uid_A` i `_uid_B` jako **kody nadawców**.

@@ -12,11 +12,11 @@ Stan: Faza 1. Wpisy z kosztem obliczenia (szacunek, nie pomiar).
 | 6 | F1 | CI dla logLoss; P2 dla M0, M2, M3; zmienność ziaren | nie policzone | bootstrap po nadawcach z OOF (OOF nie na dysku) | podpis: brak CI i brak P2; `numbers.json` ma P2 tylko dla M1 |
 | 7 | F2 | CI różnicy luk w p.p. (11,5 vs 9,7) | nie policzone w H2 | bootstrap po nadawcach z danych wierszowych (nowa estymacja) | tylko luki punktowe w adnotacji, bez CI |
 | 8 | F3a | interakcja różnicy pasm z pasmem nadawcy; młodsi odbiorcy | sufit 18–20 | – | adnotacja „brak młodszych odbiorców" |
-| 9 | F5 | `reports/h3a/audit_results.json`, moduł `h3a.audit_plots` | nie istnieją; zamiast nich `reports/h3a/results.json` i `data/interim/h3a/cache/*.json` | – | rysuję z `results.json` i cache JSON |
+| 9 | F5 | (rozwiązane po merge #12) `audit_results.json` i `h3a.audit_plots` są w repo | – | – | rysuję z `audit_results.json` i `results.json` |
 | 10 | F5b | definicje S2b, S3, S4, S5, S6 | nie ma w repo (są w notatce jako brak) | – | etykiety jako „S2b" itd., bez opisu w legendzie |
 | 11 | F5 | M3 dla S7 | nie zbiega (quasi-separacja) | – | panel b tylko M2 |
-| 12 | F5 | spójność etykiety M1 | `results.json` i `h3a_numbers.json`: `verdict.lme4 = "nie uruchomiony"` i `label_M1 = "brak oszacowania"` mimo bloku `lme4` | – | M1 biorę z `lme4`; rozbieżność do zgłoszenia |
-| 13 | wszystkie | niezgodny hasz grafu (`1f0bb5b1…`) | nie pasuje do v0 ani v1 | – | podpisy F1, F4, F6 z adnotacją o niezweryfikowanej wersji danych |
+| 12 | F5 | spójność etykiety M1 | `results.json` i `h3a_numbers.json`: `verdict.lme4 = "nie uruchomiony"`, `label_M1 = "brak oszacowania"`, a `audit_results.json` → `z1_trace.M1_lme4` mówi „potwierdzony" | – | M1 biorę z `audit_results.json`; rozbieżność do zgłoszenia |
+| 13 | F1, F4, F6 | niezgodny hasz grafu (`1f0bb5b1…`) | nie pasuje do v0 ani v1 | – | podpisy F1, F4, F6 z adnotacją o niezweryfikowanej wersji danych |
 
 ## Rozbieżności cache vs wartości kontrolne
 Do Fazy 3 (kontrola liczb). Dotychczas: różnice tylko w zaokrągleniach (np. F2 F→F 20,05 vs „20,0").
