@@ -101,3 +101,17 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 **Czego to NIE znaczy.** To nie replikacja ani obalenie wyników Brucha i Newmana: nasze dane to swipe'y (tani sygnał), ich dane to wiadomości (kosztowny sygnał). Krzywa jest warunkowana na prawym swipe'ie A→B i obustronnej ekspozycji (G1, G15).
 
 **Źródło.** `reports/graph/fig_league_reciprocate.png`; kod `src/rentfriends/viz/f4_fallback.py`.
+
+---
+
+# Wersje slajdowe (Typst): `typst/F{n}_s{k}.svg`
+
+Nowe figury slajdowe (viewBox 1600×900, kroki kumulatywne o identycznej geometrii) powstają z tych samych liczb co `paper/` i `slide/`; wartości pochodne są w `data/F{n}_slides.json` i w kontroli liczb (`F1S`–`F7S`). Zdanie-komunikat jest w nagłówku, zastrzeżenia w stopce. Wariant `paper` nie był w tym zadaniu zmieniany.
+
+- **F1** (3 kroki). Komunikat: „Prawy swipe przewidują propensje węzłów, nie cechy pary”. Słupki = skok logLoss względem zgadywania (0,510); 0,011 / 0,194 / 0,230 / 0,234 to wartości **obliczone** (logLoss naiwnego − logLoss modelu). „17×” = iloraz skoków M1 / M0, **obliczony**. Bez CI, protokół P1, dane v0 (niezweryfikowane), wstępne.
+- **F2** (3 kroki). Kropki 10×10 = stawka zaokrąglona do pełnych na 100 (20, 9, 30, 20); dokładne stawki i 95% CI z cache. Luki 11,5 i 9,7 p.p. to różnice punktowe bez CI. Płeć O poza figurą (2 697 swipe'ów). Eksploracyjne, dane v1.
+- **F3** (3 kroki). Mapa 4×4 stawek (cache H2 `z2_matrix`), wiersz 18–20 w ramce; komórki n < 5 byłyby maskowane (żadna nie jest). „66% swipe'ów dotyczy profili 18–20” to udział swipe'ów w macierzy (65,6%), a nie unikalnych profili (patrz GAPS #14). OR z kontrolami w stopce. Post hoc, dane v1.
+- **F5** (3 kroki). „+1,9 p.p.” (AME, M2) z 95% CI 0,7–3,1; pasmo pomijalności ±1,5 p.p. pochodzi ze specyfikacji zadania, nie z cache (GAPS #15). Lista wrażliwości M2 to OR z 95% CI na osi OR z pasmem marginesu 0,905–1,105. Związek, nie efekt.
+- **F6** (3 kroki). Tablice 40×25 kropek = na 1000 par (44 oczekiwane, 62 obserwowane, zaokrąglone; 18 kropek nadwyżki w kolorze akcentu). Stosunek 1,41 [1,27; 1,54], node bootstrap, eksploracyjne, dane v0.
+- **F7** (2 kroki). Udział w sumie przyrostów ΔLL (definicja `mean` z `blocks_vi.csv`): wiek 90,6%, styl życia 5,5%, zainteresowania 3,9%. Różnica ΔLL styl życia − (wiek + zainteresowania) = −524,1 [−905,6; −323,4] jest z definicji `first` (GAPS #16). To przyrost dopasowania, nie procent wyjaśnionej wariancji. Wariantu `paper` nie robiono.
+- **F4** (`typst/F4_poc.svg`, tylko slajd). Istniejący PNG z notebooka (c) bez zmian, z czerwonym znacznikiem „ROBOCZE”. Wyłącznie slajd „ciekawostka z toru badań”, nigdy w preprincie; bez wniosków i bez liczb z krzywej.

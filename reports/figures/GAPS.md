@@ -17,10 +17,15 @@ Stan: Faza 1. Wpisy z kosztem obliczenia (szacunek, nie pomiar).
 | 11 | F5 | M3 dla S7 | nie zbiega (quasi-separacja) | – | panel b tylko M2 |
 | 12 | F5 | spójność etykiety M1 | `results.json` i `h3a_numbers.json`: `verdict.lme4 = "nie uruchomiony"`, `label_M1 = "brak oszacowania"`, a `audit_results.json` → `z1_trace.M1_lme4` mówi „potwierdzony" | – | M1 biorę z `audit_results.json`; rozbieżność do zgłoszenia |
 | 13 | F1, F4, F6 | niezgodny hasz grafu (`1f0bb5b1…`) | nie pasuje do v0 ani v1 | – | podpisy F1, F4, F6 z adnotacją o niezweryfikowanej wersji danych |
+| 14 | F3 (slajd) | udział **profili** 18–20 (prompt: 65%) | cache ma tylko swipe'y (`z2_matrix`): 65,6% swipe'ów trafia do odbiorców 18–20; udział unikalnych profili wymaga danych wierszowych | niskie (agregat po `user_key`, poza trybem read-only) | slajd mówi „65,6% → 66% swipe'ów”, nie „profili” |
+| 15 | F5 (slajd) | pasmo pomijalności ±1,5 p.p. | w cache jest tylko margines w skali OR (0,905–1,105); wersja w p.p. jest wartością ze specyfikacji | niskie (przeliczenie wymaga stawki bazowej próby M2) | slajd oznacza to w stopce „wg specyfikacji, nie z cache” |
+| 16 | F7 | definicje bloków ΔLL | udziały (90,6 / 5,5 / 3,9%) zgadzają się z definicją `mean`, różnica −524,1 z definicją `first` w `blocks_vi.csv`; sens definicji nie jest opisany obok plików; wersja danych (v0/v1) niezweryfikowana | – | stopka wymienia obie definicje; wariant `paper` pominięty na prośbę |
+| 17 | F1–F7 (slajdy) | wariant `paper` F7 i lifting `paper` | pominięte na prośbę użytkownika w tej sesji | – | `paper/` bez zmian |
 
 ## Rozbieżności cache vs wartości kontrolne
 Kontrola liczb (`scripts/check_figure_numbers.py`, 60 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
 
+0. Slajdy Typst (F1S–F7S, 37 sprawdzeń): wszystkie zgodne; jedyna rozbieżność semantyczna to udział 65,6% swipe'ów zamiast 65% profili (GAPS #14).
 1. F3: `age_res.cells` (cache H1) sumuje się do N = 93 717, a nie do 92 754 jak w opisie próby H1; stawki z H1 i H2 identyczne (0,0 p.p. różnicy).
 2. F4: prompt zakłada „brak CI" w istniejącym PNG; PNG ma pasmo 95% z node bootstrapu (brak natomiast liczności koszyków i przedziałów Wilsona).
 3. F5: `verdict.lme4 = "nie uruchomiony"` w `results.json` i `h3a_numbers.json` kontra `audit_results.json` (patrz #12).

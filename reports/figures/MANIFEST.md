@@ -8,3 +8,6 @@
 | F4 | `paper/F4_league_FALLBACK.png` | `reports/graph/fig_league_reciprocate.png` | fallback PNG | wejścia nie leżą na dysku; możliwy błąd mapowania indeksów (GAPS #1–#3); brak wersji `slide` |
 | F5 | `paper/F5_bio_carefulness.*`, `slide/F5_bio_carefulness.*` | `reports/h3a/audit_results.json`, `results.json` | gotowe | dane v1; S2b, S3, S5, S6 bez opisów (GAPS #10) |
 | F6 | `paper/F6_reciprocity_vs_propensity.*`, `slide/F6_reciprocity_vs_propensity.*` | `reports/graph/numbers.json` | gotowe (dwa słupki) | dane v0; bez wersji z koszykami (GAPS #4), bez PNG z notebooka |
+| F1–F3, F5, F6 (slajdy Typst) | `typst/F{n}_s{k}.svg`, `typst/preview/*.png`, `data/F{n}_slides.json` | te same cache i JSON co wyżej | gotowe | 3 kroki każda; dane pochodne w JSON i w kontroli liczb |
+| F7 (slajd Typst) | `typst/F7_s{1,2}.svg`, `data/F7_slides.json` | `reports/h1/rebase/blocks_vi.csv` | gotowe (tylko slajd) | wariant `paper` pominięty na prośbę; GAPS #16 |
+| F4 POC (slajd Typst) | `typst/F4_poc.svg` | `reports/graph/fig_league_reciprocate.png` | gotowe, robocze | tylko slajd, czerwony znacznik, bez liczb z krzywej |
