@@ -115,7 +115,8 @@
 ]
 
 // --- wykres ---
-#let chart(name, w: 82%) = align(center, image("/reports/figures/typst/chart/" + name + ".svg", width: w))
+#let _local-charts = ("F2_s3",) // przeformułowane etykiety: deck/assets (scripts/build_deck_assets.py)
+#let chart(name, w: 82%) = align(center, image((if name in _local-charts { "/deck/assets/" } else { "/reports/figures/typst/chart/" }) + name + ".svg", width: w))
 
 // --- wzorzec modułu: jak badamy ---
 #let modul-metoda(
