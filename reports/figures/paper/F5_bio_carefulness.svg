@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="309.6pt" viewBox="0 0 453.543307 309.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="388.8pt" viewBox="0 0 453.543307 388.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,8 +20,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 309.6
-L 453.543307 309.6
+   <path d="M 0 388.8
+L 453.543307 388.8
 L 453.543307 0
 L 0 0
 z
@@ -29,27 +29,27 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 126 72
-L 309.6 72
-L 309.6 28.8
-L 126 28.8
+    <path d="M 126 64.8
+L 309.6 64.8
+L 309.6 21.6
+L 126 21.6
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_3">
-    <path d="M 148.367531 72
-L 219.921957 72
-L 219.921957 28.8
-L 148.367531 28.8
+    <path d="M 148.367531 64.8
+L 219.921957 64.8
+L 219.921957 21.6
+L 148.367531 21.6
 z
-" clip-path="url(#pd8fbdf93d8)" style="fill: #d5d2cb; opacity: 0.55"/>
+" clip-path="url(#p71851013d2)" style="fill: #d5d2cb; opacity: 0.55"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
-      <path d="M 146.449688 72
-L 146.449688 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 146.449688 64.8
+L 146.449688 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
@@ -58,67 +58,67 @@ L 0 3.5
 " style="stroke: #595959; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#mb589e128f2" x="146.449688" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="146.449688" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 184.144744 72
-L 184.144744 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 184.144744 64.8
+L 184.144744 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#mb589e128f2" x="184.144744" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="184.144744" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 218.24407 72
-L 218.24407 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 218.24407 64.8
+L 218.24407 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#mb589e128f2" x="218.24407" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="218.24407" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 249.374316 72
-L 249.374316 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 249.374316 64.8
+L 249.374316 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#mb589e128f2" x="249.374316" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="249.374316" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 278.011366 72
-L 278.011366 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 278.011366 64.8
+L 278.011366 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#mb589e128f2" x="278.011366" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="278.011366" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 304.525133 72
-L 304.525133 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 304.525133 64.8
+L 304.525133 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#mb589e128f2" x="304.525133" y="72" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+       <use xlink:href="#mb589e128f2" x="304.525133" y="64.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
@@ -128,7 +128,7 @@ L 304.525133 28.8
      <g id="line2d_13"/>
      <g id="text_1">
       <!-- M1: GLMM (lme4) -->
-      <g style="fill: #1a1a1a" transform="translate(59.87125 41.052) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(59.87125 33.852) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-92" d="M 563 0
 L 563 4768
@@ -353,7 +353,7 @@ z
      <g id="line2d_14"/>
      <g id="text_2">
       <!-- M2: pooled, SE dwustronne -->
-      <g style="fill: #1a1a1a" transform="translate(19.0125 54.552) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(19.0125 47.352) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-345" d="M 371 0
 L 371 320
@@ -697,7 +697,7 @@ z
      <g id="line2d_15"/>
      <g id="text_3">
       <!-- M3: FE nadawcy -->
-      <g style="fill: #1a1a1a" transform="translate(61.9325 68.052) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(61.9325 60.852) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-346" d="M 1882 -77
 Q 1325 -77 902 204
@@ -843,24 +843,24 @@ z
     </g>
    </g>
    <g id="line2d_16">
-    <path d="M 184.144744 72
-L 184.144744 28.8
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #595959"/>
+    <path d="M 184.144744 64.8
+L 184.144744 21.6
+" clip-path="url(#p71851013d2)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #595959"/>
    </g>
    <g id="patch_4">
-    <path d="M 126 72
-L 126 28.8
+    <path d="M 126 64.8
+L 126 21.6
 " style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
-    <path d="M 126 72
-L 309.6 72
+    <path d="M 126 64.8
+L 309.6 64.8
 " style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="LineCollection_1">
-    <path d="M 193.954723 36.9
-L 263.070054 36.9
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 193.954723 29.7
+L 263.070054 29.7
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_17">
     <defs>
@@ -868,18 +868,18 @@ L 263.070054 36.9
 L 0 -2
 " style="stroke: #8b34c4; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#mf5c9adf364" x="193.954723" y="36.9" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#mf5c9adf364" x="193.954723" y="29.7" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_18">
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#mf5c9adf364" x="263.070054" y="36.9" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#mf5c9adf364" x="263.070054" y="29.7" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="text_4">
     <!-- 1,13 (1,03–1,25) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 40.164) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 32.964) scale(0.08 -0.08)">
      <defs>
       <path id="PlusJakartaSans-Regular-343" d="M 2349 -77
 Q 1786 -77 1360 233
@@ -967,9 +967,9 @@ z
     </g>
    </g>
    <g id="LineCollection_2">
-    <path d="M 199.657495 50.4
-L 256.017698 50.4
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #234ce0; stroke-width: 1.2"/>
+    <path d="M 199.657495 43.2
+L 256.017698 43.2
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #234ce0; stroke-width: 1.2"/>
    </g>
    <g id="line2d_19">
     <defs>
@@ -977,18 +977,18 @@ L 256.017698 50.4
 L 0 -2
 " style="stroke: #234ce0; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m18ea49aef8" x="199.657495" y="50.4" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m18ea49aef8" x="199.657495" y="43.2" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_20">
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m18ea49aef8" x="256.017698" y="50.4" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m18ea49aef8" x="256.017698" y="43.2" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="text_5">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 53.664) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 46.464) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -1008,9 +1008,9 @@ L 0 -2
     </g>
    </g>
    <g id="LineCollection_3">
-    <path d="M 208.375714 63.9
-L 283.520414 63.9
-" clip-path="url(#pd8fbdf93d8)" style="fill: none; stroke: #595959; stroke-width: 1.2"/>
+    <path d="M 208.375714 56.7
+L 283.520414 56.7
+" clip-path="url(#p71851013d2)" style="fill: none; stroke: #595959; stroke-width: 1.2"/>
    </g>
    <g id="line2d_21">
     <defs>
@@ -1018,18 +1018,18 @@ L 283.520414 63.9
 L 0 -2
 " style="stroke: #595959; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m75f66991ed" x="208.375714" y="63.9" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m75f66991ed" x="208.375714" y="56.7" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_22">
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m75f66991ed" x="283.520414" y="63.9" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m75f66991ed" x="283.520414" y="56.7" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="text_6">
     <!-- 1,19 (1,07–1,32) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 67.164) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 59.964) scale(0.08 -0.08)">
      <defs>
       <path id="PlusJakartaSans-Regular-34c" d="M 928 0
 L 2426 1958
@@ -1094,7 +1094,7 @@ z
    </g>
    <g id="text_7">
     <!-- margines praktycznego zera (OR 0,905–1,105) -->
-    <g style="fill: #595959" transform="translate(223.144655 26.349) scale(0.08 -0.08)">
+    <g style="fill: #595959" transform="translate(223.144655 19.149) scale(0.08 -0.08)">
      <defs>
       <path id="PlusJakartaSans-Regular-1d3" d="M 2118 -1408
 Q 1587 -1408 1193 -1171
@@ -1287,7 +1287,7 @@ z
    </g>
    <g id="text_8">
     <!-- AME (M2): 1,90 p.p. (0,70–3,11) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 87.054) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 79.854) scale(0.08 -0.08)">
      <defs>
       <path id="PlusJakartaSans-Regular-1" d="M 70 0
 L 1811 4768
@@ -1360,8 +1360,8 @@ C -1.519771 2.616804 -0.775719 2.925 0 2.925
 z
 " style="stroke: #ffffff; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m96ee92fbb2" x="228.512388" y="36.9" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m96ee92fbb2" x="228.512388" y="29.7" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_24">
@@ -1373,8 +1373,8 @@ L -2.925 -2.925
 z
 " style="stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#m553e17b488" x="227.837597" y="50.4" style="fill: #234ce0; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#m553e17b488" x="227.837597" y="43.2" style="fill: #234ce0; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_25">
@@ -1385,159 +1385,131 @@ L 2.925 2.925
 z
 " style="stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#pd8fbdf93d8)">
-     <use xlink:href="#mf2372fe80d" x="245.948064" y="63.9" style="fill: #595959; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    <g clip-path="url(#p71851013d2)">
+     <use xlink:href="#mf2372fe80d" x="245.948064" y="56.7" style="fill: #595959; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </g>
    </g>
   </g>
   <g id="axes_2">
    <g id="patch_6">
-    <path d="M 126 266.4
-L 309.6 266.4
-L 309.6 108
-L 126 108
+    <path d="M 126 255.6
+L 309.6 255.6
+L 309.6 97.2
+L 126 97.2
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_7">
-    <path d="M 148.367531 266.4
-L 219.921957 266.4
-L 219.921957 108
-L 148.367531 108
+    <path d="M 148.367531 255.6
+L 219.921957 255.6
+L 219.921957 97.2
+L 148.367531 97.2
 z
-" clip-path="url(#pe80d665856)" style="fill: #d5d2cb; opacity: 0.55"/>
+" clip-path="url(#pb45648b795)" style="fill: #d5d2cb; opacity: 0.55"/>
    </g>
    <g id="matplotlib.axis_3">
     <g id="xtick_7">
      <g id="line2d_26">
-      <path d="M 146.449688 266.4
-L 146.449688 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 146.449688 255.6
+L 146.449688 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_27">
       <g>
-       <use xlink:href="#mb589e128f2" x="146.449688" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_9">
-      <!-- 0,9 -->
-      <g style="fill: #595959" transform="translate(140.053438 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-343"/>
-       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(100.203125 0)"/>
+       <use xlink:href="#mb589e128f2" x="146.449688" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_8">
      <g id="line2d_28">
-      <path d="M 184.144744 266.4
-L 184.144744 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 184.144744 255.6
+L 184.144744 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_29">
       <g>
-       <use xlink:href="#mb589e128f2" x="184.144744" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_10">
-      <!-- 1 -->
-      <g style="fill: #595959" transform="translate(182.660994 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#mb589e128f2" x="184.144744" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_30">
-      <path d="M 218.24407 266.4
-L 218.24407 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 218.24407 255.6
+L 218.24407 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_31">
       <g>
-       <use xlink:href="#mb589e128f2" x="218.24407" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_11">
-      <!-- 1,1 -->
-      <g style="fill: #595959" transform="translate(214.27657 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-344"/>
-       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
+       <use xlink:href="#mb589e128f2" x="218.24407" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_10">
      <g id="line2d_32">
-      <path d="M 249.374316 266.4
-L 249.374316 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 249.374316 255.6
+L 249.374316 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_33">
       <g>
-       <use xlink:href="#mb589e128f2" x="249.374316" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_12">
-      <!-- 1,2 -->
-      <g style="fill: #595959" transform="translate(244.410566 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-344"/>
-       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.09375 0)"/>
+       <use xlink:href="#mb589e128f2" x="249.374316" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_34">
-      <path d="M 278.011366 266.4
-L 278.011366 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 278.011366 255.6
+L 278.011366 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_35">
       <g>
-       <use xlink:href="#mb589e128f2" x="278.011366" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_13">
-      <!-- 1,3 -->
-      <g style="fill: #595959" transform="translate(273.011366 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-344"/>
-       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(64.09375 0)"/>
+       <use xlink:href="#mb589e128f2" x="278.011366" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
     <g id="xtick_12">
      <g id="line2d_36">
-      <path d="M 304.525133 266.4
-L 304.525133 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+      <path d="M 304.525133 255.6
+L 304.525133 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
      </g>
      <g id="line2d_37">
       <g>
-       <use xlink:href="#mb589e128f2" x="304.525133" y="266.4" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="text_14">
-      <!-- 1,4 -->
-      <g style="fill: #595959" transform="translate(299.441383 281.704) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-344"/>
-       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(64.09375 0)"/>
+       <use xlink:href="#mb589e128f2" x="304.525133" y="255.6" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
       </g>
      </g>
     </g>
-    <g id="text_15">
-     <!-- OR prawego swipe'a dla niepustego bio (skala log) -->
-     <g style="fill: #1a1a1a" transform="translate(117.15668 296.303) scale(0.085 -0.085)">
-      <defs>
-       <path id="PlusJakartaSans-Regular-3d2" d="M 608 3373
-L 525 4768
-L 1037 4768
-L 960 3373
-L 608 3373
-z
-" transform="scale(0.015625)"/>
-       <path id="PlusJakartaSans-Regular-193" d="M 2227 -77
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_38"/>
+     <g id="text_9">
+      <!-- S1 -->
+      <g style="fill: #1a1a1a" transform="translate(114.365 109.837714) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-d6"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(64.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_39"/>
+     <g id="text_10">
+      <!-- S2a -->
+      <g style="fill: #1a1a1a" transform="translate(107.95625 123.980571) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-d6"/>
+       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.59375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(124.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_40"/>
+     <g id="text_11">
+      <!-- S2b -->
+      <g style="fill: #1a1a1a" transform="translate(107.19625 138.123429) scale(0.08 -0.08)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-193" d="M 2227 -77
 Q 1830 -77 1497 89
 Q 1165 256 973 557
 L 973 0
@@ -1569,86 +1541,7 @@ Q 1299 749 1577 576
 Q 1856 403 2202 403
 z
 " transform="scale(0.015625)"/>
-      </defs>
-      <use xlink:href="#PlusJakartaSans-Regular-9f"/>
-      <use xlink:href="#PlusJakartaSans-Regular-c6" transform="translate(87.796875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(151.890625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(168.890625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(235.59375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(269.390625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(326.59375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(405.296875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(466.796875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(533 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(598.5 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(615.5 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(665.40625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(745.109375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(768.015625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(834.71875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-3d2" transform="translate(896.21875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(920.71875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(977.921875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(994.921875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1061.625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1084.53125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1141.734375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1158.734375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1216.03125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(1238.9375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(1300.4375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(1367.140625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(1424.4375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(1475.34375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(1512.140625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(1573.640625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1639.84375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1705.34375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(1722.34375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1789.046875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1811.953125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1877.453125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(1894.453125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(1923.953125 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(1974.859375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2029.65625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(2086.859375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2109.765625 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2166.96875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(2183.96875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(2206.875 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(2272.375 0)"/>
-      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(2338.578125 0)"/>
-     </g>
-    </g>
-   </g>
-   <g id="matplotlib.axis_4">
-    <g id="ytick_4">
-     <g id="line2d_38"/>
-     <g id="text_16">
-      <!-- S1 -->
-      <g style="fill: #1a1a1a" transform="translate(114.365 120.637714) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-d6"/>
-       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(64.59375 0)"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_5">
-     <g id="line2d_39"/>
-     <g id="text_17">
-      <!-- S2a -->
-      <g style="fill: #1a1a1a" transform="translate(107.95625 134.780571) scale(0.08 -0.08)">
-       <use xlink:href="#PlusJakartaSans-Regular-d6"/>
-       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.59375 0)"/>
-       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(124.59375 0)"/>
-      </g>
-     </g>
-    </g>
-    <g id="ytick_6">
-     <g id="line2d_40"/>
-     <g id="text_18">
-      <!-- S2b -->
-      <g style="fill: #1a1a1a" transform="translate(107.19625 148.923429) scale(0.08 -0.08)">
+       </defs>
        <use xlink:href="#PlusJakartaSans-Regular-d6"/>
        <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.59375 0)"/>
        <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(124.59375 0)"/>
@@ -1657,9 +1550,9 @@ z
     </g>
     <g id="ytick_7">
      <g id="line2d_41"/>
-     <g id="text_19">
+     <g id="text_12">
       <!-- S3 -->
-      <g style="fill: #1a1a1a" transform="translate(112.46 163.066286) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(112.46 152.266286) scale(0.08 -0.08)">
        <use xlink:href="#PlusJakartaSans-Regular-d6"/>
        <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(64.59375 0)"/>
       </g>
@@ -1667,9 +1560,9 @@ z
     </g>
     <g id="ytick_8">
      <g id="line2d_42"/>
-     <g id="text_20">
+     <g id="text_13">
       <!-- S4 -->
-      <g style="fill: #1a1a1a" transform="translate(112.2925 177.209143) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(112.2925 166.409143) scale(0.08 -0.08)">
        <use xlink:href="#PlusJakartaSans-Regular-d6"/>
        <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(64.59375 0)"/>
       </g>
@@ -1677,9 +1570,9 @@ z
     </g>
     <g id="ytick_9">
      <g id="line2d_43"/>
-     <g id="text_21">
+     <g id="text_14">
       <!-- S5 -->
-      <g style="fill: #1a1a1a" transform="translate(112.405 191.352) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(112.405 180.552) scale(0.08 -0.08)">
        <use xlink:href="#PlusJakartaSans-Regular-d6"/>
        <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(64.59375 0)"/>
       </g>
@@ -1687,9 +1580,9 @@ z
     </g>
     <g id="ytick_10">
      <g id="line2d_44"/>
-     <g id="text_22">
+     <g id="text_15">
       <!-- S6 -->
-      <g style="fill: #1a1a1a" transform="translate(112.55625 205.494857) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(112.55625 194.694857) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-349" d="M 1920 -77
 Q 1472 -77 1126 124
@@ -1731,9 +1624,9 @@ z
     </g>
     <g id="ytick_11">
      <g id="line2d_45"/>
-     <g id="text_23">
+     <g id="text_16">
       <!-- S7 -->
-      <g style="fill: #1a1a1a" transform="translate(112.98875 219.637714) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(112.98875 208.837714) scale(0.08 -0.08)">
        <use xlink:href="#PlusJakartaSans-Regular-d6"/>
        <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(64.59375 0)"/>
       </g>
@@ -1741,9 +1634,9 @@ z
     </g>
     <g id="ytick_12">
      <g id="line2d_46"/>
-     <g id="text_24">
+     <g id="text_17">
       <!-- kontrola aktywności odbiorcy -->
-      <g style="fill: #1a1a1a" transform="translate(10.16375 233.780571) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(10.16375 222.980571) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-2a5" d="M 1683 -77
 Q 1190 -77 819 172
@@ -1820,9 +1713,9 @@ z
     </g>
     <g id="ytick_13">
      <g id="line2d_47"/>
-     <g id="text_25">
+     <g id="text_18">
       <!-- wiek + aktywność -->
-      <g style="fill: #1a1a1a" transform="translate(55.99625 247.923429) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(55.99625 237.123429) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-417" d="M 1702 0
 L 1702 1363
@@ -1894,9 +1787,9 @@ z
     </g>
     <g id="ytick_14">
      <g id="line2d_48"/>
-     <g id="text_26">
+     <g id="text_19">
       <!-- słownik tagów v1 -->
-      <g style="fill: #1a1a1a" transform="translate(59.13875 262.066286) scale(0.08 -0.08)">
+      <g style="fill: #1a1a1a" transform="translate(59.13875 251.266286) scale(0.08 -0.08)">
        <defs>
         <path id="PlusJakartaSans-Regular-23d" d="M 838 0
 L 838 2099
@@ -1980,43 +1873,43 @@ z
     </g>
    </g>
    <g id="line2d_49">
-    <path d="M 184.144744 266.4
-L 184.144744 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #595959"/>
+    <path d="M 184.144744 255.6
+L 184.144744 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #595959"/>
    </g>
    <g id="line2d_50">
-    <path d="M 227.837597 266.4
-L 227.837597 108
-" clip-path="url(#pe80d665856)" style="fill: none; stroke-dasharray: 3.36,1.68; stroke-dashoffset: 0; stroke: #234ce0; stroke-width: 0.84"/>
+    <path d="M 227.837597 255.6
+L 227.837597 97.2
+" clip-path="url(#pb45648b795)" style="fill: none; stroke-dasharray: 3.36,1.68; stroke-dashoffset: 0; stroke: #234ce0; stroke-width: 0.84"/>
    </g>
    <g id="patch_8">
-    <path d="M 126 266.4
-L 126 108
+    <path d="M 126 255.6
+L 126 97.2
 " style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_9">
-    <path d="M 126 266.4
-L 309.6 266.4
+    <path d="M 126 255.6
+L 309.6 255.6
 " style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="LineCollection_4">
-    <path d="M 200.426528 116.485714
-L 260.639514 116.485714
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 200.426528 105.685714
+L 260.639514 105.685714
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_51">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="200.426528" y="116.485714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="200.426528" y="105.685714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_52">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="260.639514" y="116.485714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="260.639514" y="105.685714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_27">
+   <g id="text_20">
     <!-- 1,14 (1,05–1,24) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 119.749714) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 108.949714) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2036,9 +1929,9 @@ L 260.639514 116.485714
     </g>
    </g>
    <g id="LineCollection_5">
-    <path d="M 173.9593 130.628571
-L 238.766207 130.628571
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d9534f; stroke-width: 1.2"/>
+    <path d="M 173.9593 119.828571
+L 238.766207 119.828571
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d9534f; stroke-width: 1.2"/>
    </g>
    <g id="line2d_53">
     <defs>
@@ -2046,18 +1939,18 @@ L 238.766207 130.628571
 L 0 -2
 " style="stroke: #d9534f; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#m59203d1e0c" x="173.9593" y="130.628571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#m59203d1e0c" x="173.9593" y="119.828571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_54">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#m59203d1e0c" x="238.766207" y="130.628571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#m59203d1e0c" x="238.766207" y="119.828571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_28">
+   <g id="text_21">
     <!-- 1,06 (0,97–1,16) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 133.892571) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 123.092571) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(64.09375 0)"/>
@@ -2077,23 +1970,23 @@ L 0 -2
     </g>
    </g>
    <g id="LineCollection_6">
-    <path d="M 198.886394 144.771429
-L 254.742744 144.771429
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 198.886394 133.971429
+L 254.742744 133.971429
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_55">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="198.886394" y="144.771429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="198.886394" y="133.971429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_56">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="254.742744" y="144.771429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="254.742744" y="133.971429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_29">
+   <g id="text_22">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 148.035429) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 137.235429) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2113,23 +2006,23 @@ L 254.742744 144.771429
     </g>
    </g>
    <g id="LineCollection_7">
-    <path d="M 199.195308 158.914286
-L 255.1783 158.914286
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 199.195308 148.114286
+L 255.1783 148.114286
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_57">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="199.195308" y="158.914286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="199.195308" y="148.114286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_58">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="255.1783" y="158.914286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="255.1783" y="148.114286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_30">
+   <g id="text_23">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 162.178286) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 151.378286) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2149,23 +2042,23 @@ L 255.1783 158.914286
     </g>
    </g>
    <g id="LineCollection_8">
-    <path d="M 199.707792 173.057143
-L 256.152273 173.057143
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 199.707792 162.257143
+L 256.152273 162.257143
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_59">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="199.707792" y="173.057143" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="199.707792" y="162.257143" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_60">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="256.152273" y="173.057143" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="256.152273" y="162.257143" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_31">
+   <g id="text_24">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 176.321143) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 165.521143) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2185,23 +2078,23 @@ L 256.152273 173.057143
     </g>
    </g>
    <g id="LineCollection_9">
-    <path d="M 200.924674 187.2
-L 257.915301 187.2
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 200.924674 176.4
+L 257.915301 176.4
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_61">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="200.924674" y="187.2" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="200.924674" y="176.4" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_62">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="257.915301" y="187.2" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="257.915301" y="176.4" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_32">
+   <g id="text_25">
     <!-- 1,13 (1,05–1,23) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 190.464) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 179.664) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2221,23 +2114,23 @@ L 257.915301 187.2
     </g>
    </g>
    <g id="LineCollection_10">
-    <path d="M 199.719583 201.342857
-L 256.14015 201.342857
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 199.719583 190.542857
+L 256.14015 190.542857
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_63">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="199.719583" y="201.342857" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="199.719583" y="190.542857" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_64">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="256.14015" y="201.342857" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="256.14015" y="190.542857" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_33">
+   <g id="text_26">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 204.606857) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 193.806857) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2257,23 +2150,23 @@ L 256.14015 201.342857
     </g>
    </g>
    <g id="LineCollection_11">
-    <path d="M 198.015288 215.485714
-L 253.34502 215.485714
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 198.015288 204.685714
+L 253.34502 204.685714
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_65">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="198.015288" y="215.485714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="198.015288" y="204.685714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_66">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="253.34502" y="215.485714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="253.34502" y="204.685714" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_34">
+   <g id="text_27">
     <!-- 1,12 (1,04–1,21) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 218.749714) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 207.949714) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2293,23 +2186,23 @@ L 253.34502 215.485714
     </g>
    </g>
    <g id="LineCollection_12">
-    <path d="M 189.721606 229.628571
-L 244.618931 229.628571
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #d9534f; stroke-width: 1.2"/>
+    <path d="M 189.721606 218.828571
+L 244.618931 218.828571
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #d9534f; stroke-width: 1.2"/>
    </g>
    <g id="line2d_67">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#m59203d1e0c" x="189.721606" y="229.628571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#m59203d1e0c" x="189.721606" y="218.828571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_68">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#m59203d1e0c" x="244.618931" y="229.628571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#m59203d1e0c" x="244.618931" y="218.828571" style="fill: #d9534f; stroke: #d9534f; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_35">
+   <g id="text_28">
     <!-- 1,10 (1,02–1,18) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 232.892571) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 222.092571) scale(0.08 -0.08)">
      <defs>
       <path id="PlusJakartaSans-Regular-34b" d="M 2010 -77
 Q 1549 -77 1187 112
@@ -2374,23 +2267,23 @@ z
     </g>
    </g>
    <g id="LineCollection_13">
-    <path d="M 192.544971 243.771429
-L 247.554276 243.771429
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 192.544971 232.971429
+L 247.554276 232.971429
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_69">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="192.544971" y="243.771429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="192.544971" y="232.971429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_70">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="247.554276" y="243.771429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="247.554276" y="232.971429" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_36">
+   <g id="text_29">
     <!-- 1,11 (1,02–1,19) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 247.035429) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 236.235429) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2410,23 +2303,23 @@ L 247.554276 243.771429
     </g>
    </g>
    <g id="LineCollection_14">
-    <path d="M 199.628474 257.914286
-L 256.077071 257.914286
-" clip-path="url(#pe80d665856)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+    <path d="M 199.628474 247.114286
+L 256.077071 247.114286
+" clip-path="url(#pb45648b795)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
    </g>
    <g id="line2d_71">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="199.628474" y="257.914286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="199.628474" y="247.114286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_72">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mf5c9adf364" x="256.077071" y="257.914286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mf5c9adf364" x="256.077071" y="247.114286" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
     </g>
    </g>
-   <g id="text_37">
+   <g id="text_30">
     <!-- 1,13 (1,04–1,22) -->
-    <g style="fill: #1a1a1a" transform="translate(315.108 261.178286) scale(0.08 -0.08)">
+    <g style="fill: #1a1a1a" transform="translate(315.108 250.378286) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-344"/>
      <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
@@ -2445,9 +2338,9 @@ L 256.077071 257.914286
      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(647.78125 0)"/>
     </g>
    </g>
-   <g id="text_38">
+   <g id="text_31">
     <!-- M2 główny -->
-    <g style="fill: #234ce0" transform="translate(207.253847 105.516857) scale(0.08 -0.08)">
+    <g style="fill: #234ce0" transform="translate(207.253847 94.716857) scale(0.08 -0.08)">
      <use xlink:href="#PlusJakartaSans-Regular-92"/>
      <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(83.59375 0)"/>
      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(143.59375 0)"/>
@@ -2473,8 +2366,8 @@ C -1.344413 2.314865 -0.686213 2.5875 0 2.5875
 z
 " style="stroke: #ffffff; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="230.533021" y="116.485714" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="230.533021" y="105.685714" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_74">
@@ -2486,59 +2379,435 @@ L -4.136575 -0
 z
 " style="stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </defs>
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mc526091db4" x="206.362754" y="130.628571" style="fill: #d9534f; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mc526091db4" x="206.362754" y="119.828571" style="fill: #d9534f; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_75">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="226.814569" y="144.771429" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="226.814569" y="133.971429" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_76">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="227.186804" y="158.914286" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="227.186804" y="148.114286" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_77">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="227.930032" y="173.057143" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="227.930032" y="162.257143" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_78">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="229.419988" y="187.2" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="229.419988" y="176.4" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_79">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="227.929866" y="201.342857" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="227.929866" y="190.542857" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_80">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="225.680154" y="215.485714" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="225.680154" y="204.685714" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_81">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#mc526091db4" x="217.170268" y="229.628571" style="fill: #d9534f; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#mc526091db4" x="217.170268" y="218.828571" style="fill: #d9534f; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
     </g>
    </g>
    <g id="line2d_82">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="220.049624" y="243.771429" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="220.049624" y="232.971429" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_83">
-    <g clip-path="url(#pe80d665856)">
-     <use xlink:href="#med039d59ce" x="227.852772" y="257.914286" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    <g clip-path="url(#pb45648b795)">
+     <use xlink:href="#med039d59ce" x="227.852772" y="247.114286" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
     </g>
    </g>
   </g>
-  <g id="text_39">
+  <g id="axes_3">
+   <g id="patch_10">
+    <path d="M 126 316.8
+L 309.6 316.8
+L 309.6 288
+L 126 288
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 148.367531 316.8
+L 219.921957 316.8
+L 219.921957 288
+L 148.367531 288
+z
+" clip-path="url(#p994a410d1a)" style="fill: #d5d2cb; opacity: 0.55"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_13">
+     <g id="line2d_84">
+      <path d="M 146.449688 316.8
+L 146.449688 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_85">
+      <g>
+       <use xlink:href="#mb589e128f2" x="146.449688" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <!-- 0,9 -->
+      <g style="fill: #595959" transform="translate(140.053438 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-343"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(73.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(100.203125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_86">
+      <path d="M 184.144744 316.8
+L 184.144744 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_87">
+      <g>
+       <use xlink:href="#mb589e128f2" x="184.144744" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <!-- 1 -->
+      <g style="fill: #595959" transform="translate(182.660994 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_88">
+      <path d="M 218.24407 316.8
+L 218.24407 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_89">
+      <g>
+       <use xlink:href="#mb589e128f2" x="218.24407" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <!-- 1,1 -->
+      <g style="fill: #595959" transform="translate(214.27657 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(62.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_90">
+      <path d="M 249.374316 316.8
+L 249.374316 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_91">
+      <g>
+       <use xlink:href="#mb589e128f2" x="249.374316" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <!-- 1,2 -->
+      <g style="fill: #595959" transform="translate(244.410566 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_92">
+      <path d="M 278.011366 316.8
+L 278.011366 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_93">
+      <g>
+       <use xlink:href="#mb589e128f2" x="278.011366" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <!-- 1,3 -->
+      <g style="fill: #595959" transform="translate(273.011366 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(64.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_94">
+      <path d="M 304.525133 316.8
+L 304.525133 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #d5d2cb; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_95">
+      <g>
+       <use xlink:href="#mb589e128f2" x="304.525133" y="316.8" style="fill: #595959; stroke: #595959; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <!-- 1,4 -->
+      <g style="fill: #595959" transform="translate(299.441383 332.104) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-344"/>
+       <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(64.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_38">
+     <!-- OR prawego swipe'a dla niepustego bio (skala log) -->
+     <g style="fill: #1a1a1a" transform="translate(117.15668 346.703) scale(0.085 -0.085)">
+      <defs>
+       <path id="PlusJakartaSans-Regular-3d2" d="M 608 3373
+L 525 4768
+L 1037 4768
+L 960 3373
+L 608 3373
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#PlusJakartaSans-Regular-9f"/>
+      <use xlink:href="#PlusJakartaSans-Regular-c6" transform="translate(87.796875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(151.890625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(168.890625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(235.59375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(269.390625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(326.59375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(405.296875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(466.796875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(533 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(598.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(615.5 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(665.40625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(745.109375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(768.015625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(834.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3d2" transform="translate(896.21875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(920.71875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(977.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(994.921875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1061.625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1084.53125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1141.734375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1158.734375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1216.03125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(1238.9375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(1300.4375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(1367.140625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(1424.4375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(1475.34375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(1512.140625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(1573.640625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1639.84375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1705.34375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(1722.34375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1789.046875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1811.953125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1877.453125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(1894.453125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(1923.953125 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(1974.859375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2029.65625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(2086.859375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2109.765625 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2166.96875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(2183.96875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(2206.875 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-1d3" transform="translate(2272.375 0)"/>
+      <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(2338.578125 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_15">
+     <g id="line2d_96"/>
+     <g id="text_39">
+      <!-- nadawcy F (n = 871) -->
+      <g style="fill: #1a1a1a" transform="translate(51.47 300.006545) scale(0.08 -0.08)">
+       <defs>
+        <path id="PlusJakartaSans-Regular-41f" d="M 499 2118
+L 499 2598
+L 3379 2598
+L 3379 2118
+L 499 2118
+z
+M 499 614
+L 499 1094
+L 3379 1094
+L 3379 614
+L 499 614
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#PlusJakartaSans-Regular-246"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(57.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(114.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(181.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(238.40625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(317.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(377.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(430.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-44" transform="translate(447.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(505.796875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(522.796875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(552.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(609.59375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(626.59375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(687.1875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(704.1875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-34a" transform="translate(766.984375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(821.28125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(858.375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_97"/>
+     <g id="text_40">
+      <!-- nadawcy M (n = 659) -->
+      <g style="fill: #1a1a1a" transform="translate(47.285 313.097455) scale(0.08 -0.08)">
+       <use xlink:href="#PlusJakartaSans-Regular-246"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(57.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(114.5 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(181.203125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(238.40625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(317.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(377.109375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(430.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-92" transform="translate(447.703125 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(531.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(548.296875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(577.796875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(635.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(652.09375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(712.6875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-349" transform="translate(729.6875 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-348" transform="translate(789.390625 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(850.984375 0)"/>
+       <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(910.6875 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_98">
+    <path d="M 184.144744 316.8
+L 184.144744 288
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #595959"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 126 316.8
+L 126 288
+" style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 126 316.8
+L 309.6 316.8
+" style="fill: none; stroke: #595959; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="LineCollection_15">
+    <path d="M 228.677806 295.854545
+L 304.318633 295.854545
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #8b34c4; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_99">
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#mf5c9adf364" x="228.677806" y="295.854545" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_100">
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#mf5c9adf364" x="304.318633" y="295.854545" style="fill: #8b34c4; stroke: #8b34c4; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_41">
+    <!-- 1,26 (1,13–1,40) -->
+    <g style="fill: #1a1a1a" transform="translate(315.108 299.118545) scale(0.08 -0.08)">
+     <use xlink:href="#PlusJakartaSans-Regular-344"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(64.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-349" transform="translate(124.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(183.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(200.796875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(230.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(267.390625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(292.390625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(329.484375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3ab" transform="translate(390.390625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(447.1875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(484.28125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(511.28125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(574.28125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(647.484375 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_16">
+    <path d="M 160.780558 308.945455
+L 229.281427 308.945455
+" clip-path="url(#p994a410d1a)" style="fill: none; stroke: #234ce0; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_101">
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#m18ea49aef8" x="160.780558" y="308.945455" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_102">
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#m18ea49aef8" x="229.281427" y="308.945455" style="fill: #234ce0; stroke: #234ce0; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <!-- 1,03 (0,94–1,13) -->
+    <g style="fill: #1a1a1a" transform="translate(315.108 312.209455) scale(0.08 -0.08)">
+     <use xlink:href="#PlusJakartaSans-Regular-344"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(37.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(64.09375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(137.296875 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(198.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(215.203125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(244.703125 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(317.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-34c" transform="translate(344.90625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-347" transform="translate(401.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3ab" transform="translate(464.609375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(521.40625 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(558.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-344" transform="translate(583.5 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-346" transform="translate(620.59375 0)"/>
+     <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(681.5 0)"/>
+    </g>
+   </g>
+   <g id="line2d_103">
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#m96ee92fbb2" x="266.498219" y="295.854545" style="fill: #8b34c4; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="line2d_104">
+    <defs>
+     <path id="m2ec6342059" d="M -0 2.925
+L 2.925 -2.925
+L -2.925 -2.925
+z
+" style="stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p994a410d1a)">
+     <use xlink:href="#m2ec6342059" x="195.030992" y="308.945455" style="fill: #234ce0; stroke: #ffffff; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_43">
    <!-- a  Model główny (3 estymatory) -->
-   <g style="fill: #1a1a1a" transform="translate(0 19.713) scale(0.085 -0.085)">
+   <g style="fill: #1a1a1a" transform="translate(0 12.513) scale(0.085 -0.085)">
     <defs>
      <path id="PlusJakartaSans-Bold-12d" d="M 1446 -77
 Q 902 -77 576 192
@@ -3008,9 +3277,9 @@ z
     <use xlink:href="#PlusJakartaSans-Bold-3b7" transform="translate(1488.390625 0)"/>
    </g>
   </g>
-  <g id="text_40">
+  <g id="text_44">
    <!-- b  Wrażliwość M2 -->
-   <g style="fill: #1a1a1a" transform="translate(0 98.913) scale(0.085 -0.085)">
+   <g style="fill: #1a1a1a" transform="translate(0 88.113) scale(0.085 -0.085)">
     <defs>
      <path id="PlusJakartaSans-Bold-193" d="M 2291 -77
 Q 1952 -77 1661 41
@@ -3208,13 +3477,589 @@ z
     <use xlink:href="#PlusJakartaSans-Bold-345" transform="translate(766.5 0)"/>
    </g>
   </g>
+  <g id="text_45">
+   <!-- c  Płeć nadawcy, M2 (eksploracyjnie) -->
+   <g style="fill: #1a1a1a" transform="translate(0 278.913) scale(0.085 -0.085)">
+    <defs>
+     <path id="PlusJakartaSans-Bold-194" d="M 2067 -77
+Q 1542 -77 1132 163
+Q 723 403 486 816
+Q 250 1229 250 1747
+Q 250 2266 486 2672
+Q 723 3078 1132 3318
+Q 1542 3558 2067 3558
+Q 2438 3558 2758 3427
+Q 3078 3296 3308 3065
+Q 3539 2835 3648 2528
+L 2912 2208
+Q 2816 2470 2589 2630
+Q 2362 2790 2067 2790
+Q 1792 2790 1577 2652
+Q 1363 2515 1241 2281
+Q 1120 2048 1120 1741
+Q 1120 1434 1241 1197
+Q 1363 960 1577 825
+Q 1792 691 2067 691
+Q 2368 691 2589 848
+Q 2810 1005 2912 1280
+L 3648 947
+Q 3546 646 3315 416
+Q 3085 186 2765 54
+Q 2445 -77 2067 -77
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-c2" d="M 461 0
+L 461 4768
+L 2240 4768
+Q 2726 4768 3100 4592
+Q 3475 4416 3686 4080
+Q 3898 3744 3898 3264
+Q 3898 2784 3683 2448
+Q 3469 2112 3094 1936
+Q 2720 1760 2240 1760
+L 1331 1760
+L 1331 0
+L 461 0
+z
+M 1331 2528
+L 2253 2528
+Q 2598 2528 2812 2729
+Q 3027 2931 3027 3264
+Q 3027 3597 2812 3798
+Q 2598 4000 2253 4000
+L 1331 4000
+L 1331 2528
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-394" d="M 659 -998
+L 659 -582
+Q 1101 -474 1165 0
+L 787 0
+L 787 896
+L 1632 896
+L 1632 346
+Q 1632 -794 659 -998
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-222" d="M 390 0
+L 390 4845
+L 1229 4845
+L 1229 2099
+L 2547 3482
+L 3590 3482
+L 2304 2080
+L 3616 0
+L 2656 0
+L 1683 1549
+L 1229 1056
+L 1229 0
+L 390 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-287" d="M 390 -1280
+L 390 3482
+L 1178 3482
+L 1178 3078
+Q 1363 3302 1651 3430
+Q 1939 3558 2298 3558
+Q 2790 3558 3187 3315
+Q 3584 3072 3817 2662
+Q 4051 2253 4051 1741
+Q 4051 1229 3820 816
+Q 3590 403 3193 163
+Q 2797 -77 2291 -77
+Q 1971 -77 1696 28
+Q 1421 134 1229 333
+L 1229 -1280
+L 390 -1280
+z
+M 2195 691
+Q 2483 691 2704 825
+Q 2925 960 3053 1197
+Q 3181 1434 3181 1741
+Q 3181 2042 3053 2278
+Q 2925 2515 2704 2652
+Q 2483 2790 2195 2790
+Q 1914 2790 1696 2652
+Q 1478 2515 1353 2278
+Q 1229 2042 1229 1741
+Q 1229 1434 1353 1197
+Q 1478 960 1696 825
+Q 1914 691 2195 691
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Bold-219" d="M 390 3872
+L 390 4768
+L 1229 4768
+L 1229 3872
+L 390 3872
+z
+M -90 -1414
+Q -173 -1414 -262 -1408
+Q -352 -1402 -410 -1389
+L -410 -659
+Q -301 -678 -179 -678
+Q 90 -678 240 -553
+Q 390 -429 390 -173
+L 390 3482
+L 1229 3482
+L 1229 -173
+Q 1229 -774 870 -1094
+Q 512 -1414 -90 -1414
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Bold-194"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(60.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(78.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-c2" transform="translate(96.390625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-23d" transform="translate(161.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1a2" transform="translate(196.984375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-195" transform="translate(258.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(318.984375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-246" transform="translate(336.78125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(396.078125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-19b" transform="translate(454.078125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(521.28125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-306" transform="translate(579.28125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-194" transform="translate(666.578125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(727.375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-394" transform="translate(781.96875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(817.671875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-92" transform="translate(835.46875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-345" transform="translate(924.765625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-389" transform="translate(984.46875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-3b5" transform="translate(1002.265625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1a2" transform="translate(1040.171875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-222" transform="translate(1101.375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-2a4" transform="translate(1159.078125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-287" transform="translate(1210.484375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-227" transform="translate(1277.6875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-264" transform="translate(1302.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-28c" transform="translate(1368.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-12d" transform="translate(1405.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-194" transform="translate(1463.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-30c" transform="translate(1524.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-219" transform="translate(1582.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-246" transform="translate(1608.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1f7" transform="translate(1667.390625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-1a2" transform="translate(1692.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Bold-3b7" transform="translate(1753.796875 0)"/>
+   </g>
+  </g>
+  <g id="text_46">
+   <!-- Eksploracyjne; interakcja zaplanowana jako S8, estymaty w warstwach z audytu (post hoc); bez korekty wielokrotności. -->
+   <g style="fill: #595959" transform="translate(0 368.304) scale(0.08 -0.08)">
+    <defs>
+     <path id="PlusJakartaSans-Regular-219" d="M 493 4064
+L 493 4768
+L 973 4768
+L 973 4064
+L 493 4064
+z
+M -147 -1408
+Q -192 -1408 -272 -1401
+Q -352 -1395 -403 -1382
+L -403 -941
+Q -269 -960 -134 -960
+Q 128 -960 310 -800
+Q 493 -640 493 -320
+L 493 3430
+L 973 3430
+L 973 -320
+Q 973 -672 819 -915
+Q 666 -1158 413 -1283
+Q 160 -1408 -147 -1408
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-396" d="M 787 2726
+L 787 3430
+L 1299 3430
+L 1299 2726
+L 787 2726
+z
+M 659 -832
+L 659 -640
+Q 1043 -538 1062 0
+L 787 0
+L 787 704
+L 1299 704
+L 1299 166
+Q 1299 -678 659 -832
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-1e8" d="M 493 0
+L 493 4845
+L 973 4845
+L 973 3008
+Q 1126 3238 1382 3372
+Q 1638 3507 1958 3507
+Q 2323 3507 2614 3340
+Q 2906 3174 3075 2883
+Q 3245 2592 3245 2227
+L 3245 0
+L 2765 0
+L 2765 2042
+Q 2765 2509 2512 2768
+Q 2259 3027 1875 3027
+Q 1491 3027 1232 2764
+Q 973 2502 973 2042
+L 973 0
+L 493 0
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Regular-2c"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(61.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(116 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(166.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(233.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(256.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(322.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(355.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(413.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(473.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-219" transform="translate(526.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(549.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(606.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(668.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(698.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(715.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(738.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(796.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(832.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(894.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(928.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(985.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(1039.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-219" transform="translate(1099.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1122.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1179.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(1196.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1241.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(1298.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(1365.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1388.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1445.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1502.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(1567.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1644.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1701.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1759.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1816.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-219" transform="translate(1833.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1856.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(1913.546875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(1967.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2032.84375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-d6" transform="translate(2049.84375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(2114.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(2177.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2204.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(2221.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(2282.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(2333.640625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(2372.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(2426.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2516.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(2573.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(2611.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2665.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(2682.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2762.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(2779.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2856.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(2914.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(2947.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(2998.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(3037.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3115.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(3172.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1e8" transform="translate(3232.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3289.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(3306.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3351.640625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3368.640625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(3425.84375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(3483.140625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(3549.84375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3603.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(3642.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3699.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(3716.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(3746.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(3812.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(3878.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3929.140625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3967.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1e8" transform="translate(3984.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(4042.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(4107.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(4167.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-396" transform="translate(4197.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4227.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(4244.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(4311.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-334" transform="translate(4373.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4417.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(4434.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(4488.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(4554.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(4588.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(4649.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(4704.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(4743.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4796.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(4813.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(4893.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(4916.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(4977.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(5000.734375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(5066.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(5121.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(5154.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(5219.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(5258.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(5315.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a5" transform="translate(5380.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(5431.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(5491.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-393" transform="translate(5514.734375 0)"/>
+   </g>
+  </g>
+  <g id="text_47">
+   <!-- Grupa O pominięta (n nadawców = 28). p interakcji has_bio × płeć nadawcy (test Walda, df = 2) = 0,020. -->
+   <g style="fill: #595959" transform="translate(0 381.2) scale(0.08 -0.08)">
+    <defs>
+     <path id="PlusJakartaSans-Regular-1cc" d="M 2054 -77
+Q 1574 -77 1187 156
+Q 800 390 576 800
+Q 352 1210 352 1728
+Q 352 2246 569 2646
+Q 787 3046 1161 3276
+Q 1536 3507 2003 3507
+Q 2374 3507 2665 3369
+Q 2957 3232 3161 2998
+Q 3366 2765 3475 2473
+Q 3584 2182 3584 1875
+Q 3584 1811 3577 1731
+Q 3571 1651 3558 1568
+L 858 1568
+Q 870 1197 1040 931
+Q 1210 666 1478 518
+Q 1747 371 2054 371
+Q 2432 371 2688 550
+Q 2944 730 3104 998
+L 3514 781
+Q 3411 550 3200 355
+Q 2989 160 2697 41
+Q 2406 -77 2054 -77
+z
+M 2003 3059
+Q 1722 3059 1478 2931
+Q 1235 2803 1072 2569
+Q 909 2336 870 2016
+L 3066 2016
+Q 3059 2323 2915 2556
+Q 2771 2790 2531 2924
+Q 2291 3059 2003 3059
+z
+M 1862 -1472
+Q 1516 -1472 1314 -1293
+Q 1113 -1114 1113 -826
+Q 1113 -589 1231 -400
+Q 1350 -211 1542 -73
+Q 1734 64 1952 128
+L 2150 128
+L 2150 0
+Q 2022 -32 1887 -141
+Q 1753 -250 1663 -413
+Q 1574 -576 1574 -774
+Q 1574 -896 1670 -992
+Q 1766 -1088 1926 -1088
+Q 2188 -1088 2393 -896
+L 2528 -1235
+Q 2412 -1344 2230 -1408
+Q 2048 -1472 1862 -1472
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-3b2" d="M 474 -448
+L 474 0
+L 3354 0
+L 3354 -448
+L 474 -448
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-41b" d="M 883 0
+L 544 339
+L 1600 1395
+L 550 2445
+L 890 2784
+L 1939 1734
+L 2989 2784
+L 3328 2445
+L 2278 1395
+L 3334 339
+L 2995 0
+L 1939 1056
+L 883 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-118" d="M 1440 0
+L 70 4768
+L 589 4768
+L 1722 691
+L 2880 4768
+L 3424 4768
+L 4576 704
+L 5709 4768
+L 6227 4768
+L 4858 0
+L 4314 0
+L 3149 4083
+L 1984 0
+L 1440 0
+z
+" transform="scale(0.015625)"/>
+     <path id="PlusJakartaSans-Regular-1d1" d="M 845 0
+L 845 2950
+L 160 2950
+L 160 3430
+L 845 3430
+L 845 3738
+Q 845 4096 1005 4342
+Q 1165 4589 1427 4717
+Q 1690 4845 1990 4845
+Q 2054 4845 2137 4835
+Q 2221 4826 2272 4813
+L 2272 4378
+Q 2227 4390 2150 4393
+Q 2074 4397 2042 4397
+Q 1734 4397 1529 4249
+Q 1325 4102 1325 3738
+L 1325 3430
+L 2163 3430
+L 2163 2950
+L 1325 2950
+L 1325 0
+L 845 0
+z
+" transform="scale(0.015625)"/>
+    </defs>
+    <use xlink:href="#PlusJakartaSans-Regular-45"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(82.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2c0" transform="translate(115.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(173.1875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(239.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(297.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-9f" transform="translate(314.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(401.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(418.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(485.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-240" transform="translate(551.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(641.890625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(664.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(722.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1cc" transform="translate(745 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(806.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(844.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(901.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(918.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(948 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1005.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1022.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1079.59375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(1136.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(1203.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(1260.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(1339.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-265" transform="translate(1399.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(1463.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1543.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(1560.609375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1621.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(1638.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-34b" transform="translate(1698.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(1761 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-393" transform="translate(1790.5 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1819.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(1836.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(1902.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(1919.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(1942.703125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(2000 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(2036.796875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-28c" transform="translate(2098.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2132.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-222" transform="translate(2189.296875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(2243.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-219" transform="translate(2303.09375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(2326 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2348.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1e8" transform="translate(2365.90625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(2423.203125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(2480.40625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b2" transform="translate(2531.3125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-193" transform="translate(2591.109375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1f7" transform="translate(2657.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-264" transform="translate(2680.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2746.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-41b" transform="translate(2763.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(2823.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-287" transform="translate(2840.8125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-23d" transform="translate(2907.515625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(2941.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-195" transform="translate(3002.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3062.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-246" transform="translate(3079.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3137.015625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(3194.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3260.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-306" transform="translate(3318.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-194" transform="translate(3396.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-30c" transform="translate(3456.828125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3510.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b5" transform="translate(3527.421875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3556.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1a2" transform="translate(3593.71875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2a4" transform="translate(3655.21875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-2b0" transform="translate(3706.125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(3744.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-118" transform="translate(3761.921875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(3856.328125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-227" transform="translate(3913.53125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(3936.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-12d" transform="translate(4003.140625 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(4060.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4087.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-19b" transform="translate(4104.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-1d1" transform="translate(4171.046875 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4210.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(4227.34375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4287.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(4304.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-3b7" transform="translate(4364.9375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4394.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-41f" transform="translate(4411.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-389" transform="translate(4472.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(4489.03125 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-394" transform="translate(4562.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(4589.234375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-345" transform="translate(4662.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-343" transform="translate(4722.4375 0)"/>
+    <use xlink:href="#PlusJakartaSans-Regular-393" transform="translate(4795.640625 0)"/>
+   </g>
+  </g>
  </g>
  <defs>
-  <clipPath id="pd8fbdf93d8">
-   <rect x="126" y="28.8" width="183.6" height="43.2"/>
+  <clipPath id="p71851013d2">
+   <rect x="126" y="21.6" width="183.6" height="43.2"/>
   </clipPath>
-  <clipPath id="pe80d665856">
-   <rect x="126" y="108" width="183.6" height="158.4"/>
+  <clipPath id="pb45648b795">
+   <rect x="126" y="97.2" width="183.6" height="158.4"/>
+  </clipPath>
+  <clipPath id="p994a410d1a">
+   <rect x="126" y="288" width="183.6" height="28.8"/>
   </clipPath>
  </defs>
 </svg>

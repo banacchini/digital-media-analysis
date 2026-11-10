@@ -89,6 +89,18 @@ CHECKS: list[Check] = [
     Check("F5", "S2a lo", ("sens", 1, "lo"), 0.972, 3),
     Check("F5", "S2a hi", ("sens", 1, "hi"), 1.165, 3),
     Check("F5", "kontrola aktywności OR (≈)", ("sens", 8, "or"), 1.10, 2),
+    Check("F5", "c: nadawcy F OR", ("sex_strata", "rows", 0, "or"), 1.259, 3),
+    Check("F5", "c: nadawcy F lo", ("sex_strata", "rows", 0, "lo"), 1.133, 3),
+    Check("F5", "c: nadawcy F hi", ("sex_strata", "rows", 0, "hi"), 1.399, 3),
+    Check("F5", "c: nadawcy M OR", ("sex_strata", "rows", 1, "or"), 1.031, 3),
+    Check("F5", "c: nadawcy M lo", ("sex_strata", "rows", 1, "lo"), 0.937, 3),
+    Check("F5", "c: nadawcy M hi", ("sex_strata", "rows", 1, "hi"), 1.134, 3),
+    Check("F5", "c: p interakcji", ("sex_strata", "interaction", "p"), 0.020, 3),
+    Check("F5", "c: n nadawców F", ("sex_strata", "rows", 0, "n_senders"), 871, 0),
+    Check("F5", "c: n nadawców M", ("sex_strata", "rows", 1, "n_senders"), 659, 0),
+    Check(
+        "F5", "c: n nadawców O (pominięta)", ("sex_strata", "group_O_omitted", "n_senders"), 28, 0
+    ),
     Check("F6", "pary", ("n_pairs",), 7715, 0),
     Check("F6", "obserwowane", ("observed",), 482, 0),
     Check("F6", "oczekiwane", ("expected",), 341.8, 1),

@@ -17,9 +17,10 @@ Stan: Faza 1. Wpisy z kosztem obliczenia (szacunek, nie pomiar).
 | 11 | F5 | M3 dla S7 | nie zbiega (quasi-separacja) | – | panel b tylko M2 |
 | 12 | F5 | spójność etykiety M1 | `results.json` i `h3a_numbers.json`: `verdict.lme4 = "nie uruchomiony"`, `label_M1 = "brak oszacowania"`, a `audit_results.json` → `z1_trace.M1_lme4` mówi „potwierdzony" | – | M1 biorę z `audit_results.json`; rozbieżność do zgłoszenia |
 | 13 | F1, F4, F6 | niezgodny hasz grafu (`1f0bb5b1…`) | nie pasuje do v0 ani v1 | – | podpisy F1, F4, F6 z adnotacją o niezweryfikowanej wersji danych |
+| 14 | F5c | korekta wielokrotności i CI interakcji w p.p. dla warstw płci | nie policzone w H3a (Z3 eksploracyjne) | – | panel c bez korekty; p interakcji (0,020) pochodzi z S8; status S8 w rejestrze to „default agenta” |
 
 ## Rozbieżności cache vs wartości kontrolne
-Kontrola liczb (`scripts/check_figure_numbers.py`, 60 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
+Kontrola liczb (`scripts/check_figure_numbers.py`, 70 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
 
 1. F3: `age_res.cells` (cache H1) sumuje się do N = 93 717, a nie do 92 754 jak w opisie próby H1; stawki z H1 i H2 identyczne (0,0 p.p. różnicy).
 2. F4: prompt zakłada „brak CI" w istniejącym PNG; PNG ma pasmo 95% z node bootstrapu (brak natomiast liczności koszyków i przedziałów Wilsona).
