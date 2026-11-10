@@ -1,40 +1,5 @@
 #import "../lib.typ": *
 
-// Bonus: ciekawostka z toru badań (poza czasem, poza preprintem)
-#page(
-  header: grid(
-    columns: (1fr, auto),
-    align: (left + horizon, right + horizon),
-    text(size: 14pt, fill: muted, tracking: 0.5pt)[BONUS · POZA CZASEM],
-    box(stroke: 1.2pt + ink, radius: 4pt, inset: (x: 8pt, y: 3pt), text(size: 14pt)[nieobjęte preprintem]),
-  ),
-  footer: grid(
-    columns: (1fr, auto),
-    align: (left + bottom, right + bottom),
-    src[Źródło: reports/figures/GAPS.md \#2, \#3; docs/preprint/DISCREPANCIES.md D-13; F4_poc.svg],
-    text(size: 14pt, fill: muted)[B],
-  ),
-)[
-  #block(text(font: head-font, size: 34pt, weight: "bold")[#par(leading: 0.38em)[Ciekawostka z toru badań: ligi pożądania]])
-  #v(4pt)
-  #grid(
-    columns: (0.5fr, 0.5fr),
-    gutter: 16pt,
-    [
-      #block(width: 100%, fill: warn, stroke: 3pt + ink, radius: 6pt, inset: 10pt)[
-        #text(fill: white, weight: "bold", size: 20pt)[ROBOCZE: znany błąd mapowania indeksów, nie interpretujemy kształtu krzywej]
-      ]
-      #v(4pt)
-      #align(center, image("/reports/figures/typst/chart/F4_poc.svg", width: 88%))
-    ],
-    [
-      #card("Pomysł", [Czy szansa, że odbiorca B odwzajemni prawy swipe nadawcy A, maleje wraz z różnicą pożądania między nimi (pożądanie z efektu odbiorcy w M1)?])
-      #v(6pt)
-      #card("Status", [Analiza wycofana, poza preprintem. Bez wniosków i bez liczb z krzywej.], stroke: (left: 4pt + warn))
-    ],
-  )
-]
-
 // Zapas Z1: T3 (rejestr statusów analiz)
 #let st(ids) = chips-of(ids)
 #slide(
@@ -61,7 +26,6 @@
     [H3a: M4 w obrębie odbiorcy], [#st(("h3a-m4-eligible",))], [niewykonalne: #c("h3a-m4-eligible") < #c("h3a-m4-threshold")], [—],
     [Graf (a): drabina M0–M3], [#status-chip("W", words: false)], [#c("g-step-m1-m3") (M3 vs M1)], [P1, bez CI],
     [Graf (b): nadwyżka matchów], [#st(("g-ratio",))], [#c("g-ratio")], [node bootstrap],
-    [Graf (c): ligi pożądania], [wycofane], [—], [—],
   )
 ]
 
@@ -141,7 +105,6 @@
     [D-08], [liczba nadpisań mapowań tagów], [bez liczby w tekście],
     [D-10], [M4 zgodny z M1, nie identyczny], [wycofany],
     [D-11], [wariancja efektu nadawcy zależy od estymatora], [lme4 z audytu],
-    [D-13], [błąd mapowania w analizie lig: podejrzewany], [wycofana, bonus z ostrzeżeniem],
     [D-16], [S8: status pre-rejestracji do potwierdzenia], [pre-rejestrowane z datą commita],
   )
 ]

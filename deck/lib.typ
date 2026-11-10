@@ -174,6 +174,8 @@
   chips: none,
   source: none,
   w: 76%,
+  extra: none,
+  side: none,
 ) = {
   for (i, st) in steps.enumerate() {
     let last = i == steps.len() - 1
@@ -186,7 +188,11 @@
     )[
       #set text(size: 20pt)
       #set par(leading: 0.5em)
-      #chart(st.fig, w: st.at("w", default: w))
+      #if last and side != none {
+        grid(columns: (w, 1fr), gutter: 10pt, align: horizon, chart(st.fig, w: 100%), side)
+      } else {
+        chart(st.fig, w: st.at("w", default: w))
+      }
       #v(4pt)
       #if last {
         grid(
@@ -195,6 +201,7 @@
           card("Jak to policzyliśmy", jak),
           card("Czego to nie znaczy", nie, stroke: (left: 4pt + muted)),
         )
+        if extra != none { v(5pt); extra }
       } else {
         card("Krok " + str(i + 1), st.note)
       }

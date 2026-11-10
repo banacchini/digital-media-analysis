@@ -25,7 +25,7 @@ Skróty statusu: K konfirmacyjne, PR pre-rejestrowane, PH post hoc, E eksploracy
 | 15 | Dla H3a z góry ustaliliśmy regułę etykiet, margines i moc, i wiemy, czego nie da się zidentyfikować. | 45 s | **Jak badamy** (H3a): reguła etykiet pre-rejestrowana; margines praktycznego zera i MDE; M1–M3; wrażliwość S1–S8; M4 niewykonalne (identyfikacja w obrębie odbiorcy). | `h3a-labels-rule`, `h3a-margin-lo`, `h3a-margin-hi`, `h3a-mde`, `h3a-m4-eligible`, `h3a-m4-threshold`, `h3a-m4-receivers`, `h3a-sanity-ok`, `h3a-sanity-reps`; `docs/h3a/audit-fixes-2026-11-09.md` (Z1, Z5) | Poprawnie: ślad etykiety wobec reguły (Z1, `label_trace`). Słabość: symulacja SE tylko dla GPBoost. |
 | 16 | Związek bio z prawym swipe'em jest niezerowy, jego wielkość niepewna i maleje po kontroli aktywności. | 40 s | **Co wyszło**: F5 (ostatni krok), chip PR + v1; „czego to nie znaczy": związek, nie efekt; bez identyfikacji w obrębie odbiorcy. | `h3a-m1`, `h3a-m2`, `h3a-m3`, `h3a-ame`, `h3a-m2-hi90`, `h3a-activity-m2`, `h3a-activity-lme4`, `h3a-s2a`; `F5_s3.svg` | — |
 | 17 | Wyniki układają się w jedną tezę: skłonności, potem demografia, potem słabe dopasowanie. | 45 s | Tabela pięciu modułów: pytanie, wynik jednym zdaniem, status (K/PR/PH/E/W), wersja danych; powrót do tezy. | `g-step-m0-m1`, `g-ratio`, `h2-gap-F`, `h2-or-older-by-1`, `h1-crit-diff`, `h3a-m2` (+ statusy z rejestru) | Spójność tezy z poziomem dowodu. |
-| 18 | Znamy swoje słabe punkty i wiemy, co poprawiliśmy. | 50 s | Lewa kolumna: 5 miejsc z `RUBRIC_CHECK.md` (po jednym zdaniu + odesłanie). Prawa: samokontrola, tylko pozycje z plików w repo: M4 wycofany (D-10), analiza lig wycofana (GAPS #2, D-13), rozbieżności (`DISCREPANCIES.md`), poprawki audytów H1/H2/H3a (Z3 H1: kierunek zamiast podobieństwa; Z4d H2; Z1 H3a). | `RUBRIC_CHECK.md`; `DISCREPANCIES.md`; `GAPS.md`; `docs/{h1,h2,h3a}/audit-fixes-*.md`; `docs/tag-validation/decisions.md` | Jawne słabości i ślad poprawek. |
+| 18 | Znamy swoje słabe punkty i wiemy, co poprawiliśmy. | 50 s | Lewa kolumna: 5 miejsc z `RUBRIC_CHECK.md` (po jednym zdaniu + odesłanie). Prawa: samokontrola, tylko pozycje z plików w repo: M4 wycofany (D-10), zmiana estymatora SE w H2 opisana jawnie (audit-fixes H2, incydent 3), rozbieżności (`DISCREPANCIES.md`), poprawki audytów H1/H2/H3a (Z3 H1: kierunek zamiast podobieństwa; Z4d H2; Z1 H3a). | `RUBRIC_CHECK.md`; `DISCREPANCIES.md`; `GAPS.md`; `docs/{h1,h2,h3a}/audit-fixes-*.md`; `docs/tag-validation/decisions.md` | Jawne słabości i ślad poprawek. |
 
 **Suma: 820 s = 13 min 40 s** (cel 14 min). Czasy: M (metoda) = 7, 10, 13, 15; R (wynik) = 8, 11, 12, 14, 16; 9 mieszany.
 
@@ -40,11 +40,10 @@ Skróty statusu: K konfirmacyjne, PR pre-rejestrowane, PH post hoc, E eksploracy
 
 Każdy moduł wyników ma przed sobą własny slajd metodologii, z wyjątkiem wzajemności (slajd 9, zgodnie z promptem).
 
-## Bonus i zapas (poza czasem)
+## Zapas (poza czasem)
 
 | Slajd | Zawartość | Źródła |
 |---|---|---|
-| Bonus: ciekawostka z toru badań | `F4_poc.svg` z czerwonym znacznikiem „ROBOCZE: znany błąd mapowania indeksów, nie interpretujemy kształtu krzywej"; pomysł (czy szansa odwzajemnienia maleje z różnicą pożądania); bez wniosków i bez liczb z krzywej; oznaczony jako nieobjęty preprintem, analiza wycofana. | `F4_poc.svg`; `GAPS.md` #2, #3; `DISCREPANCIES.md` D-13 |
 | Zapas 1 | T3, rejestr statusów analiz (natywna tabela z `claims.json`). | `main.tex` T3; `claims.json` |
 | Zapas 2–6 | Po jednym slajdzie na każde z pięciu miejsc z `RUBRIC_CHECK.md` (zarzut, uczciwa odpowiedź, odsyłacz): (1) graf bez CI/P2 i wersja danych, (2) H3a wielkość i aktywność, (3) estymator po wyniku i wiele specyfikacji, (4) instrument AI i słownik tagów, (5) wiek: sufit i brak replikacji. | `RUBRIC_CHECK.md`; `HUMAN_REVIEW.md` |
 | Zapas 7 | Rozbieżności danych (tabela D-01..D-16). | `DISCREPANCIES.md` |
@@ -57,7 +56,7 @@ Każdy moduł wyników ma przed sobą własny slajd metodologii, z wyjątkiem wz
    - „Statystyki liczone w foldzie" (slajd 7): w testach `tests/graph/` nie ma testu tej własności; pomijam to zdanie, chyba że wskażecie kod.
    - „`pkill` jako incydent" (slajd 6): wzmianka jest w `main.tex` i `ai-disclosure.md`; w audit-fixes H1 widać tylko `uv run --active`. Użyję tego, co jest w `audit-fixes-2026-11-08.md` (`--active`, `uv.lock`), `pkill` dopiero po potwierdzeniu w `docs/h1/rebase-v1-2026-11-09.md`.
 3. **Chipy statusu przy H1.** W rejestrze `h1-crit-diff` to konfirmacyjne, a udziały bloków (`h1-share-*`) to post hoc. Na slajdzie 14 pokażę oba chipy (K dla kryterium, PH dla udziałów).
-4. **Tekst na slajdzie 9 i 18 o analizie lig:** `g-c-withdrawn` jest `tylko-notatka`, więc nie używam jego liczb ani brzmienia. Opieram się na `GAPS.md` #2 i D-13, gdzie błąd jest „prawdopodobny, wymaga decyzji zespołu", nie potwierdzony. Slajd powie „znany błąd mapowania" tylko w znaczniku „ROBOCZE", zgodnie z promptem.
+4. **Analiza lig pożądania usunięta z decku na życzenie zespołu** (bonus, wiersz w T3, wiersz D-13 w Z7 i punkt na slajdzie 18).
 5. **`claims.json` bez `ci` dla wpisów bez przedziału:** helper zwraca pusty ciąg; check liczb nie dopuści ręcznie wpisanych zamienników.
 
 ## Stan po budowie (decyzje zespołu i odstępstwa)
@@ -66,6 +65,6 @@ Decyzje zespołu: (1) F1 w trzech krokach, F2 tylko ostatni krok: **20 stron gł
 
 | Element | Stan |
 |---|---|
-| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) + 1 bonus + 8 zapasu (Z1 T3, Z2 do Z6 zarzuty, Z7 rozbieżności, Z8 definicje wrażliwości H3a) = 29 |
+| Strony PDF | 20 głównych (18 slajdów; F1 ma 3 strony) + 8 zapasu (Z1 T3, Z2 do Z6 zarzuty, Z7 rozbieżności, Z8 definicje wrażliwości H3a) = 28 |
 | Suma czasu | 820 s (13 min 40 s), bez zmian względem zarysu |
-| Odstępstwa | (a) chip „wstępne" (W) dla grafu wpisany ręcznie (rejestr ma „eksploracyjne", „wstępne" pochodzi z T3 w `main.tex`); (b) „statystyki liczone w foldzie" pominięte (brak testu); (c) zdanie o brakach 74 do 81% pominięte (brak wpisu w rejestrze, `d-lifestyle-missing` nie ma wartości); (d) F4 ma dwa czerwone oznaczenia (jedno z SVG, jedno dodane nad wykresem); (e) tabela rozbieżności (Z7) bez liczb, bo liczby spoza rejestru nie wchodzą na slajdy |
+| Odstępstwa | (a) chip „wstępne" (W) dla grafu wpisany ręcznie (rejestr ma „eksploracyjne", „wstępne" pochodzi z T3 w `main.tex`); (b) „statystyki liczone w foldzie" pominięte (brak testu); (c) zdanie o brakach 74 do 81% pominięte (brak wpisu w rejestrze, `d-lifestyle-missing` nie ma wartości); (d) bonus z F4 (ligi pożądania) usunięty na życzenie zespołu; (e) tabela rozbieżności (Z7) bez liczb, bo liczby spoza rejestru nie wchodzą na slajdy |

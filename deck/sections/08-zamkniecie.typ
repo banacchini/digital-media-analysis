@@ -59,7 +59,7 @@
         marker: text(fill: accent)[•],
         spacing: 0.5em,
         [M4 wycofany: zgodny z M1 do czwartego miejsca po przecinku. #text(size: 14pt, fill: muted)[DISCREPANCIES D-10]],
-        [Analiza lig wycofana: prawdopodobny błąd mapowania indeksów. #text(size: 14pt, fill: muted)[GAPS \#2, D-13]],
+        [Estymator SE w H2 zmieniony po zobaczeniu wyniku (lme4 zamiast GPBoost), opisany jawnie. #text(size: 14pt, fill: muted)[audit-fixes H2, incydent 3]],
         [Rozbieżności danych zapisane, nie rozstrzygnięte po cichu. #text(size: 14pt, fill: muted)[DISCREPANCIES]],
         [Wiek w H1 czytany wcześniej jako podobieństwo, teraz jako kierunek. #text(size: 14pt, fill: muted)[audit-fixes H1, Z3]],
         [Błąd własnego kodu (model zerowy w CV) naprawiony przed wynikami. #text(size: 14pt, fill: muted)[audit-fixes H2, Z4d]],

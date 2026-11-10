@@ -1,6 +1,6 @@
 # Prezentacja M2 (Typst)
 
-Slajdy na turniej red teamingu: 18 slajdów głównych (20 stron PDF, bo F1 ma trzy kroki), potem bonus (B) i zapas (Z1 do Z8). Zarys: `OUTLINE.md`, notatki prelegenta: `NOTES.md`.
+Slajdy na turniej red teamingu: 18 slajdów głównych (20 stron PDF, bo F1 ma trzy kroki), potem zapas (Z1 do Z8). Zarys: `OUTLINE.md`, notatki prelegenta: `NOTES.md`.
 
 ## Jak zbudować
 

@@ -196,6 +196,7 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 - Związek niezerowy, ale wielkość niepewna: górna granica 90% CI (`h3a-m2-hi90`) przekracza margines, a oszacowanie leży tuż nad MDE.
 - Po kontroli aktywności maleje (`h3a-activity-m2`, `h3a-activity-lme4`); kontrola jest potencjalnie endogeniczna.
 - Chipy: PR dla modeli, PH dla kontroli aktywności.
+- Po prawej skrócone definicje S1–S7 i kontroli aktywności (to, co pokazuje dolny panel wykresu); pełna tabela wraz z S8: zapas Z8.
 
 **Przejście:** zbierzmy wyniki.
 
@@ -215,15 +216,14 @@ Kolejność modułów wynika z tezy: skłonności węzłów, wzajemność, płe�
 ## Slajd 18: Słabości i samokontrola (50 s)
 
 - Pięć miejsc, które sami wskazujemy (`RUBRIC_CHECK.md`): graf, H3a, estymator po wyniku, instrument AI, wiek.
-- Wycofane: M4 (D-10), analiza lig (`GAPS.md` #2, D-13).
+- Wycofane: M4 (D-10). Zmiana estymatora SE w H2 po zobaczeniu wyniku opisana jawnie (audit-fixes H2, incydent 3).
 - Poprawione: rozbieżności zapisane w `DISCREPANCIES.md`; wiek w H1 jako kierunek (audit-fixes H1, Z3); błąd modelu zerowego w H2 (audit-fixes H2, Z4d).
 - Zapraszamy do ataku na te punkty; mamy odpowiedzi w części zapasowej.
 
 **Jeśli zapytają:** odsyłamy do slajdów zapasowych Z2 do Z6 (po jednym na każde z pięciu miejsc) i Z7 (rozbieżności).
 
-## Bonus B i zapas Z1–Z8 (poza czasem)
+## Zapas Z1–Z8 (poza czasem)
 
-- **B (ciekawostka):** F4 z oznaczeniem ROBOCZE: znany błąd mapowania indeksów, nie interpretujemy kształtu krzywej. Pomysł: czy szansa odwzajemnienia maleje z różnicą pożądania. Bez wniosków i bez liczb z krzywej; poza preprintem; źródło: `GAPS.md` #2, #3, `DISCREPANCIES.md` D-13. Błąd jest „prawdopodobny, wymaga decyzji zespołu", nie potwierdzony.
 - **Z1:** T3, rejestr statusów analiz. **Z2 do Z6:** pięć zarzutów z `RUBRIC_CHECK.md` z uczciwą odpowiedzią. **Z7:** rozbieżności danych. **Z8:** definicje scenariuszy wrażliwości H3a (S1–S8 z `docs/prompts/h3a-notebook-prompt.md` §8; dodane po audycie z `docs/prompts/fix-h3a-prompt-v2.md` Z4, Z5; kontrola aktywności i wiek jak w H1 to PH).
 
 ## Tabela czasów
