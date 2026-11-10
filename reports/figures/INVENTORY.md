@@ -37,7 +37,7 @@ Stan: Faza 1, przed akceptacją. Tylko agregaty. Nic nie przeliczono; odczyt cac
 
 ### F2: para płci
 - `z1_matrix-7e112571390927f6.pkl`: DataFrame 9 wierszy, kolumny `sender_sex, receiver_sex, n, k, rate, ci_low, ci_high, wilson_low, wilson_high`. `ci_low/high` = bootstrap po nadawcach, `wilson_*` = Wilson (nie klastrowany).
-- Wartości: F→F 20,05 [17,37; 22,96], F→M 8,52 [6,16; 11,12], M→F 29,60 [24,82; 34,45], M→M 19,93 [16,24; 24,01]. Zgodne z kontrolnymi do zaokrąglenia (F→F 20,0 vs 20,05 → w tekście „20,0" lub „20,1": zasady zaokrąglania do ustalenia, wygra cache).
+- Wartości: F→F 20,05 [17,37; 22,96], F→M 8,52 [6,16; 11,12], M→F 29,60 [24,82; 34,45], M→M 19,93 [16,24; 24,01]. Zgodne z kontrolnymi po zaokrągleniu do 0,1 (F→F 20,046 → 20,0).
 - Wiersze z płcią O (n od 21 do 958) są w cache; poza wykresem, w podpisie. O→O ma n = 21, k = 9 (≥ 5, ale poza wykresem).
 - Brak: CI różnicy luk (11,5 vs 9,7 p.p.). Luki w adnotacji policzę jako różnicę punktów (algebra, nie estymacja); CI luk do `GAPS.md`.
 
@@ -45,7 +45,7 @@ Stan: Faza 1, przed akceptacją. Tylko agregaty. Nic nie przeliczono; odczyt cac
 - Panel a: `z2_matrix-bc796820cd84ad85.pkl` (`sender_band, receiver_band, n_senders, n, k, rate, ci_low, ci_high, suppressed`). Wiersze nadawcy 18–20: 20,51 [17,86; 23,40], 13,74 [11,18; 16,38], 9,48 [7,31; 11,65], 6,57 [4,17; 9,67]. Zgodne z kontrolnymi. N = 39 616 / 11 070 / 4 630 / 3 137; liczba nadawców w komórkach 892 / 809 / 677 / 581.
 - Zgodność stawek H1 i H2: `age_res.pkl` (`cells`) daje te same 20,51 / 13,74 / 9,48 / 6,57, więc różnica < 0,1 p.p.: brak. `age_res` nie ma CI dla tych komórek, więc CI bierzemy z cache H2.
 - Panel b: `z2_bridge-b27cf37f6ca851f7.pkl`, krok „4. + kontrole: para płci, miasto", N = 93 717: starszy o 1 0,665 [0,595; 0,744], starszy o 2+ 0,409 [0,332; 0,504], młodszy o 1 0,922 [0,818; 1,040]. Kontrolne 0,67 / 0,41 / 0,92 zgodne po zaokrągleniu. Estymator: pooled logit, SE klastrowane dwustronnie.
-- Próby: panel a 93 717 (H2) w cache H2, H1 92 754 w `age_res`; podać oba N.
+- Próby: **`age_res.cells` sumuje się do N = 93 717 (nie 92 754)**, czyli analiza wieku w notebooku H1 leży na próbie H2/H3a; N = 92 754 (próba H1) występuje tylko w kroku 1 mostu H1→H2. Podpis podaje 93 717 dla obu paneli i wspomina 92 754 przy OR bez kontroli.
 - Kontrolne OR bez kontroli (0,62) jest w kroku 1–3, tylko do tekstu.
 
 ### F5: staranność bio

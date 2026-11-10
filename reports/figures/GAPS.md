@@ -19,4 +19,9 @@ Stan: Faza 1. Wpisy z kosztem obliczenia (szacunek, nie pomiar).
 | 13 | F1, F4, F6 | niezgodny hasz grafu (`1f0bb5b1…`) | nie pasuje do v0 ani v1 | – | podpisy F1, F4, F6 z adnotacją o niezweryfikowanej wersji danych |
 
 ## Rozbieżności cache vs wartości kontrolne
-Do Fazy 3 (kontrola liczb). Dotychczas: różnice tylko w zaokrągleniach (np. F2 F→F 20,05 vs „20,0").
+Kontrola liczb (`scripts/check_figure_numbers.py`, 60 porównań F1–F3, F5, F6): wszystkie wartości kontrolne zgodne z cache po zaokrągleniu. Rozbieżności inne niż liczbowe:
+
+1. F3: `age_res.cells` (cache H1) sumuje się do N = 93 717, a nie do 92 754 jak w opisie próby H1; stawki z H1 i H2 identyczne (0,0 p.p. różnicy).
+2. F4: prompt zakłada „brak CI" w istniejącym PNG; PNG ma pasmo 95% z node bootstrapu (brak natomiast liczności koszyków i przedziałów Wilsona).
+3. F5: `verdict.lme4 = "nie uruchomiony"` w `results.json` i `h3a_numbers.json` kontra `audit_results.json` (patrz #12).
+4. Hasz grafu (#13) i możliwy błąd mapowania indeksów w analizie (c) (#2) nie zmieniają liczb na figurach F1 i F6, ale wpływają na interpretację F4.

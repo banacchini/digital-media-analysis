@@ -117,6 +117,7 @@ def apply(variant: Variant) -> None:
             "pdf.fonttype": 42,
             "ps.fonttype": 42,
             "svg.fonttype": "path",
+            "svg.hashsalt": "rentfriends-viz",
         }
     )
 
@@ -270,7 +271,11 @@ def save(fig: Figure, name: str, variant: Variant, out_dir: Path | None = None) 
     paths = []
     for ext in ("pdf", "svg", "png"):
         p = d / f"{name}.{ext}"
-        fig.savefig(p, dpi=300 if ext == "png" else None, bbox_inches=None)
+        meta = {
+            "pdf": {"CreationDate": None, "Creator": "rentfriends.viz"},
+            "svg": {"Date": None},
+        }.get(ext)
+        fig.savefig(p, dpi=300 if ext == "png" else None, bbox_inches=None, metadata=meta)
         paths.append(p)
     plt.close(fig)
     return paths

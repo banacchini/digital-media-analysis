@@ -30,7 +30,7 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 **Dane.** v1.
 
-**Czego to NIE znaczy.** Nie że ludzie „wolą podobny wiek": nie widać wyższej stawki dla młodszego odbiorcy, próba jest zdominowana przez pasmo 18–20, a pokazany efekt to kierunek różnicy, nie podobieństwo. Wersja bez kontroli (0,62) jest tylko w tekście.
+**Czego to NIE znaczy.** To nie jest wniosek o podobieństwie wieku: nie widać wyższej stawki dla młodszego odbiorcy, próba jest zdominowana przez pasmo 18–20, a pokazana zależność dotyczy kierunku różnicy, nie podobieństwa. Wersja bez kontroli (0,62) jest tylko w tekście.
 
 **Źródło.** `data/interim/h2/z2_matrix-*.pkl`, `data/interim/h2/z2_bridge-*.pkl` (krok 4), kontrola `data/interim/h1_notebook/<sha12>/age_res.pkl`; kod `src/rentfriends/viz/f3_age.py`.
 
@@ -46,7 +46,7 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 **Dane.** v1.
 
-**Czego to NIE znaczy.** Nie że ktoś „woli" kobiety: to zachowanie wśród profili pokazanych przez feed (G1). Luki w p.p. są podobne u obu płci nadawców, więc nie opisujemy tego jako efektu własnej płci nadawcy.
+**Czego to NIE znaczy.** To nie jest wskazanie, czyje profile są chciane: to zachowanie wśród profili pokazanych przez feed (G1). Luki w p.p. są podobne u obu płci nadawców, więc nie opisujemy tego jako efektu własnej płci nadawcy.
 
 **Źródło.** `data/interim/h2/z1_matrix-*.pkl`; kod `src/rentfriends/viz/f2_sex.py`.
 
@@ -62,7 +62,7 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 **Dane.** v1.
 
-**Czego to NIE znaczy.** To związek, nie efekt: bio nie „powoduje" prawych swipe'ów (zachowanie warunkowe na ekspozycji, G1; brak identyfikacji wewnątrz odbiorcy). Prawy swipe nie jest decyzją o najmie. Po kontroli aktywności odbiorcy związek maleje do ok. 1,10.
+**Czego to NIE znaczy.** To związek, nie efekt: bio nie jest wykazaną przyczyną prawych swipe'ów (zachowanie warunkowe na ekspozycji, G1; brak identyfikacji wewnątrz odbiorcy). Prawy swipe nie jest decyzją o najmie. Po kontroli aktywności odbiorcy związek maleje do ok. 1,10.
 
 **Źródło.** `reports/h3a/audit_results.json` (`z1_trace`, `z5`), `reports/h3a/results.json` (`sensitivity_table`, `a5`); kod `src/rentfriends/viz/f5_bio.py`.
 
@@ -78,6 +78,26 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 **Dane.** v0 (hasz zamrożenia danych grafu nie zgadza się z plikiem v0; wersja niezweryfikowana).
 
-**Czego to NIE znaczy.** Nadwyżka nie dowodzi wspólnego gustu ani wzajemności jako przyczyny. Zgadza się z czterema nierozróżnionymi wyjaśnieniami: wspólny gust, mechanizm feedu (G1), błędna kalibracja p̂, selekcja par (obustronna ekspozycja nielosowa).
+**Czego to NIE znaczy.** Nadwyżka nie wskazuje wspólnego gustu ani wzajemności jako przyczyny. Zgadza się z czterema nierozróżnionymi wyjaśnieniami: wspólny gust, mechanizm feedu (G1), błędna kalibracja p̂, selekcja par (obustronna ekspozycja nielosowa).
 
 **Źródło.** `reports/graph/numbers.json` (`results_b`); kod `src/rentfriends/viz/f6_reciprocity.py`.
+
+## F4: Krzywa wzajemności (fallback, plik `paper/F4_league_FALLBACK.png`)
+
+**Pokazuje.** Istniejący wykres z notebooka (c), wstawiony bez zmian: P(B→A prawy swipe | A→B prawy swipe) wg różnicy percentyla pożądania D(B) − D(A) w 10 koszykach równoliczności, z pasmem 95% z node bootstrapu. Wartości krzywej nie leżą na dysku, więc nie powstał wykres we wspólnym stylu ani wersja z licznościami koszyków i przedziałami Wilsona.
+
+**Niezgodność ze stylem.** Rysunek ma własną kolorystykę, tytuł wewnątrz, kropki dziesiętne i obcięty zakres osi Y; nie ma liczności par w koszykach ani przedziałów Wilsona. Pasmo CI jest szerokie.
+
+**Ostrzeżenie o analizie.** W kodzie analizy (c) identyfikatory użytkowników w parach (kody nadawców) są mapowane przez słownik pożądania kluczowany kodami odbiorców, więc D(A) i D(B) mogą dotyczyć innych profili niż zamierzone. Do czasu poprawki i powtórzenia analizy nie należy wnioskować z kształtu krzywej (GAPS #2).
+
+**Estymator i skala.** Odsetki empiryczne w koszykach; D(u) = percentyl efektu odbiorcy z M1 w cross-fittingu.
+
+**Próba.** Pary z obustronną decyzją (7 715 par w uniwersum); krzywa dotyczy par z A→B prawy swipe.
+
+**Status.** Eksploracyjne i opisowe, bez oszacowania mocy: brak widocznego spadku nie oznacza braku spadku.
+
+**Dane.** v0 (hasz zamrożenia danych grafu nie zgadza się z plikiem v0; wersja niezweryfikowana).
+
+**Czego to NIE znaczy.** To nie replikacja ani obalenie wyników Brucha i Newmana: nasze dane to swipe'y (tani sygnał), ich dane to wiadomości (kosztowny sygnał). Krzywa jest warunkowana na prawym swipe'ie A→B i obustronnej ekspozycji (G1, G15).
+
+**Źródło.** `reports/graph/fig_league_reciprocate.png`; kod `src/rentfriends/viz/f4_fallback.py`.
