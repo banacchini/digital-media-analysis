@@ -46,6 +46,22 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 
 **Dane.** v1.
 
-**Czego to NIE znaczy.** Nie że ktoś „woli" kobiety: to zachowanie wśród profili pokazanych przez feed (G1). Luki w p.p. są podobne u obu płci nadawców; wzrost „premii" widać dopiero na skali logitowej, więc nie opisujemy tego jako efektu własnej płci.
+**Czego to NIE znaczy.** Nie że ktoś „woli" kobiety: to zachowanie wśród profili pokazanych przez feed (G1). Luki w p.p. są podobne u obu płci nadawców, więc nie opisujemy tego jako efektu własnej płci nadawcy.
 
 **Źródło.** `data/interim/h2/z1_matrix-*.pkl`; kod `src/rentfriends/viz/f2_sex.py`.
+
+## F5: Staranność bio (H3a)
+
+**Pokazuje.** (a) Iloraz szans (OR, skala log, linia odniesienia na 1) dla niepustego bio odbiorcy w trzech estymatorach: M1 (GLMM, lme4) 1,13 (1,03–1,25), M2 (pooled logit, SE dwustronne) 1,13 (1,04–1,22), M3 (efekty stałe nadawcy, SE po odbiorcy) 1,19 (1,07–1,32); szare pasmo to margines praktycznego zera (OR 0,905–1,105). Średni efekt krańcowy (M2): 1,90 p.p. (0,70–3,11). (b) Wrażliwość M2: S1–S7, kontrola aktywności odbiorcy, wiek + aktywność, słownik tagów v1, z przedziałami 95%; wyróżnione S2a (1,06; 0,97–1,16; przedział obejmuje 1) i kontrola aktywności (1,10). Przerywana niebieska linia: M2 główny. S7 ma tylko M2 (M3 nie zbiega). Definicje S2b, S3, S5, S6 nie są podane w repozytorium, więc oznaczono je identyfikatorami.
+
+**Estymator i skala.** OR na skali log; estymator podany przy każdym wierszu w panelu a. AME na skali punktów procentowych.
+
+**Próba.** N = 93 717 swipe'ów (1 538 nadawców, 1 359 odbiorców).
+
+**Status.** Reguła i modele M1–M3 pre-rejestrowane; S1–S7 pre-rejestrowana wrażliwość; kontrola aktywności i słownik tagów to analizy post hoc (audyt). „Potwierdzony" w regule oznacza różny od zera (dolna granica 95% CI > 1), a nie „większy niż pomijalny": dolna granica 95% CI leży wewnątrz marginesu.
+
+**Dane.** v1.
+
+**Czego to NIE znaczy.** To związek, nie efekt: bio nie „powoduje" prawych swipe'ów (zachowanie warunkowe na ekspozycji, G1; brak identyfikacji wewnątrz odbiorcy). Prawy swipe nie jest decyzją o najmie. Po kontroli aktywności odbiorcy związek maleje do ok. 1,10.
+
+**Źródło.** `reports/h3a/audit_results.json` (`z1_trace`, `z5`), `reports/h3a/results.json` (`sensitivity_table`, `a5`); kod `src/rentfriends/viz/f5_bio.py`.

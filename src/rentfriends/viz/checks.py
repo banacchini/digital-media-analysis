@@ -24,7 +24,7 @@ class Check:
     tol: float | None = None  # absolute tolerance; default = half unit of the last control digit
 
 
-MODULES = {"F1": "f1_ladder", "F2": "f2_sex", "F3": "f3_age"}
+MODULES = {"F1": "f1_ladder", "F2": "f2_sex", "F3": "f3_age", "F5": "f5_bio"}
 
 CHECKS: list[Check] = [
     Check("F1", "naiwny", ("values", "naive"), 0.5101, 4),
@@ -65,6 +65,24 @@ CHECKS: list[Check] = [
     Check("F2", "M->M hi", ("cells", "M->M", "ci_hi_pct"), 24.0, 1),
     Check("F2", "luka nadawca F (p.p.)", ("gaps_pp", "F"), 11.5, 1),
     Check("F2", "luka nadawca M (p.p.)", ("gaps_pp", "M"), 9.7, 1),
+    Check("F5", "M1_lme4 OR", ("main", 0, "or"), 1.132, 3),
+    Check("F5", "M1_lme4 lo", ("main", 0, "lo"), 1.028, 3),
+    Check("F5", "M1_lme4 hi", ("main", 0, "hi"), 1.247, 3),
+    Check("F5", "M2 OR", ("main", 1, "or"), 1.13, 3),
+    Check("F5", "M2 lo", ("main", 1, "lo"), 1.044, 3),
+    Check("F5", "M2 hi", ("main", 1, "hi"), 1.222, 3),
+    Check("F5", "M3 OR", ("main", 2, "or"), 1.189, 3),
+    Check("F5", "M3 lo", ("main", 2, "lo"), 1.07, 3),
+    Check("F5", "M3 hi", ("main", 2, "hi"), 1.32, 3),
+    Check("F5", "AME est (p.p.)", ("ame_pp", "est"), 1.90, 2),
+    Check("F5", "AME lo", ("ame_pp", "lo"), 0.70, 2),
+    Check("F5", "AME hi", ("ame_pp", "hi"), 3.11, 2),
+    Check("F5", "margines lo", ("margin_or", 0), 0.905, 3),
+    Check("F5", "margines hi", ("margin_or", 1), 1.105, 3),
+    Check("F5", "S2a OR", ("sens", 1, "or"), 1.064, 3),
+    Check("F5", "S2a lo", ("sens", 1, "lo"), 0.972, 3),
+    Check("F5", "S2a hi", ("sens", 1, "hi"), 1.165, 3),
+    Check("F5", "kontrola aktywności OR (≈)", ("sens", 8, "or"), 1.10, 2),
 ]
 
 
