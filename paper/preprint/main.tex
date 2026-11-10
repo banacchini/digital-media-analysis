@@ -175,9 +175,11 @@ Pytanie (H3a): czy niepuste bio odbiorcy wiąże się z prawym swipe'em? OR wyno
 
 % claim: h3a-activity-m2
 Po kontroli aktywności odbiorcy związek maleje: OR \claim{h3a-activity-m2} w M2, a w GLMM przedział obejmuje 1 (\claim{h3a-activity-lme4}; po kontroli wieku i aktywności \claim{h3a-age-activity-lme4}). W wariancie S2a (swipe'y z wcześniejszą wersją profilu po obu stronach) OR wynosi \claim{h3a-s2a}. Kontrola aktywności jest potencjalnie endogeniczna (aktywni użytkownicy częściej piszą bio), więc jest sporna w obie strony.
+% TODO-human: interpretacja S2a (spadek estymaty nie jest ,,utratą mocy'') i kontroli aktywności; czy aktywność to zmienna zakłócająca czy mediator.
 
 % claim: h3a-s8-sentence
-Związek wydaje się silniejszy wśród nadawców-kobiet (OR \claim{h3a-s8-or-F}) niż wśród nadawców-mężczyzn (\claim{h3a-s8-or-M}); interakcja ma współczynnik \claimv{h3a-s8-interaction-coef} (log OR), $p=\claimv{h3a-s8-interaction-p}$. Jest to wynik eksploracyjny, bez korekty wielokrotności; przedział dla mężczyzn obejmuje 1, co nie dowodzi braku związku. Grupy O (\claimv{h3a-s8-O-senders} nadawców, \claimv{h3a-s8-O-swipes} swipe'ów) nie interpretujemy.
+Związek wydaje się silniejszy wśród nadawców-kobiet (OR \claim{h3a-s8-or-F}) niż wśród nadawców-mężczyzn (\claim{h3a-s8-or-M}); interakcja ma współczynnik \claimv{h3a-s8-interaction-coef} (log OR), $p=\claimv{h3a-s8-interaction-p}$. Jest to wynik eksploracyjny, bez korekty wielokrotności; przedział dla mężczyzn obejmuje 1, co nie oznacza braku związku. Grupy O (\claimv{h3a-s8-O-senders} nadawców, \claimv{h3a-s8-O-swipes} swipe'ów) nie interpretujemy.
+% TODO-human: S8 jest zaplanowane w prompcie przed wynikami, ale szczegóły testu ustalił agent; czy wolno nazwać to pre-rejestracją.
 
 % claim: h3a-m5
 Dłuższe bio nie daje wyraźnego dodatkowego efektu: OR na podwojenie długości wynosi \claim{h3a-m5}, bez werdyktu. Przyrost predykcyjny bio jest praktycznie pomijalny (przyrost AUC \claim{h3a-m6} przy AUC bazowym \claimv{h3a-m6-base}).
@@ -197,7 +199,8 @@ Dłuższe bio nie daje wyraźnego dodatkowego efektu: OR na podwojenie długośc
 
 \textbf{H3a.} (i) Brak identyfikacji w obrębie odbiorcy: analiza M4 jest niewykonalna, bo tylko \claimv{h3a-m4-eligible} z \claimv{h3a-m4-receivers} odbiorców spełnia warunek (próg \claimv{h3a-m4-threshold}); związek może więc odzwierciedlać jakość lub aktywność profilu. (ii) Kontrola aktywności i wariant S2a obniżają oszacowanie; interpretacja „utraty mocy'' w S2a nie tłumaczy spadku estymaty punktowej. (iii) W teście symulacyjnym GLMM błędy standardowe były dostępne w \claimv{h3a-sanity-ok} z \claimv{h3a-sanity-reps} dopasowań i o \claimv{h3a-sanity-se-short} za małe; wnioskowanie opiera się na \texttt{lme4}, który nie miał własnej walidacji.
 
-\textbf{Wiek.} Wynik wiekowy w H1 i H2 opiera się na tych samych danych (brak niezależnej replikacji), a sufit pasma 18--20 powoduje, że efekt dotyczy głównie nadawców 18--20 patrzących na starszych odbiorców. Estymator główny (pooled) wybrano po obejrzeniu wyników; GLMM daje OR warunkowe i nie jest niezależnym potwierdzeniem.
+% TODO-human: czy analiza lig została faktycznie sprawdzona pod kątem błędu mapowania (GAPS \#2), czy tylko podejrzewana.
+\textbf{Wiek.} Wynik wiekowy w H1 i H2 opiera się na tych samych danych (brak niezależnej replikacji), a przez sufit pasma 18--20 efekt dotyczy głównie nadawców 18--20 patrzących na starszych odbiorców. Estymator główny (pooled) wybrano po obejrzeniu wyników; GLMM daje OR warunkowe i nie jest niezależnym potwierdzeniem.
 
 \textbf{Instrument i specyfikacja.} Tagi klasyfikował agent AI, walidowany względem jednego, nie w pełni ślepego recenzenta (zadanie B poniżej reguły akceptacji); specyfikację zmienialiśmy po obejrzeniu wyników (audyty, walidacja tagów), a liczba przedstawionych specyfikacji jest duża i bez korekty wielokrotności.
 
