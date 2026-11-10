@@ -24,7 +24,13 @@ class Check:
     tol: float | None = None  # absolute tolerance; default = half unit of the last control digit
 
 
-MODULES = {"F1": "f1_ladder", "F2": "f2_sex", "F3": "f3_age", "F5": "f5_bio"}
+MODULES = {
+    "F1": "f1_ladder",
+    "F2": "f2_sex",
+    "F3": "f3_age",
+    "F5": "f5_bio",
+    "F6": "f6_reciprocity",
+}
 
 CHECKS: list[Check] = [
     Check("F1", "naiwny", ("values", "naive"), 0.5101, 4),
@@ -83,6 +89,12 @@ CHECKS: list[Check] = [
     Check("F5", "S2a lo", ("sens", 1, "lo"), 0.972, 3),
     Check("F5", "S2a hi", ("sens", 1, "hi"), 1.165, 3),
     Check("F5", "kontrola aktywności OR (≈)", ("sens", 8, "or"), 1.10, 2),
+    Check("F6", "pary", ("n_pairs",), 7715, 0),
+    Check("F6", "obserwowane", ("observed",), 482, 0),
+    Check("F6", "oczekiwane", ("expected",), 341.8, 1),
+    Check("F6", "stosunek", ("ratio",), 1.410, 3),
+    Check("F6", "stosunek lo", ("ratio_lo",), 1.268, 3),
+    Check("F6", "stosunek hi", ("ratio_hi",), 1.544, 3),
 ]
 
 

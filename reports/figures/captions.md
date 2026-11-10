@@ -65,3 +65,19 @@ Wersja `paper`: podpis składa się w LaTeX, rysunek nie ma tytułu. Wersja `sli
 **Czego to NIE znaczy.** To związek, nie efekt: bio nie „powoduje" prawych swipe'ów (zachowanie warunkowe na ekspozycji, G1; brak identyfikacji wewnątrz odbiorcy). Prawy swipe nie jest decyzją o najmie. Po kontroli aktywności odbiorcy związek maleje do ok. 1,10.
 
 **Źródło.** `reports/h3a/audit_results.json` (`z1_trace`, `z5`), `reports/h3a/results.json` (`sensitivity_table`, `a5`); kod `src/rentfriends/viz/f5_bio.py`.
+
+## F6: Wzajemność ponad propensje (graf)
+
+**Pokazuje.** Matche obserwowane (482) i oczekiwane przy niezależności decyzji (341,8) w 7 715 parach z decyzją obu stron; stosunek 1,410 (95% CI 1,268–1,544, node bootstrap). Oczekiwane = Σ p̂_AB·p̂_BA po parach, p̂ z M1 w cross-fittingu. Słupki od zera. Wersji z pięcioma koszykami szansy nie ma, bo dane koszyków nie leżą na dysku.
+
+**Estymator i skala.** Liczby matchy (skala liniowa) i ich stosunek. CI nie obejmuje niepewności p̂, a kalibracja p̂ w tym uniwersum nie została sprawdzona (nadwyżka zniknęłaby przy zaniżeniu p̂ o ok. 19% w każdym kierunku).
+
+**Próba.** 7 715 nieuporządkowanych par, w których zapisano swipe'y obu stron; 246 matchy z jednym swipe'em poza próbą.
+
+**Status.** Eksploracyjne (brak kryterium w prerejestracji).
+
+**Dane.** v0 (hasz zamrożenia danych grafu nie zgadza się z plikiem v0; wersja niezweryfikowana).
+
+**Czego to NIE znaczy.** Nadwyżka nie dowodzi wspólnego gustu ani wzajemności jako przyczyny. Zgadza się z czterema nierozróżnionymi wyjaśnieniami: wspólny gust, mechanizm feedu (G1), błędna kalibracja p̂, selekcja par (obustronna ekspozycja nielosowa).
+
+**Źródło.** `reports/graph/numbers.json` (`results_b`); kod `src/rentfriends/viz/f6_reciprocity.py`.

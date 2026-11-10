@@ -1,0 +1,18 @@
+{
+  "figure": "F6",
+  "n_pairs": 7715,
+  "observed": 482,
+  "expected": 341.84422071800856,
+  "observed_share_pct": 6.247569669475048,
+  "expected_share_pct": 4.430903703409054,
+  "excess": 140.15577928199144,
+  "ratio": 1.4099989725952033,
+  "ratio_lo": 1.2677589844982364,
+  "ratio_hi": 1.5437732927830046,
+  "ci": "95%, node bootstrap; nie obejmuje niepewności p̂",
+  "expected_from": "M1 w cross-fittingu, p̂_AB·p̂_BA po parach",
+  "bins": "brak (5 koszyków szansy nie leży na dysku)",
+  "data_version": "v0",
+  "status": "eksploracyjne (brak kryterium w prereg)",
+  "source": "reports/graph/numbers.json (results_b)"
+}
