@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0" y="0" width="1600" height="900" fill="#FBF7F2"/>
+<text x="80.0" y="112.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">Prawy swipe przewidują propensje węzłów, nie</text>
+<text x="80.0" y="177.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">cechy pary</text>
+<text x="80.0" y="232.0" font-family="Lato" font-size="32" font-weight="400" fill="#6B6480" text-anchor="start">Skok logLoss względem zgadywania (0,510); dłuższy słupek = lepsze dopasowanie</text>
+<text x="80.0" y="344.0" font-family="Lato" font-size="34" font-weight="400" fill="#1B1530" text-anchor="start">cechy pary</text>
+<rect x="560.0" y="300.0" width="22.8" height="64.0" rx="6" fill="#CFC6DD"/>
+<text x="600.8" y="346.0" font-family="Lato" font-size="40" font-weight="400" fill="#1B1530" text-anchor="start">0,011</text>
+<text x="80.0" y="454.0" font-family="Lato" font-size="34" font-weight="700" fill="#1B1530" text-anchor="start">+ propensje węzłów</text>
+<rect x="560.0" y="410.0" width="388.1" height="64.0" rx="6" fill="#A247E3"/>
+<text x="966.1" y="456.0" font-family="Lato" font-size="40" font-weight="700" fill="#A247E3" text-anchor="start">0,194</text>
+<text x="80.0" y="564.0" font-family="Lato" font-size="34" font-weight="400" fill="#1B1530" text-anchor="start">+ interakcje</text>
+<rect x="560.0" y="520.0" width="460.0" height="64.0" rx="6" fill="#C9A6EE"/>
+<text x="1038.0" y="566.0" font-family="Lato" font-size="40" font-weight="400" fill="#1B1530" text-anchor="start">0,230</text>
+<text x="80.0" y="674.0" font-family="Lato" font-size="34" font-weight="400" fill="#1B1530" text-anchor="start">+ LightGCN</text>
+<rect x="560.0" y="630.0" width="467.1" height="64.0" rx="6" fill="#C9A6EE"/>
+<text x="1045.1" y="676.0" font-family="Lato" font-size="40" font-weight="400" fill="#1B1530" text-anchor="start">0,234</text>
+<text x="1370.0" y="500.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="middle">17×</text>
+<text x="1370.0" y="570.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="middle">większy skok logLoss</text>
+<text x="1370.0" y="609.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="middle">niż przy cechach</text>
+<text x="1370.0" y="648.1" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="middle">pary</text>
+<text x="80.0" y="762.2" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">Protokół P1 (transduktywny, znani nadawcy), N = 92 754, bez przedziałów ufności. Status:</text>
+<text x="80.0" y="798.8" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">wstępny, eksploracyjny. Dane v0 (wersja niezweryfikowana). Skok logLoss to nie trafność dla</text>
+<text x="80.0" y="835.4" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">nowego użytkownika; propensje to stałe skłonności węzłów (kto swipe&#x27;uje, kogo się pokazuje).</text>
+<text x="80.0" y="872.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">Iloraz obliczony ze skoków logLoss.</text>
+</svg>

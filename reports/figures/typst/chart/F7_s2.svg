@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="535" viewBox="60 235 1500 535">
+<text x="80.0" y="370.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="start">90,6%</text>
+<text x="660.0" y="370.0" font-family="Lato" font-size="38" font-weight="400" fill="#1B1530" text-anchor="start">przyrostu dopasowania to wiek</text>
+<rect x="80.0" y="410.0" width="1440.0" height="110.0" rx="8" fill="#EDE7F3"/>
+<rect x="80.0" y="410.0" width="1304.0" height="110.0" rx="8" fill="#A247E3"/>
+<text x="104.0" y="482.0" font-family="Lato" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start">wiek</text>
+<rect x="1387.0" y="410.0" width="76.6" height="110.0" rx="0" fill="#CFC6DD"/>
+<rect x="1466.6" y="410.0" width="53.4" height="110.0" rx="0" fill="#C9A6EE"/>
+<line x1="1423.8" y1="520.0" x2="1423.8" y2="560.0" stroke="#6B6480" stroke-width="2"/>
+<text x="1437.8" y="582.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="end">styl życia 5,5%</text>
+<line x1="1491.8" y1="520.0" x2="1491.8" y2="620.0" stroke="#6B6480" stroke-width="2"/>
+<text x="1495.8" y="642.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="end">zainteresowania 3,9%</text>
+<text x="80.0" y="740.0" font-family="Lato" font-size="32" font-weight="400" fill="#6B6480" text-anchor="start">Udział w sumie przyrostów dopasowania (ΔLL), nie procent wyjaśnionej wariancji</text>
+</svg>

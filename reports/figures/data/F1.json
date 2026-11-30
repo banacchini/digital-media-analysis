@@ -1,0 +1,24 @@
+{
+  "figure": "F1",
+  "note": "z numbers.json",
+  "metric": "logLoss (mniej = lepiej)",
+  "protocol": "P1 (transduktywny, znani nadawcy)",
+  "n": 92754,
+  "data_version": "v0",
+  "ci": "brak",
+  "p2": "brak dla drabiny",
+  "values": {
+    "naive": 0.5100693646267502,
+    "M0": 0.4986858123827481,
+    "M1": 0.31601418878466425,
+    "M2": 0.28008668257266056,
+    "M3": 0.27651816473599405
+  },
+  "steps": {
+    "M0->M1": -0.18267162359808387,
+    "M1->M2": -0.03592750621200369,
+    "M2->M3": -0.003568517836666507
+  },
+  "excluded": "M4 (identyczny z M1, wycofany)",
+  "source": "reports/graph/numbers.json (results_a, funnel)"
+}

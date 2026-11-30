@@ -1,0 +1,211 @@
+{
+  "figure": "F3",
+  "bands": [
+    "18-20",
+    "21-23",
+    "24-26",
+    "27+"
+  ],
+  "cells": [
+    {
+      "sender_band": "18-20",
+      "receiver_band": "18-20",
+      "n": 39616,
+      "k": 8125,
+      "rate_pct": 20.509390145395802,
+      "masked": false
+    },
+    {
+      "sender_band": "18-20",
+      "receiver_band": "21-23",
+      "n": 11070,
+      "k": 1521,
+      "rate_pct": 13.739837398373982,
+      "masked": false
+    },
+    {
+      "sender_band": "18-20",
+      "receiver_band": "24-26",
+      "n": 4630,
+      "k": 439,
+      "rate_pct": 9.481641468682506,
+      "masked": false
+    },
+    {
+      "sender_band": "18-20",
+      "receiver_band": "27+",
+      "n": 3137,
+      "k": 206,
+      "rate_pct": 6.566783551163533,
+      "masked": false
+    },
+    {
+      "sender_band": "21-23",
+      "receiver_band": "18-20",
+      "n": 12819,
+      "k": 3367,
+      "rate_pct": 26.265699352523598,
+      "masked": false
+    },
+    {
+      "sender_band": "21-23",
+      "receiver_band": "21-23",
+      "n": 3981,
+      "k": 1080,
+      "rate_pct": 27.128862094951018,
+      "masked": false
+    },
+    {
+      "sender_band": "21-23",
+      "receiver_band": "24-26",
+      "n": 1767,
+      "k": 362,
+      "rate_pct": 20.48670062252405,
+      "masked": false
+    },
+    {
+      "sender_band": "21-23",
+      "receiver_band": "27+",
+      "n": 1423,
+      "k": 170,
+      "rate_pct": 11.946591707659874,
+      "masked": false
+    },
+    {
+      "sender_band": "24-26",
+      "receiver_band": "18-20",
+      "n": 4925,
+      "k": 1484,
+      "rate_pct": 30.131979695431472,
+      "masked": false
+    },
+    {
+      "sender_band": "24-26",
+      "receiver_band": "21-23",
+      "n": 1763,
+      "k": 552,
+      "rate_pct": 31.310266591038005,
+      "masked": false
+    },
+    {
+      "sender_band": "24-26",
+      "receiver_band": "24-26",
+      "n": 811,
+      "k": 219,
+      "rate_pct": 27.003699136868065,
+      "masked": false
+    },
+    {
+      "sender_band": "24-26",
+      "receiver_band": "27+",
+      "n": 716,
+      "k": 125,
+      "rate_pct": 17.45810055865922,
+      "masked": false
+    },
+    {
+      "sender_band": "27+",
+      "receiver_band": "18-20",
+      "n": 4118,
+      "k": 996,
+      "rate_pct": 24.1864983001457,
+      "masked": false
+    },
+    {
+      "sender_band": "27+",
+      "receiver_band": "21-23",
+      "n": 1399,
+      "k": 301,
+      "rate_pct": 21.515368120085775,
+      "masked": false
+    },
+    {
+      "sender_band": "27+",
+      "receiver_band": "24-26",
+      "n": 741,
+      "k": 175,
+      "rate_pct": 23.616734143049932,
+      "masked": false
+    },
+    {
+      "sender_band": "27+",
+      "receiver_band": "27+",
+      "n": 801,
+      "k": 203,
+      "rate_pct": 25.343320848938827,
+      "masked": false
+    }
+  ],
+  "n_swipes_matrix": 93717,
+  "share_swipes_to_1820_pct": 65.59962440112253,
+  "panel_a_row": [
+    {
+      "diff_bands": 0,
+      "receiver_band": "18-20",
+      "n_swipes": 39616,
+      "n_senders": 892,
+      "k_right": 8125,
+      "rate_pct": 20.509390145395802,
+      "ci_lo_pct": 17.85603097906321,
+      "ci_hi_pct": 23.402829356286688
+    },
+    {
+      "diff_bands": 1,
+      "receiver_band": "21-23",
+      "n_swipes": 11070,
+      "n_senders": 809,
+      "k_right": 1521,
+      "rate_pct": 13.739837398373982,
+      "ci_lo_pct": 11.179508600939418,
+      "ci_hi_pct": 16.38452757702782
+    },
+    {
+      "diff_bands": 2,
+      "receiver_band": "24-26",
+      "n_swipes": 4630,
+      "n_senders": 677,
+      "k_right": 439,
+      "rate_pct": 9.481641468682506,
+      "ci_lo_pct": 7.313266966038298,
+      "ci_hi_pct": 11.648686795044828
+    },
+    {
+      "diff_bands": 3,
+      "receiver_band": "27+",
+      "n_swipes": 3137,
+      "n_senders": 581,
+      "k_right": 206,
+      "rate_pct": 6.566783551163533,
+      "ci_lo_pct": 4.173820333152457,
+      "ci_hi_pct": 9.670662130993568
+    }
+  ],
+  "or_controls": [
+    {
+      "term": "older_by_1",
+      "label": "starszy o 1",
+      "or": 0.6651530791218114,
+      "lo": 0.5947230367890685,
+      "hi": 0.7439237952743771
+    },
+    {
+      "term": "older_by_2plus",
+      "label": "starszy o 2+",
+      "or": 0.40909284258619705,
+      "lo": 0.33229060288410855,
+      "hi": 0.5036463637631766
+    },
+    {
+      "term": "younger_by_1",
+      "label": "młodszy o 1",
+      "or": 0.9222977821320818,
+      "lo": 0.8180012921164447,
+      "hi": 1.0398922435988855
+    }
+  ],
+  "n_controls": 93717,
+  "estimator": "pooled logit, SE klastrowane dwustronnie (nadawca, odbiorca); kontrole: para płci, miasto",
+  "data_version": "v1",
+  "status": "post hoc (audyt); specyfikacja wieku z karty M1",
+  "derived": "udział = swipe'y do odbiorców 18–20 / wszystkie swipe'y w macierzy (swipe'y, nie unikalne profile)"
+}

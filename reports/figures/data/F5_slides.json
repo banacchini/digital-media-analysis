@@ -1,0 +1,117 @@
+{
+  "figure": "F5",
+  "ame_pp": {
+    "est": 1.9014251377286537,
+    "lo": 0.6950226441722982,
+    "hi": 3.1078276312850095
+  },
+  "margin_pp": 1.5,
+  "margin_pp_source": "wartość ze specyfikacji zadania A3; brak w cache (GAPS)",
+  "margin_or": [
+    0.9048374180359595,
+    1.1051709180756477
+  ],
+  "m2": {
+    "model": "M2",
+    "label": "M2: pooled, SE dwustronne",
+    "or": 1.1298951135491357,
+    "lo": 1.044313055871886,
+    "hi": 1.2224906702486273,
+    "tag": "potwierdzony"
+  },
+  "sens": [
+    {
+      "spec": "S1",
+      "label": "S1",
+      "or": 1.1384397927451495,
+      "lo": 1.0465602264315965,
+      "hi": 1.238385645635205,
+      "n_obs": 76187,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S2a",
+      "label": "S2a",
+      "or": 1.0640698192458196,
+      "lo": 0.9719323457332553,
+      "hi": 1.1649417628709862,
+      "n_obs": 47373,
+      "tag": "nierozstrzygający"
+    },
+    {
+      "spec": "S2b",
+      "label": "S2b",
+      "or": 1.1266688615455027,
+      "lo": 1.0420646869127237,
+      "hi": 1.2181419632757924,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S3",
+      "label": "S3",
+      "or": 1.1278416855196929,
+      "lo": 1.0429648333793786,
+      "hi": 1.219625846323432,
+      "n_obs": 94566,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S4",
+      "label": "S4",
+      "or": 1.1301870763809891,
+      "lo": 1.0444598796407771,
+      "hi": 1.2229505915133088,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S5",
+      "label": "S5",
+      "or": 1.134903596175942,
+      "lo": 1.0480184246852553,
+      "hi": 1.2289919168166383,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S6",
+      "label": "S6",
+      "or": 1.1301865510928641,
+      "lo": 1.0444943009430454,
+      "hi": 1.2229091524175135,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S7",
+      "label": "S7",
+      "or": 1.1231021051589039,
+      "lo": 1.0395305472154555,
+      "hi": 1.213392277880728,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "Z5_activity",
+      "label": "kontrola aktywności odbiorcy",
+      "or": 1.0967034577886314,
+      "lo": 1.0157098720088604,
+      "hi": 1.1841555423171553,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "Z5_age_h1_activity",
+      "label": "wiek + aktywność",
+      "or": 1.1055653554259057,
+      "lo": 1.023757074176647,
+      "hi": 1.1939109247191473,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    }
+  ],
+  "n": 93717,
+  "data_version": "v1",
+  "status": "pre-rejestrowane (reguła i modele M1–M3); wrażliwość S1–S7 pre-rejestrowana, kontrola aktywności i słownik tagów post hoc (audyt)"
+}

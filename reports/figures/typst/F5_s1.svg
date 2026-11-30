@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0" y="0" width="1600" height="900" fill="#FBF7F2"/>
+<text x="80.0" y="112.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">Staranne bio wiąże się z wyższą stawką, ale</text>
+<text x="80.0" y="177.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">wielkość związku jest niepewna</text>
+<text x="80.0" y="340.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="start">+1,9</text>
+<text x="500.0" y="340.0" font-family="Lato" font-size="64" font-weight="700" fill="#A247E3" text-anchor="start">p.p.</text>
+<text x="80.0" y="395.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">średnia różnica stawki (AME, M2) dla</text>
+<text x="80.0" y="434.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">niepustego bio</text>
+<line x1="1120.0" y1="240.0" x2="1120.0" y2="360.0" stroke="#6B6480" stroke-width="2"/>
+<line x1="1175.6" y1="300.0" x2="1368.6" y2="300.0" stroke="#A247E3" stroke-width="10"/>
+<circle cx="1272.1" cy="300.0" r="17" fill="#A247E3"/>
+<text x="1175.6" y="362.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="middle">0,7</text>
+<text x="1368.6" y="362.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="middle">3,1</text>
+<text x="1120.0" y="400.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">0</text>
+<text x="1520.0" y="400.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="end">p.p., 95% CI</text>
+<text x="80.0" y="798.8" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">N = 93 717. M2: pooled logit, SE klastrowane dwustronnie. „Potwierdzony” = różny od zera;</text>
+<text x="80.0" y="835.4" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">wielkość niepewna względem marginesu. Związek, nie efekt. Pre-rejestrowane (S1–S7); aktywność</text>
+<text x="80.0" y="872.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">post hoc. Dane v1. Margines ±1,5 p.p. wg specyfikacji, nie z cache.</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0" y="0" width="1600" height="900" fill="#FBF7F2"/>
+<text x="80.0" y="112.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">Im starszy odbiorca względem nadawcy 18–20,</text>
+<text x="80.0" y="177.0" font-family="C059" font-size="58" font-weight="700" fill="#1B1530" text-anchor="start">tym niższa stawka prawych swipe&#x27;ów</text>
+<text x="250.0" y="245.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">Pasmo odbiorcy →</text>
+<text x="230.0" y="305.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="end">Nadawca</text>
+<text x="314.0" y="305.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">18–20</text>
+<text x="448.0" y="305.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">21–23</text>
+<text x="582.0" y="305.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">24–26</text>
+<text x="716.0" y="305.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">27+</text>
+<text x="230.0" y="392.0" font-family="Lato" font-size="32" font-weight="700" fill="#1B1530" text-anchor="end">18–20</text>
+<rect x="250.0" y="330.0" width="128.0" height="96.0" rx="6" fill="#BC7EE9"/>
+<text x="314.0" y="392.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">20,5%</text>
+<rect x="384.0" y="330.0" width="128.0" height="96.0" rx="6" fill="#CCA1EC"/>
+<text x="448.0" y="392.0" font-family="Lato" font-size="32" font-weight="700" fill="#1B1530" text-anchor="middle">13,7%</text>
+<rect x="518.0" y="330.0" width="128.0" height="96.0" rx="6" fill="#D6B7EE"/>
+<text x="582.0" y="392.0" font-family="Lato" font-size="32" font-weight="700" fill="#1B1530" text-anchor="middle">9,5%</text>
+<rect x="652.0" y="330.0" width="128.0" height="96.0" rx="6" fill="#DDC5F0"/>
+<text x="716.0" y="392.0" font-family="Lato" font-size="32" font-weight="700" fill="#1B1530" text-anchor="middle">6,6%</text>
+<text x="230.0" y="494.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="end">21–23</text>
+<rect x="250.0" y="432.0" width="128.0" height="96.0" rx="6" fill="#AE61E6"/>
+<text x="314.0" y="494.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">26,3%</text>
+<rect x="384.0" y="432.0" width="128.0" height="96.0" rx="6" fill="#AC5CE5"/>
+<text x="448.0" y="494.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">27,1%</text>
+<rect x="518.0" y="432.0" width="128.0" height="96.0" rx="6" fill="#BC7EE9"/>
+<text x="582.0" y="494.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">20,5%</text>
+<rect x="652.0" y="432.0" width="128.0" height="96.0" rx="6" fill="#D0AAED"/>
+<text x="716.0" y="494.0" font-family="Lato" font-size="32" font-weight="700" fill="#1B1530" text-anchor="middle">11,9%</text>
+<text x="230.0" y="596.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="end">24–26</text>
+<rect x="250.0" y="534.0" width="128.0" height="96.0" rx="6" fill="#A54DE4"/>
+<text x="314.0" y="596.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">30,1%</text>
+<rect x="384.0" y="534.0" width="128.0" height="96.0" rx="6" fill="#A247E3"/>
+<text x="448.0" y="596.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">31,3%</text>
+<rect x="518.0" y="534.0" width="128.0" height="96.0" rx="6" fill="#AC5DE5"/>
+<text x="582.0" y="596.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">27,0%</text>
+<rect x="652.0" y="534.0" width="128.0" height="96.0" rx="6" fill="#C38EEA"/>
+<text x="716.0" y="596.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">17,5%</text>
+<text x="230.0" y="698.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="end">27+</text>
+<rect x="250.0" y="636.0" width="128.0" height="96.0" rx="6" fill="#B36BE7"/>
+<text x="314.0" y="698.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">24,2%</text>
+<rect x="384.0" y="636.0" width="128.0" height="96.0" rx="6" fill="#B979E8"/>
+<text x="448.0" y="698.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">21,5%</text>
+<rect x="518.0" y="636.0" width="128.0" height="96.0" rx="6" fill="#B46EE7"/>
+<text x="582.0" y="698.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">23,6%</text>
+<rect x="652.0" y="636.0" width="128.0" height="96.0" rx="6" fill="#B065E6"/>
+<text x="716.0" y="698.0" font-family="Lato" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">25,3%</text>
+<rect x="245.0" y="325.0" width="540.0" height="106.0" rx="10" fill="none" stroke="#1B1530" stroke-width="5"/>
+<text x="900.0" y="430.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="start">6,6%</text>
+<text x="900.0" y="485.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">prawych swipe&#x27;ów z 18–20 do odbiorców</text>
+<text x="900.0" y="524.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">starszych o 3 pasma (27+)</text>
+<text x="900.0" y="565.0" font-family="Lato" font-size="32" font-weight="400" fill="#6B6480" text-anchor="start">wobec 20,5% do tego samego pasma (18–20)</text>
+<text x="80.0" y="798.8" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">OR z kontrolami (para płci, miasto): starszy o 1 pasmo 0,67, o 2+ 0,41, młodszy o 1 0,92 (pooled</text>
+<text x="80.0" y="835.4" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">logit, SE klastrowane dwustronnie). N = 93 717. Post hoc (audyt), dane v1. Kierunek różnicy, nie</text>
+<text x="80.0" y="872.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">podobieństwo wieku; młodszych odbiorców brak.</text>
+</svg>

@@ -1,0 +1,34 @@
+#import "../lib.typ": *
+
+#modul-metoda(
+  n: 10, modul: "Moduł 3 · płeć i wiek (H2)",
+  title: [Płeć i wiek: stawki i model z kontrolami, klastry po obu stronach],
+  pytanie: [Czy stawka prawych swipe'ów zależy od pary płci i kierunku różnicy wieku?],
+  zmienne: [Macierz stawek (bootstrap po nadawcach); pooled z kontrolami; GLMM jako druga skala.],
+  zabezp: [Kierunek różnicy wieku, nie „podobieństwo"; walidacja po nadawcach i po odbiorcach.],
+  status: [Płeć: eksploracyjne. Wiek: post hoc, nie replikacja H1.],
+  poprawnie: [błąd własnego kodu (model zerowy w CV) naprawiony przed wynikami.],
+  dowod: [`docs/h2/audit-fixes-2026-11-10.md`, Z4d],
+  slabosc: [rozbicie płci wymaga nietestowalnego założenia symetrii.],
+  source: "docs/h2/audit-fixes-2026-11-10.md; HUMAN_REVIEW.md #6, #7",
+)
+
+#modul-wynik(
+  n: 11, modul: "Moduł 3 · płeć i wiek (H2)",
+  title: [Profile kobiet mają wyższą stawkę u obu grup nadawców],
+  steps: ((fig: "F2_s3"),),
+  jak: [Stawki surowe, bootstrap po nadawcach. Luki: #c("h2-gap-F") (nadawcy F), #c("h2-gap-M") (M), bez przedziału.],
+  nie: [Nie wskazuje, czyje profile są chciane: to zachowanie wśród profili pokazanych przez feed (G1).],
+  chips: chip-row(("h2-rate-FF", "h2-gap-F")),
+  source: "captions.md (F2); F2_s3.svg",
+)
+
+#modul-wynik(
+  n: 12, modul: "Moduł 3 · płeć i wiek (H2)",
+  title: [Stawka maleje dla starszych odbiorców: kierunek, nie podobieństwo wieku],
+  steps: ((fig: "F3_s3"),),
+  jak: [OR z kontrolami (pooled): starszy o jedno pasmo #c("h2-or-older-by-1"), o dwa i więcej #c("h2-or-older-by-2plus").],
+  nie: [Nie replikacja H1 i nie preferencja rówieśników: młodszych odbiorców brak (sufit 18–20).],
+  chips: chip-row(("h2-or-older-by-1", "h2-age-rate-0")),
+  source: "captions.md (F3); F3_s3.svg",
+)
