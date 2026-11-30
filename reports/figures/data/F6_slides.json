@@ -1,0 +1,23 @@
+{
+  "figure": "F6",
+  "n_pairs": 7715,
+  "observed": 482,
+  "expected": 341.84422071800856,
+  "per1000": {
+    "expected": 44.309037034090544,
+    "observed": 62.47569669475048
+  },
+  "dots": {
+    "expected": 44,
+    "observed": 62
+  },
+  "expected_share_pct": 4.430903703409054,
+  "observed_share_pct": 6.247569669475048,
+  "ratio": 1.4099989725952033,
+  "ratio_lo": 1.2677589844982364,
+  "ratio_hi": 1.5437732927830046,
+  "ci": "95%, node bootstrap; nie obejmuje niepewności p̂",
+  "data_version": "v0",
+  "status": "eksploracyjne (brak kryterium w prereg)",
+  "derived": "kropki = (matche / pary) × 1000, zaokrąglone do pełnych"
+}

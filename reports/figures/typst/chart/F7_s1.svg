@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="535" viewBox="60 235 1500 535">
+<text x="80.0" y="370.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="start">90,6%</text>
+<text x="660.0" y="370.0" font-family="Lato" font-size="38" font-weight="400" fill="#1B1530" text-anchor="start">przyrostu dopasowania to wiek</text>
+<rect x="80.0" y="410.0" width="1440.0" height="110.0" rx="8" fill="#EDE7F3"/>
+<rect x="80.0" y="410.0" width="1304.0" height="110.0" rx="8" fill="#A247E3"/>
+<text x="104.0" y="482.0" font-family="Lato" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start">wiek</text>
+<text x="80.0" y="740.0" font-family="Lato" font-size="32" font-weight="400" fill="#6B6480" text-anchor="start">Udział w sumie przyrostów dopasowania (ΔLL), nie procent wyjaśnionej wariancji</text>
+</svg>

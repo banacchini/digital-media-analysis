@@ -1,0 +1,84 @@
+{
+  "figure": "F3",
+  "panel_a": {
+    "sender_band": "18-20",
+    "rows": [
+      {
+        "diff_bands": 0,
+        "receiver_band": "18-20",
+        "n_swipes": 39616,
+        "n_senders": 892,
+        "k_right": 8125,
+        "rate_pct": 20.509390145395802,
+        "ci_lo_pct": 17.85603097906321,
+        "ci_hi_pct": 23.402829356286688
+      },
+      {
+        "diff_bands": 1,
+        "receiver_band": "21-23",
+        "n_swipes": 11070,
+        "n_senders": 809,
+        "k_right": 1521,
+        "rate_pct": 13.739837398373982,
+        "ci_lo_pct": 11.179508600939418,
+        "ci_hi_pct": 16.38452757702782
+      },
+      {
+        "diff_bands": 2,
+        "receiver_band": "24-26",
+        "n_swipes": 4630,
+        "n_senders": 677,
+        "k_right": 439,
+        "rate_pct": 9.481641468682506,
+        "ci_lo_pct": 7.313266966038298,
+        "ci_hi_pct": 11.648686795044828
+      },
+      {
+        "diff_bands": 3,
+        "receiver_band": "27+",
+        "n_swipes": 3137,
+        "n_senders": 581,
+        "k_right": 206,
+        "rate_pct": 6.566783551163533,
+        "ci_lo_pct": 4.173820333152457,
+        "ci_hi_pct": 9.670662130993568
+      }
+    ],
+    "base_rate_pct": 20.62059178164047,
+    "n_age_res_cells": 93717,
+    "max_diff_vs_age_res_pp": 0.0,
+    "ci": "bootstrap po nadawcach (cache H2)"
+  },
+  "panel_b": {
+    "rows": [
+      {
+        "term": "older_by_1",
+        "label": "starszy o 1",
+        "or": 0.6651530791218114,
+        "lo": 0.5947230367890685,
+        "hi": 0.7439237952743771
+      },
+      {
+        "term": "older_by_2plus",
+        "label": "starszy o 2+",
+        "or": 0.40909284258619705,
+        "lo": 0.33229060288410855,
+        "hi": 0.5036463637631766
+      },
+      {
+        "term": "younger_by_1",
+        "label": "młodszy o 1",
+        "or": 0.9222977821320818,
+        "lo": 0.8180012921164447,
+        "hi": 1.0398922435988855
+      }
+    ],
+    "n": 93717,
+    "n_h1_sample": 92754,
+    "estimator": "pooled logit, SE klastrowane dwustronnie (nadawca, odbiorca); kontrole: para płci, miasto",
+    "step": "4. + kontrole: para płci, miasto"
+  },
+  "data_version": "v1",
+  "status": "post hoc (audyt); specyfikacja wieku z karty M1",
+  "source": "data/interim/h2/z2_matrix-*.pkl, data/interim/h2/z2_bridge-*.pkl; kontrola: data/interim/h1_notebook/<sha12>/age_res.pkl"
+}

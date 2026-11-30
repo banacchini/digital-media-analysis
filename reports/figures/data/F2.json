@@ -1,0 +1,45 @@
+{
+  "figure": "F2",
+  "cells": {
+    "F->F": {
+      "n_swipes": 32101,
+      "k_right": 6435,
+      "rate_pct": 20.046104482726395,
+      "ci_lo_pct": 17.36512850075374,
+      "ci_hi_pct": 22.957641524656545
+    },
+    "F->M": {
+      "n_swipes": 17242,
+      "k_right": 1469,
+      "rate_pct": 8.519893283841782,
+      "ci_lo_pct": 6.155697100451081,
+      "ci_hi_pct": 11.124663704915301
+    },
+    "M->F": {
+      "n_swipes": 24857,
+      "k_right": 7358,
+      "rate_pct": 29.601319547813493,
+      "ci_lo_pct": 24.81914767403053,
+      "ci_hi_pct": 34.454373208288494
+    },
+    "M->M": {
+      "n_swipes": 17398,
+      "k_right": 3467,
+      "rate_pct": 19.927577882515234,
+      "ci_lo_pct": 16.244526866276328,
+      "ci_hi_pct": 24.01235714190704
+    }
+  },
+  "gaps_pp": {
+    "F": 11.526211198884614,
+    "M": 9.673741665298259
+  },
+  "base_rate_pct": 20.44695299023996,
+  "n_swipes_FM": 91598,
+  "n_swipes_O_excluded": 2697,
+  "weighting": "stawki ważone swipe'ami (odsetek = prawe / wszystkie swipe'y w komórce)",
+  "ci": "95%, bootstrap po nadawcach",
+  "data_version": "v1",
+  "status": "eksploracyjne (macierz widziana przed sformułowaniem H2)",
+  "source": "data/interim/h2/z1_matrix-*.pkl"
+}
