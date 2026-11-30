@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="565" viewBox="60 195 1500 565">
+<text x="80.0" y="340.0" font-family="Lato" font-size="170" font-weight="800" fill="#A247E3" text-anchor="start">+1,9</text>
+<text x="500.0" y="340.0" font-family="Lato" font-size="64" font-weight="700" fill="#A247E3" text-anchor="start">p.p.</text>
+<text x="80.0" y="395.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">średnia różnica stawki (AME, M2) dla</text>
+<text x="80.0" y="434.0" font-family="Lato" font-size="32" font-weight="400" fill="#1B1530" text-anchor="start">niepustego bio</text>
+<rect x="1000.0" y="240.0" width="240.0" height="120.0" rx="6" fill="#EDE7F3"/>
+<text x="1120.0" y="226.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">pomijalne ±1,5 p.p.</text>
+<line x1="1120.0" y1="240.0" x2="1120.0" y2="360.0" stroke="#6B6480" stroke-width="2"/>
+<line x1="1175.6" y1="300.0" x2="1368.6" y2="300.0" stroke="#A247E3" stroke-width="10"/>
+<circle cx="1272.1" cy="300.0" r="17" fill="#A247E3"/>
+<text x="1175.6" y="362.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="middle">0,7</text>
+<text x="1368.6" y="362.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="middle">3,1</text>
+<text x="1120.0" y="400.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">0</text>
+<text x="1520.0" y="400.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="end">p.p., 95% CI</text>
+<text x="80.0" y="475.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="start">Wrażliwość M2 (OR, 95% CI); pasmo = margines pomijalności</text>
+<rect x="355.0" y="506.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="452.8" y1="505.0" x2="452.8" y2="545.0" stroke="#6B6480" stroke-width="2"/>
+<text x="80.0" y="536.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S1</text>
+<line x1="500.6" y1="525.0" x2="697.8" y2="525.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="595.1" cy="525.0" r="10" fill="#CFC6DD"/>
+<rect x="355.0" y="548.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="452.8" y1="547.0" x2="452.8" y2="587.0" stroke="#6B6480" stroke-width="2"/>
+<text x="80.0" y="578.0" font-family="Lato" font-size="30" font-weight="700" fill="#A247E3" text-anchor="start">S2a</text>
+<line x1="423.9" y1="567.0" x2="622.3" y2="567.0" stroke="#A247E3" stroke-width="6"/>
+<circle cx="518.6" cy="567.0" r="10" fill="#A247E3"/>
+<rect x="355.0" y="590.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="452.8" y1="589.0" x2="452.8" y2="629.0" stroke="#6B6480" stroke-width="2"/>
+<text x="80.0" y="620.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S2b</text>
+<line x1="496.0" y1="609.0" x2="677.0" y2="609.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="583.0" cy="609.0" r="10" fill="#CFC6DD"/>
+<rect x="355.0" y="632.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="452.8" y1="631.0" x2="452.8" y2="671.0" stroke="#6B6480" stroke-width="2"/>
+<text x="80.0" y="662.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S3</text>
+<line x1="496.9" y1="651.0" x2="678.5" y2="651.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="584.2" cy="651.0" r="10" fill="#CFC6DD"/>
+<rect x="355.0" y="674.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="452.8" y1="673.0" x2="452.8" y2="713.0" stroke="#6B6480" stroke-width="2"/>
+<text x="80.0" y="704.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S4</text>
+<line x1="498.5" y1="693.0" x2="681.9" y2="693.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="586.6" cy="693.0" r="10" fill="#CFC6DD"/>
+<text x="452.8" y="739.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">1</text>
+<text x="658.3" y="739.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">1,2</text>
+<rect x="1075.0" y="506.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="1172.8" y1="505.0" x2="1172.8" y2="545.0" stroke="#6B6480" stroke-width="2"/>
+<text x="800.0" y="536.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S5</text>
+<line x1="1222.1" y1="525.0" x2="1408.1" y2="525.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="1311.4" cy="525.0" r="10" fill="#CFC6DD"/>
+<rect x="1075.0" y="548.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="1172.8" y1="547.0" x2="1172.8" y2="587.0" stroke="#6B6480" stroke-width="2"/>
+<text x="800.0" y="578.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S6</text>
+<line x1="1218.5" y1="567.0" x2="1401.9" y2="567.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="1306.6" cy="567.0" r="10" fill="#CFC6DD"/>
+<rect x="1075.0" y="590.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="1172.8" y1="589.0" x2="1172.8" y2="629.0" stroke="#6B6480" stroke-width="2"/>
+<text x="800.0" y="620.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">S7</text>
+<line x1="1213.4" y1="609.0" x2="1392.1" y2="609.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="1299.3" cy="609.0" r="10" fill="#CFC6DD"/>
+<rect x="1075.0" y="632.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="1172.8" y1="631.0" x2="1172.8" y2="671.0" stroke="#6B6480" stroke-width="2"/>
+<text x="800.0" y="662.0" font-family="Lato" font-size="30" font-weight="700" fill="#A247E3" text-anchor="start">+ aktywność</text>
+<line x1="1188.9" y1="651.0" x2="1362.0" y2="651.0" stroke="#A247E3" stroke-width="6"/>
+<circle cx="1272.2" cy="651.0" r="10" fill="#A247E3"/>
+<rect x="1075.0" y="674.0" width="205.9" height="38.0" rx="0" fill="#EDE7F3"/>
+<line x1="1172.8" y1="673.0" x2="1172.8" y2="713.0" stroke="#6B6480" stroke-width="2"/>
+<text x="800.0" y="704.0" font-family="Lato" font-size="30" font-weight="400" fill="#1B1530" text-anchor="start">+ wiek, aktywność</text>
+<line x1="1197.2" y1="693.0" x2="1372.1" y2="693.0" stroke="#CFC6DD" stroke-width="6"/>
+<circle cx="1281.3" cy="693.0" r="10" fill="#CFC6DD"/>
+<text x="1172.8" y="739.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">1</text>
+<text x="1378.3" y="739.0" font-family="Lato" font-size="30" font-weight="400" fill="#6B6480" text-anchor="middle">1,2</text>
+</svg>

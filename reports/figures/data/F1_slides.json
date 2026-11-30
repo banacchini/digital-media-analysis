@@ -1,0 +1,16 @@
+{
+  "figure": "F1",
+  "naive": 0.5100693646267502,
+  "drops": {
+    "M0": 0.011383552244002115,
+    "M1": 0.19405517584208598,
+    "M2": 0.22998268205408967,
+    "M3": 0.23355119989075618
+  },
+  "ratio_m1_vs_m0": 17.046978981831597,
+  "n": 92754,
+  "protocol": "P1 (transduktywny, znani nadawcy)",
+  "data_version": "v0",
+  "ci": "brak",
+  "derived": "spadek = logLoss naiwnego − logLoss modelu; iloraz = spadek M1 / spadek M0 (obliczone)"
+}

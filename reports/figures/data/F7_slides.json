@@ -1,0 +1,24 @@
+{
+  "figure": "F7",
+  "dll_mean": {
+    "age": 533.7715684066728,
+    "lifestyle": 32.58522592642597,
+    "interests": 23.089723473968963
+  },
+  "share_pct": {
+    "age": 90.55470721796377,
+    "lifestyle": 5.528105594321531,
+    "interests": 3.91718718771471
+  },
+  "diff": {
+    "est": -524.0999552741196,
+    "lo": -905.6155100049461,
+    "hi": -323.3972925033275,
+    "definition": "first"
+  },
+  "n": 92754,
+  "status": "konfirmacyjne (kryterium główne H1)",
+  "scenario": "vi",
+  "source": "reports/h1/rebase/blocks_vi.csv",
+  "derived": "udział = ΔLL bloku (definicja mean) / suma ΔLL trzech bloków"
+}

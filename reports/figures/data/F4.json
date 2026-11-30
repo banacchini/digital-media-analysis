@@ -1,0 +1,9 @@
+{
+  "figure": "F4",
+  "mode": "fallback: istniejący PNG z notebooka (c), bez zmian",
+  "numbers": "brak (wartości krzywej nie leżą na dysku)",
+  "known_issue": "mapowanie D(u): kody nadawców przez słownik kodów odbiorców (GAPS #2)",
+  "data_version": "v0",
+  "status": "eksploracyjne, opisowe",
+  "source": "reports/graph/fig_league_reciprocate.png"
+}

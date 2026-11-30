@@ -1,0 +1,186 @@
+{
+  "figure": "F5",
+  "main": [
+    {
+      "model": "M1_lme4",
+      "label": "M1: GLMM (lme4)",
+      "or": 1.1320282115497755,
+      "lo": 1.0277990059035584,
+      "hi": 1.2468273119392659,
+      "tag": "potwierdzony"
+    },
+    {
+      "model": "M2",
+      "label": "M2: pooled, SE dwustronne",
+      "or": 1.1298951135491357,
+      "lo": 1.044313055871886,
+      "hi": 1.2224906702486273,
+      "tag": "potwierdzony"
+    },
+    {
+      "model": "M3",
+      "label": "M3: FE nadawcy",
+      "or": 1.188562893895505,
+      "lo": 1.0700735477698156,
+      "hi": 1.3201725766322192,
+      "tag": "potwierdzony"
+    }
+  ],
+  "margin_or": [
+    0.9048374180359595,
+    1.1051709180756477
+  ],
+  "sex_strata": {
+    "model": "M2 (pooled logit, SE dwustronne)",
+    "rows": [
+      {
+        "sender_sex": "F",
+        "label": "nadawcy F (n = 871)",
+        "or": 1.25883180895529,
+        "lo": 1.132551731263889,
+        "hi": 1.3991921777111442,
+        "n_obs": 50241,
+        "n_senders": 871
+      },
+      {
+        "sender_sex": "M",
+        "label": "nadawcy M (n = 659)",
+        "or": 1.030895541930993,
+        "lo": 0.9367820234229859,
+        "hi": 1.134464146194801,
+        "n_obs": 42621,
+        "n_senders": 659
+      }
+    ],
+    "group_O_omitted": {
+      "n_senders": 28,
+      "n_obs": 855
+    },
+    "interaction": {
+      "test": "łączny test Walda has_bio × płeć nadawcy (M, O; ref. F)",
+      "wald_chi2": 7.821730401806833,
+      "df": 2,
+      "p": 0.02002316950078277
+    },
+    "status": "eksploracyjne; interakcja zaplanowana jako S8 (decision-log D-H3a-19/28), estymaty w warstwach z audytu Z3 (post hoc, D-H3a-38); bez korekty wielokrotności"
+  },
+  "ame_pp": {
+    "est": 1.9014251377286537,
+    "lo": 0.6950226441722982,
+    "hi": 3.1078276312850095
+  },
+  "sens_baseline_M2": {
+    "model": "M2",
+    "label": "M2: pooled, SE dwustronne",
+    "or": 1.1298951135491357,
+    "lo": 1.044313055871886,
+    "hi": 1.2224906702486273,
+    "tag": "potwierdzony"
+  },
+  "sens": [
+    {
+      "spec": "S1",
+      "label": "S1",
+      "or": 1.1384397927451495,
+      "lo": 1.0465602264315965,
+      "hi": 1.238385645635205,
+      "n_obs": 76187,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S2a",
+      "label": "S2a",
+      "or": 1.0640698192458196,
+      "lo": 0.9719323457332553,
+      "hi": 1.1649417628709862,
+      "n_obs": 47373,
+      "tag": "nierozstrzygający"
+    },
+    {
+      "spec": "S2b",
+      "label": "S2b",
+      "or": 1.1266688615455027,
+      "lo": 1.0420646869127237,
+      "hi": 1.2181419632757924,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S3",
+      "label": "S3",
+      "or": 1.1278416855196929,
+      "lo": 1.0429648333793786,
+      "hi": 1.219625846323432,
+      "n_obs": 94566,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S4",
+      "label": "S4",
+      "or": 1.1301870763809891,
+      "lo": 1.0444598796407771,
+      "hi": 1.2229505915133088,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S5",
+      "label": "S5",
+      "or": 1.134903596175942,
+      "lo": 1.0480184246852553,
+      "hi": 1.2289919168166383,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S6",
+      "label": "S6",
+      "or": 1.1301865510928641,
+      "lo": 1.0444943009430454,
+      "hi": 1.2229091524175135,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "S7",
+      "label": "S7",
+      "or": 1.1231021051589039,
+      "lo": 1.0395305472154555,
+      "hi": 1.213392277880728,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "Z5_activity",
+      "label": "kontrola aktywności odbiorcy",
+      "or": 1.0967034577886314,
+      "lo": 1.0157098720088604,
+      "hi": 1.1841555423171553,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "Z5_age_h1_activity",
+      "label": "wiek + aktywność",
+      "or": 1.1055653554259057,
+      "lo": 1.023757074176647,
+      "hi": 1.1939109247191473,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    },
+    {
+      "spec": "Z5_tags_v1",
+      "label": "słownik tagów v1",
+      "or": 1.129943041441808,
+      "lo": 1.0442283476811383,
+      "hi": 1.2226935609802403,
+      "n_obs": 93717,
+      "tag": "potwierdzony"
+    }
+  ],
+  "n": 93717,
+  "data_version": "v1",
+  "status": "pre-rejestrowane (reguła i modele M1–M3); wrażliwość S1–S7 pre-rejestrowana, kontrola aktywności i słownik tagów post hoc (audyt)",
+  "label_rule": "„potwierdzony” = dolna granica 95% CI > 1 (różny od zera), nie „większy niż pomijalny”",
+  "source": "reports/h3a/audit_results.json (z1_trace, z3_by_sender_sex, z5), reports/h3a/results.json (sensitivity_table, a5, s8)"
+}

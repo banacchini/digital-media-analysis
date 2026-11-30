@@ -1,0 +1,218 @@
+% Szkic wygenerowany przez AI (Claude Code); redaguje zespół. Liczby wyłącznie przez makra \claim (claims.tex).
+% Komentarze "% claim: <id>" wskazują twierdzenie z docs/preprint/claims.yaml; "% TODO-human:" = miejsce do weryfikacji (HUMAN_REVIEW.md).
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\input{claims.tex}
+
+\setlength{\parskip}{0.2em}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.08}
+\setcounter{secnumdepth}{2}
+\newcommand{\figpath}{../../reports/figures/paper/}
+
+\title{Co stoi za prawym swipe’em? Skłonności użytkowników, wiek, płeć i deklarowany styl życia w aplikacji do szukania współlokatorów\thanks{Szkic wygenerowany przez AI (Claude Code) z istniejących wyników zespołu; redagowany i weryfikowany przez autorów. Zob. sekcja~\ref{sec:ai}.}}
+\author{Dominik Czech \and Michał Jankowski \and Jakub Smolarczyk\\[0.3em]
+\small Politechnika Wrocławska, kurs Analiza Mediów Cyfrowych}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\small
+Analizujemy zanonimizowane dane aplikacji do szukania współlokatorów (swipe'y na profile). Prawe swipe'y wiążą się głównie ze skłonnościami węzłów, czyli tym, kto swipe'uje i czyje profile są pokazywane. Z cech pary kierunek różnicy wieku i para płci wiążą się z prawym swipe'em silniej niż deklarowany styl życia i zainteresowania, a staranność bio wiąże się z nim słabo. To zachowanie warunkowe na ekspozycji ustalanej przez aplikację, nie przyczyna i nie decyzja o najmie. Brak związku stylu życia po uwzględnieniu wieku traktujemy jako poprawnie uzasadniony wynik negatywny, nie jako dowód braku znaczenia stylu życia.
+\end{abstract}
+
+\section{Pytanie, teza, struktura}
+% claim: lim-g1
+Aplikacje do szukania współlokatorów pokazują profile i zapisują, czy użytkownik przesunął profil w prawo czy w lewo. Pytamy, co wiąże się z prawym swipe'em: skłonności użytkowników (kto swipe'uje, czyje profile są pokazywane), demografia pary (płeć, kierunek różnicy wieku), deklarowane dopasowanie (styl życia, zainteresowania) i staranność bio odbiorcy.
+
+Teza: w tych danych prawe swipe'y tłumaczą głównie skłonności węzłów. Z cech pary demografia (kierunek różnicy wieku, para płci) przewyższa deklarowane dopasowanie, a staranność bio wiąże się z prawym swipe'em słabo. Wszystkie wyniki opisują zachowanie warunkowe na ekspozycji (G1): feed o nieznanym działaniu decyduje, jakie profile użytkownik w ogóle widzi. Prawy swipe nie jest decyzją o najmie. Wynik negatywny dla stylu życia opisujemy jako uzasadniony wynik, nie jako porażkę.
+
+Dalej: dane (sekcja~\ref{sec:dane}), metody i walidacja instrumentu AI (\ref{sec:metody}), wyniki (\ref{sec:wyniki}), ograniczenia (\ref{sec:ogr}), ujawnienie AI i odtwarzalność (\ref{sec:ai}).
+
+\section{Dane i próba}\label{sec:dane}
+% claim: d-swipes-all
+Dane pochodzą z aplikacji RentFriends (zanonimizowane; tylko wyniki zagregowane). Jednostką jest skierowany swipe A$\to$B na profil, a wynikiem prawy swipe. Bazę tworzy \claimv{d-swipes-all} swipe'ów, z czego \claimv{d-swipes-profile} dotyczy profili (tabela~\ref{tab:t1}). Z analiz wykluczono \claimv{d-hyd-accounts} kont z Hyderabadu (\claimv{d-hyd-swipes} swipe'ów). Cechy nadawcy i odbiorcy pochodzą z wersji profilu z dnia swipe'a (reguła as-of); dla \claimv{d-asof-first-sender} swipe'ów na profile jest to pierwsza wersja profilu nadawcy, a czas znamy tylko z dokładnością do dnia.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Lejek i próby (T1). Strumienie H2 i H3a używają próby ze znanym wiekiem, H1 próby z co najmniej jednym wspólnie znanym polem stylu życia, graf próby H1 na starszej wersji danych (v0).}\label{tab:t1}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Krok / próba & Swipe'y & Nadawcy / odbiorcy\\
+\midrule
+Wszystkie swipe'y w bazie & \claimv{d-swipes-all} & \\
+Swipe'y na profile & \claimv{d-swipes-profile} & \\
+Bez kont z Hyderabadu & \claimv{d-swipes-nohyd} & \\
+Znany wiek obu stron (H2, H3a; v1) & \claimv{d-swipes-age} & \claimv{d-age-senders} / \claimv{d-age-receivers}\\
+Próba H1 (v1; graf: v0) & \claimv{d-swipes-h1} & \claimv{d-h1-senders} / \claimv{d-h1-receivers}\\
+Macierz par płci F/M (H2) & \claimv{d-sex-sample} & \\
+Pary z decyzją obu stron (graf; v0) & \claimv{d-pairs} par & \claimv{d-matches} matchy\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% claim: lim-data-version
+Wersje danych: graf liczono na wersji v0, której pliku nie udało się zweryfikować względem zapisanych sum kontrolnych; H1, H2 i H3a używają wersji v1. Wersje różnią się wyłącznie kolumnami pochodnymi od tagów (np. zbiór zainteresowań zmienia się w \claimv{d-v1-interests-changed} swipe'ów próby H1). Odsetek prawych swipe'ów wynosi \claimv{d-right-share-h1} w próbie H1 i \claimv{d-right-share-age} w próbie ze znanym wiekiem.
+
+\section{Metody i walidacja instrumentu AI}\label{sec:metody}
+% claim: h2-glmm-scale
+Główny estymator to regresja logistyczna na poziomie swipe'a (pooled) z błędami standardowymi klastrowanymi dwustronnie po nadawcy i odbiorcy~\cite{cameron2011}; OR jest wtedy wielkością populacyjną. Dla porównania stosujemy model z losowymi wyrazami wolnymi nadawcy i odbiorcy (GLMM, \texttt{lme4}~\cite{bates2015}), którego OR jest warunkowy względem nadawcy i odbiorcy, a więc leży dalej od 1 i jest inną wielkością, a nie replikacją. Wariant z efektami stałymi nadawcy (M3) odcina różnice między nadawcami. Wybór pooled jako estymatora głównego zapadł po obejrzeniu wyników (uzasadnienie: konserwatywne CI przy braku losowych nachyleń); traktujemy go jako decyzję do obrony, nie jako ustalenie sprzed wyników.
+% TODO-human: czy wybór pooled po obejrzeniu wyników (D18 vs pooled) da się obronić a priori?
+
+Wkład bloków zmiennych w H1 mierzymy przyrostem log-wiarygodności ($\Delta$LL) z bootstrapem klastrowym po nadawcach i odbiorcach (podajemy szerszy przedział) oraz AUC w walidacji krzyżowej po nadawcach. $\Delta$LL zakłada niezależne swipe'y, więc zawyża siłę dowodu. W grafie drabina modeli M0--M3 porównuje cechy pary (M0), dodane skłonności nadawców i odbiorców (M1), interakcję nadawca$\times$odbiorca (M2) i wektory z propagacji LightGCN~\cite{he2020} (M3), w protokole transduktywnym P1.
+
+Statusy analiz (tabela~\ref{tab:t3}) dotyczą specyfikacji, nie danych: część wyników widzieliśmy przed sformułowaniem hipotez.
+
+% claim: t2-a-kappa
+\textbf{Instrument AI.} Tagi zainteresowań i stylu życia w profilach mapował i kategoryzował agent AI (Claude). Walidowaliśmy go względem jednego recenzenta (tabela~\ref{tab:t2}). W zadaniu A (mapowanie surowych tagów na kanoniczne) zgodność wynosi \claimv{t2-a-agree}, a $\kappa$ Cohena~\cite{cohen1960} \claim{t2-a-kappa}; mapowanie zostaje. W zadaniu B (kategoria hobby/styl życia) $\kappa$ wynosi \claim{t2-b-kappa}, ale zgodność ważona swipe'ami (\claimv{t2-b-weighted}) nie spełnia reguły akceptacji (\claimv{t2-threshold}). Dlatego kategorie pochodzą z decyzji końcowych recenzenta, a nie z propozycji agenta. Referencją jest jeden recenzent, nie w pełni ślepy względem propozycji; rzetelności jego oceny nie oszacowano. $\kappa$ mierzy zgodność z zamierzeniem codebooka, nie poprawność kategorii.
+% TODO-human: kto był recenzentem i w jakim stopniu widział propozycje agenta (decisions.md); czy przedział 90\% jest zamierzony.
+
+\begin{table}[tbp]
+\centering\small
+\caption{Walidacja instrumentu AI względem jednego recenzenta (T2). Przedziały dla $\kappa$ są 90\%.}\label{tab:t2}
+\begin{tabularx}{\linewidth}{@{}Xrrrrl@{}}
+\toprule
+Zadanie & $n$ & Zgodność & $\kappa$ (90\% CI) & Zg. ważona & Reguła\\
+\midrule
+A: mapowanie tagów & \claimv{t2-a-n} & \claimv{t2-a-agree} & \claimv{t2-a-kappa} (\claimci{t2-a-kappa}) & \claimv{t2-a-weighted} & spełniona\\
+B: kategoryzacja & \claimv{t2-b-n} & \claimv{t2-b-agree} & \claimv{t2-b-kappa} (\claimci{t2-b-kappa}) & \claimv{t2-b-weighted} & niespełniona\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Wyniki}\label{sec:wyniki}
+\subsection{Skłonności węzłów i wzajemność}
+% claim: g-step-m0-m1
+Pytanie: ile informacji o prawym swipe'u niesie to, kto swipe'uje i czyje profile są pokazywane? Model naiwny ma logLoss \claimv{g-naive}, cechy pary (M0) \claimv{g-m0}, a dodanie skłonności nadawców i odbiorców (M1) obniża go do \claimv{g-m1} (krok \claimv{g-step-m0-m1}; rys.~\ref{fig:f1}). Interakcja nadawca$\times$odbiorca (M2) obniża logLoss o dalsze \claimv{g-step-m1-m2}, a LightGCN (M3) o \claimv{g-step-m2-m3}; M3 względem M1 daje \claimv{g-step-m1-m3}. Zgodnie z tym wariancja losowego efektu nadawcy w GLMM wynosi \claimv{h2-var-sender} (odbiorcy \claimv{h2-var-receiver}) na skali logitowej. To wynik wstępny: bez przedziałów ufności i protokołu zimnego startu dla drabiny, na wersji danych v0; kryterium z prerejestracji (CI bez zera) nie zostało zweryfikowane. AUC \claimv{g-auc-m1-p1} dla M1 wynika z protokołu P1 (skłonność nadawcy znana z jego innych swipe'ów) i nie oznacza trafności dla nowego użytkownika. Nie rozstrzygamy, czy poprawa po M1 to struktura gustów, interakcje cech profilu czy odtworzenie feedu. Model M4 (GraphSAGE) wycofaliśmy: pokrywał się z M1 co do czwartego miejsca po przecinku.
+% TODO-human: czy M4 jest błędem czy fallbackiem; czy wolno pisać o M1--M3 jako "skłonności węzłów".
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.68\linewidth]{\figpath F1_model_ladder.pdf}
+\caption{Drabina modeli grafu (logLoss, im mniej tym lepiej; P1, v0). Liczby przy krokach to różnice sąsiednich modeli. Wynik wstępny: bez CI i bez P2, skrócony trening; wersja danych niezweryfikowana. To nie struktura preferencji: M1 przejmuje skłonności węzłów.}\label{fig:f1}
+\end{figure}
+
+% claim: g-ratio
+W parach z decyzją obu stron (\claimv{d-pairs} par) zaobserwowano \claimv{g-obs-matches} matchy wobec \claimv{g-exp-matches} oczekiwanych przy niezależności decyzji, warunkowo na skłonnościach i cechach pary; stosunek wynosi \claim{g-ratio} (node bootstrap), czyli \claimv{g-obs-share} wobec \claimv{g-exp-share} par (rys.~\ref{fig:f6}). Wynik eksploracyjny, zgodny z czterema nierozróżnionymi wyjaśnieniami: wspólny gust, mechanizm feedu, błędna kalibracja prognoz $\hat p$, selekcja par. Przedział nie obejmuje niepewności $\hat p$, a kalibracji nie sprawdzono; nadwyżka zniknęłaby przy zaniżeniu $\hat p$ o około \claimv{g-calib-threshold} w każdym kierunku.
+% TODO-human: kalibracja $\hat p$ (najsłabszy punkt tego wyniku).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.68\linewidth]{\figpath F6_reciprocity_vs_propensity.pdf}
+\caption{Matche obserwowane i oczekiwane przy niezależności decyzji w parach z decyzją obu stron (v0, eksploracyjne). Przedział (node bootstrap) nie obejmuje niepewności $\hat p$. Nadwyżka nie wskazuje wspólnego gustu jako przyczyny.}\label{fig:f6}
+\end{figure}
+
+% claim: g-c-withdrawn
+Analizę lig pożądania (por.~\cite{bruch2018}; tam dane to wiadomości, u nas swipe'y) wycofaliśmy z powodu błędu w mapowaniu indeksów; wymaga powtórzenia.
+
+\subsection{Płeć i wiek}
+% claim: h2-rate-FM
+Pytanie: czy stawka prawych swipe'ów zależy od pary płci? Wynik: nadawcy F oddają prawe swipe'y na profile F w \claimv{h2-rate-FF} przypadków (\claimci{h2-rate-FF}), na profile M w \claimv{h2-rate-FM} (\claimci{h2-rate-FM}); nadawcy M na profile F w \claimv{h2-rate-MF} (\claimci{h2-rate-MF}), na profile M w \claimv{h2-rate-MM} (\claimci{h2-rate-MM}) (rys.~\ref{fig:f2}). Profile F mają zatem wyższą stawkę u obu grup nadawców; luka wynosi \claimv{h2-gap-F} u nadawców F i \claimv{h2-gap-M} u nadawców M (różnice punktowe, bez przedziału; różnią się o \claimv{h2-gap-diff}). Są to stawki surowe, wśród profili pokazanych przez feed; macierz widzieliśmy przed sformułowaniem hipotezy (eksploracyjne). Płeć O (\claimv{d-sex-O} swipe'ów) jest poza modelami.
+% TODO-human: założenie identyfikacyjne w H2 (rozbicie na popularność profili i "własną płeć" wymaga założenia symetrii; nie podajemy go).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.68\linewidth]{\figpath F2_sex_pair.pdf}
+\caption{Odsetek prawych swipe'ów wg płci nadawcy i odbiorcy (surowy, ważony swipe'ami, 95\% bootstrap po nadawcach; v1). Luki bez przedziału. To zachowanie wśród profili pokazanych przez feed, nie wskazanie, czyje profile są chciane.}\label{fig:f2}
+\end{figure}
+
+% claim: h2-or-older-by-1
+Pytanie: jak prawy swipe zależy od kierunku różnicy wieku? Wśród nadawców z pasma 18--20 stawka maleje od \claimv{h2-age-rate-0} (to samo pasmo) przez \claimv{h2-age-rate-1} i \claimv{h2-age-rate-2} do \claimv{h2-age-rate-3} dla odbiorcy starszego o trzy pasma (rys.~\ref{fig:f3}a). W modelu pooled z kontrolami (para płci, miasto) OR dla odbiorcy starszego o jedno pasmo wynosi \claim{h2-or-older-by-1}, o dwa i więcej pasm \claim{h2-or-older-by-2plus}, a dla młodszego o jedno pasmo \claim{h2-or-younger-by-1}, czyli bez wykrytej różnicy (rys.~\ref{fig:f3}b). Opisujemy niższą stawkę prawych swipe'ów dla starszych odbiorców, a nie preferencję rówieśników: młodszych odbiorców brakuje wśród nadawców 18--20 (sufit pasma), a \claimv{d-share-1820} swipe'ów trafia na profile z pasma 18--20. Specyfikacja wieku wynika z karty hipotez, ale analiza jest post hoc i nie stanowi niezależnej replikacji H1 (te same dane, inne kontrole).
+% TODO-human: interpretacja kierunku (niższa stawka dla starszego odbiorcy) pochodzi z notatek agentów; mechanizm nieznany.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.68\linewidth]{\figpath F3_age_direction.pdf}
+\caption{Kierunek różnicy wieku (v1, post hoc). (a) Stawki surowe nadawców 18--20 z 95\% bootstrapem po nadawcach; brak młodszych odbiorców (sufit pasma). (b) OR (skala log) z kontrolami, pooled logit, SE klastrowane dwustronnie. To kierunek różnicy, nie podobieństwo wieku.}\label{fig:f3}
+\end{figure}
+
+\subsection{Styl życia i zainteresowania}
+% claim: h1-crit-diff
+Pytanie (H1): czy zgodność stylu życia przewiduje prawy swipe silniej niż wiek i zainteresowania? Kryterium z karty: przyrost dopasowania ze stylem życia ma być większy niż z wiekiem i zainteresowaniami. Różnica przyrostów $\Delta$LL (styl życia minus wiek i zainteresowania) wynosi \claim{h1-crit-diff}, więc kryterium jest spełnione w kierunku przeciwnym: H1 jest niepotwierdzona. Wiek odpowiada za \claim{h1-share-age} sumy przyrostów, a styl życia i zainteresowania razem za \claim{h1-share-ls-int}. Wynik utrzymuje się w \claimv{h1-sens12} z 12 scenariuszy wrażliwości. Pola stylu życia mają duże braki, więc porównanie miesza siłę związku z jakością pomiaru: w tym pomiarze deklarowane dopasowanie dodaje niewiele, ale nie wynika z tego, że styl życia jest bez znaczenia.
+
+% claim: h1-auc-gain-last
+Poza próbą (walidacja po nadawcach) styl życia jako ostatni blok nie poprawia predykcji (przyrost AUC \claim{h1-auc-gain-last}), a jako pierwszy daje \claim{h1-auc-gain-first}; AUC samych kontroli to \claimv{h1-auc-controls}, a modelu pełnego \claimv{h1-auc-full}. Obserwowany przyrost stylu życia (\claimv{h1-shuffle-obs}) przewyższa rozkład po tasowaniu odbiorców (\claim{h1-shuffle-null}): sygnał jest większy niż przypadek, lecz po wieku praktycznie bezużyteczny.
+
+% claim: h1-ratio-v1
+Czy styl życia wnosi więcej niż zainteresowania, jest nierozstrzygnięte: stosunek ich przyrostów wynosi \claim{h1-ratio-v1} (przed decyzjami walidacji tagów: \claim{h1-ratio-v0}), a przedział obejmuje 1. Wynik zależy od słownika tagów i od jednego recenzenta, a specyfikację zmienialiśmy po obejrzeniu wyników.
+% TODO-human: decyzje o tagach (cooking, scalenia) podjął jeden recenzent po obejrzeniu wyników.
+
+\begin{table}[tbp]
+\centering\footnotesize
+\caption{Rejestr statusów analiz (T3). K: konfirmacyjne, PR: pre-rejestrowane, PH: post hoc, E: eksploracyjne.}\label{tab:t3}
+\begin{tabularx}{\linewidth}{@{}lcXX@{}}
+\toprule
+Analiza & Status & Kluczowy wynik & Estymator\\
+\midrule
+H1: kryterium główne & K & \claimv{h1-crit-diff} & $\Delta$LL, bootstrap klastrowy\\
+H1: udział wieku, słownik tagów & PH & \claimv{h1-share-age}; \claimv{h1-ratio-v1} & $\Delta$LL\\
+H2: macierz par płci & E & \claimv{h2-gap-F} / \claimv{h2-gap-M} & stawki surowe\\
+H2: kierunek wieku & PH & \claimv{h2-or-older-by-1} / \claimv{h2-or-older-by-2plus} & pooled logit, SE 2-str.\\
+H3a: bio, M1--M3 & PR & \claimv{h3a-m1} / \claimv{h3a-m2} / \claimv{h3a-m3} & GLMM / pooled / FE nadawcy\\
+H3a: S2a, S8 & PR (wrażliwość) & \claimv{h3a-s2a}; \claimv{h3a-s8-or-F} vs \claimv{h3a-s8-or-M} & pooled logit\\
+H3a: M4 w obrębie odbiorcy & PR & niewykonalne: \claimv{h3a-m4-eligible} < \claimv{h3a-m4-threshold} & ---\\
+Graf (a): drabina M0--M3 & wstępne & \claimv{g-step-m1-m3} (M3 vs M1) & P1, bez CI\\
+Graf (b): nadwyżka matchy & E & \claimv{g-ratio} & node bootstrap\\
+Graf (c): ligi pożądania & wycofane & --- & ---\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Staranność bio}
+% claim: h3a-m2
+Pytanie (H3a): czy niepuste bio odbiorcy wiąże się z prawym swipe'em? OR wynosi \claim{h3a-m2} w modelu pooled (M2), \claim{h3a-m1} w GLMM (M1) i \claim{h3a-m3} z efektami stałymi nadawcy (M3); średni efekt krańcowy to \claim{h3a-ame} (rys.~\ref{fig:f5}a). Margines praktycznego zera to OR od \claimv{h3a-margin-lo} do \claimv{h3a-margin-hi}. W pre-rejestrowanej regule etykiet „potwierdzony'' znaczy: dolna granica 95\% CI powyżej 1, czyli związek różny od zera, a nie większy niż pomijalny. Dolna granica leży wewnątrz marginesu, górna granica 90\% CI dla M2 (\claimv{h3a-m2-hi90}) go przekracza, a oszacowanie leży tuż nad minimalnym wykrywalnym efektem (OR \claimv{h3a-mde}), więc wielkość związku jest niepewna.
+% TODO-human: interpretacja M2 vs M3 (1,13 vs 1,19) nie ma przetestowanego wyjaśnienia; brzmienie etykiety końcowej.
+
+% claim: h3a-activity-m2
+Po kontroli aktywności odbiorcy związek maleje: OR \claim{h3a-activity-m2} w M2, a w GLMM przedział obejmuje 1 (\claim{h3a-activity-lme4}; po kontroli wieku i aktywności \claim{h3a-age-activity-lme4}). W wariancie S2a (swipe'y z wcześniejszą wersją profilu po obu stronach) OR wynosi \claim{h3a-s2a}. Kontrola aktywności jest potencjalnie endogeniczna (aktywni użytkownicy częściej piszą bio), więc jest sporna w obie strony.
+% TODO-human: interpretacja S2a (spadek estymaty nie jest ,,utratą mocy'') i kontroli aktywności; czy aktywność to zmienna zakłócająca czy mediator.
+
+% claim: h3a-s8-sentence
+Związek wydaje się silniejszy wśród nadawców-kobiet (OR \claim{h3a-s8-or-F}) niż wśród nadawców-mężczyzn (\claim{h3a-s8-or-M}); interakcja ma współczynnik \claimv{h3a-s8-interaction-coef} (log OR), $p=\claimv{h3a-s8-interaction-p}$. Jest to wynik eksploracyjny, bez korekty wielokrotności; przedział dla mężczyzn obejmuje 1, co nie oznacza braku związku. Grupy O (\claimv{h3a-s8-O-senders} nadawców, \claimv{h3a-s8-O-swipes} swipe'ów) nie interpretujemy.
+% TODO-human: S8 jest zaplanowane w prompcie przed wynikami, ale szczegóły testu ustalił agent; czy wolno nazwać to pre-rejestracją.
+
+% claim: h3a-m5
+Dłuższe bio nie daje wyraźnego dodatkowego efektu: OR na podwojenie długości wynosi \claim{h3a-m5}, bez werdyktu. Przyrost predykcyjny bio jest praktycznie pomijalny (przyrost AUC \claim{h3a-m6} przy AUC bazowym \claimv{h3a-m6-base}).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.56\linewidth]{\figpath F5_bio_carefulness.pdf}
+\caption{Staranność bio (v1). (a) OR dla niepustego bio w trzech estymatorach, szare pasmo to margines praktycznego zera; średni efekt krańcowy w tekście. (b) Wrażliwość M2: S1--S7, kontrola aktywności, wiek i aktywność, słownik tagów v1. „Potwierdzony'' = różny od zera. To związek warunkowy na ekspozycji, nie efekt; prawy swipe nie jest decyzją o najmie.}\label{fig:f5}
+\end{figure}
+
+\section{Ograniczenia i przewidywane zarzuty}\label{sec:ogr}
+\textbf{Ekspozycja.} Feed o nieznanym działaniu wyznacza, jakie profile widać (G1); wyniki są warunkowe na ekspozycji, a prawy swipe nie jest decyzją o najmie.
+
+\textbf{Wąska próba.} \claimv{d-share-1820} swipe'ów dotyczy profili 18--20, próba jest studencka i samowybrana. Pięć z siedmiu pól stylu życia ma 74--81\% braków na poziomie profili, więc negatywny wynik dla stylu życia częściowo odzwierciedla rozdzielczość pomiaru. Wiek ma cztery grube pasma.
+
+\textbf{Graf.} (i) M1 jako punkt odniesienia dla „struktury'': M2 i M3 mogą uczyć się interakcji cech profilu lub odtwarzać feed, więc nie przypisujemy poprawki strukturze gustów. (ii) Brak CI i protokołu zimnego startu dla drabiny (dla samego M1 plik podaje AUC \claimv{g-auc-m1-p2} w zimnym starcie, bez CI), skrócony trening. (iii) Wersja danych v0 niezweryfikowana względem v1. (iv) Kalibracja $\hat p$ w wyniku (b) niesprawdzona; poza próbą jest \claimv{g-single-swipe} matchy z jednym swipe'em.
+
+\textbf{H3a.} (i) Brak identyfikacji w obrębie odbiorcy: analiza M4 jest niewykonalna, bo tylko \claimv{h3a-m4-eligible} z \claimv{h3a-m4-receivers} odbiorców spełnia warunek (próg \claimv{h3a-m4-threshold}); związek może więc odzwierciedlać jakość lub aktywność profilu. (ii) Kontrola aktywności i wariant S2a obniżają oszacowanie; interpretacja „utraty mocy'' w S2a nie tłumaczy spadku estymaty punktowej. (iii) W teście symulacyjnym GLMM błędy standardowe były dostępne w \claimv{h3a-sanity-ok} z \claimv{h3a-sanity-reps} dopasowań i o \claimv{h3a-sanity-se-short} za małe; wnioskowanie opiera się na \texttt{lme4}, który nie miał własnej walidacji.
+
+% TODO-human: czy analiza lig została faktycznie sprawdzona pod kątem błędu mapowania (GAPS \#2), czy tylko podejrzewana.
+\textbf{Wiek.} Wynik wiekowy w H1 i H2 opiera się na tych samych danych (brak niezależnej replikacji), a przez sufit pasma 18--20 efekt dotyczy głównie nadawców 18--20 patrzących na starszych odbiorców. Estymator główny (pooled) wybrano po obejrzeniu wyników; GLMM daje OR warunkowe i nie jest niezależnym potwierdzeniem.
+
+\textbf{Instrument i specyfikacja.} Tagi klasyfikował agent AI, walidowany względem jednego, nie w pełni ślepego recenzenta (zadanie B poniżej reguły akceptacji); specyfikację zmienialiśmy po obejrzeniu wyników (audyty, walidacja tagów), a liczba przedstawionych specyfikacji jest duża i bez korekty wielokrotności.
+
+\section{Ujawnienie użycia AI i odtwarzalność}\label{sec:ai}
+\textbf{Kto i do czego.} Agent Claude Code (Anthropic; model Sonnet 5.5) pomagał w kodzie analiz, audytach, generowaniu figur oraz napisał ten szkic z istniejących wyników zespołu; w strumieniu grafowym użyto też innego agenta (wg notatki: Antigravity). Tekst jest szkicem AI, który autorzy redagują; liczby wstawiono z rejestru twierdzeń zbudowanego z plików wyników, a interpretacje do sprawdzenia wskazuje \texttt{docs/preprint/HUMAN\_REVIEW.md}. Instrumentem AI w badaniu była też klasyfikacja tagów (walidacja: tabela~\ref{tab:t2}). Incydenty z sesji H1: \texttt{uv run --active} (usunięto i odtworzono środowisko wirtualne) oraz \texttt{pkill} na jądrach notebooków.
+
+\textbf{Weryfikacja przez ludzi.} Zweryfikowano wyłącznie walidację tagów (jeden recenzent). Pole przeglądu człowieka w dokumentacji audytów H1 jest puste lub oznaczone „do zrobienia'', a sesje audytów miały logi eksportowane niepełnie; wszystko inne w tym szkicu jest \emph{do weryfikacji}.
+
+\textbf{Logi.} Logi sesji agentów: \texttt{logs/ai/} w repozytorium; lista użycia AI: \texttt{docs/ai-disclosure.md}.
+
+\textbf{Dostępność.} Repozytorium: \url{https://github.com/banacchini/digital-media-analysis} (kod i agregaty). Dane wierszowe i teksty \texttt{bio} nie są udostępniane (data statement). Odtworzenie: \texttt{uv run --frozen python -m rentfriends.viz.build --all} (figury), \texttt{uv run --frozen python scripts/extract\_claims.py} i \texttt{scripts/build\_claims\_tex.py} (liczby), \texttt{latexmk -pdf} w \texttt{paper/preprint}; wymaga lokalnych cache poza gitem.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\end{document}
